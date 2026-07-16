@@ -66,7 +66,7 @@ ESGPred/
 1. Clone the repository:
 
 ```bash
-git clone <>
+git clone [https://github.com/your-username/ESGPred.git](https://github.com/giulsx/ESGPred.git)
 cd ESGPred
 ```
 
