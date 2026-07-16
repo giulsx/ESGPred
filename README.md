@@ -16,7 +16,7 @@
 * **Domain-Adapted Embeddings:** fine-tunes a language model on ESG-labeled reports with Focal Loss, producing document embeddings specialized for sustainability text rather than generic financial language.
 * **Relational Graph Modeling:** represents sustainability reports as graph nodes instead of isolated documents, enabling information propagation between related companies.
 * **Multiple Graph Construction Strategies:** builds edges via semantic similarity, descriptive similarity or shared industry sector.
-* **Pluggable GNN Backbones:** native support for Graph Transformer, GATv2, GraphSAGE, and GCN, swappable independently of the graph type.
+* **Multi-Architecture GNN Support:** native support for Graph Transformer, GATv2, GraphSAGE, and GCN, swappable independently of the graph type.
 * **Multi-Target Prediction:** generalizes to the overall ESG score and its individual Environmental, Social, and Governance components without pipeline changes.
 
 ## Project Structure
