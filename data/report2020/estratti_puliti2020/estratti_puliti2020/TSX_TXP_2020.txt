@@ -1,0 +1,800 @@
+FONTE: TSX_TXP_2020.pdf
+DRIVING RESPONSIBILITY
+IN OUR NEXT PHASE OF GROWTH
+2020 SUSTAINABILITY REPORT www.touchstoneexploration.com
+TSX / LSE: TXP
+TABLE OF CONTENTS
+DRIVING GROWTH RESPONSIBLY 3 A Message to Our Stakeholders 3
+2020 ESG HIGHLIGHTS 5
+ABOUT TOUCHSTONE EXPLORATION INC 6
+OUR VISION AND VALUES 7
+1.0 ABOUT THIS REPORT 8
+SCOPE 8
+REPORTING PERIOD 8
+REPORTING STANDARDS 8
+MATERIAL TOPICS AND PRIORITIES 9
+OUR APPROACH TO STAKEHOLDER ENGAGEMENT 9
+2.0 DRIVING RESPONSIBLE ENVIRONMENTAL STEWARDSHIP 11
+2.1 TACKLING CLIMATE CHANGE IN OUR NEXT PHASE OF GROWTH 11
+APPROACH 11
+SCOPE 1 AND 2 EMISSIONS BREAKDOWN 13
+GHG GRI 2020 PERFORMANCE METRICS 14
+GHG SASB 2020 PERFORMANCE METRICS 14
+POLICIES, INITIATIVES AND ACTION PLANS 14
+2.2 MINIMIZING WATER AND WASTE IN OUR NEXT PHASE OF GROWTH 18
+APPROACH 18
+2020 WATER METRICS SUMMARY 18
+POLICIES, INITIATIVES AND ACTION PLANS 19
+PERFORMANCE 21
+3.0 BEING A RESPONSIBLE PARTNER TO OUR PEOPLE AND COMMUNITIES 23
+3.1 ENSURING A ZERO INJURY WORKPLACE 23
+APPROACH 23
+POLICIES, ACTION PLANS AND INITIATIVES 24
+PERFORMANCE 25
+3.2 SUPPORTING LOCAL COMMUNITIES 26
+APPROACH 26
+POLICIES, INITIATIVES AND ACTION PLANS 26
+3.3 EMPOWERING OUR PEOPLE 29
+APPROACH 29
+POLICIES, INITIATIVES AND ACTION PLANS 31
+4.0 EMBEDDING RESPONSIBLE BEHAVIOUR THROUGHOUT THE COMPANY 35
+4.1 DRIVING ACCOUNTABILITY AND GOOD GOVERNANCE 36
+VISION AND VALUES STATEMENT 36
+BOARD OF DIRECTORS 36
+MANAGING ESG RISKS AND OPPORTUNITIES 41
+KEY ESG GOVERNANCE INITIATIVES 45
+4.2 BEING A RESPONSIBLE CORPORATE CITIZEN 46
+POLITICAL CONTRIBUTIONS 46
+REGULATORY COMPLIANCE 46
+4.3 EMBEDDING AN ETHICAL APPROACH TO BUSINESS 47
+DISCLOSURE CONFIDENTIALITY AND TRADING POLICY 49
+WHISTLEBLOWER POLICY 49
+ESTMA 50
+TTEITI 51
+APPENDIX "A" - DATA AND INDEX TABLES 52
+GRI TABLE 52
+SASB TABLE 58
+TCFD TABLE 61
+ABBREVIATIONS 69
+ADVISORIES 70
+FORWARD-LOOKING STATEMENTS 70
+OIL AND GAS MEASURES 71
+OIL AND GAS MATTERS 71
+CORPORATE INFORMATION 72 2020 Sustainability Report 2
+DRIVING GROWTH RESPONSIBLY A Message to Our Stakeholders Environmental Stewardship Committing to minimizing our impact on the environment Enriching Communities Ensuring the health and wellness of all stakeholders is our priority Effective
+Governance Practices Providing stakeholders with precise and accurate We are pleased to present our inaugural Sustainability Report that will provide our stakeholders with valuable insight into our approach and vision for the organization as we enter an exciting growth period.
+During the past number of years, we have seen a global focus and awareness on climate change and reducing greenhouse gas emissions. We plan to be a significant crude oil and natural gas producer in the Republic of Trinidad and Tobago. As such, we continue to identify ways we can "do things better" in all aspects of
+our environmental, social and governance values. We view the upstream oil and gas regulations in Trinidad as the minimum requirements for how we operate, and we strive to be the best at what we do with the approach of "how can we do things better?" To be clear, we are not proposing to shift our focus away from being an oil and gas producer, rather our focus is on how we can most efficiently manage our core operations while we achieve social impact, lead in environmental stewardship, and set precedents for best practice for
+corporate governance in Trinidad.
+This inaugural report has been prepared with involvement from all levels of the organization. We are anticipating that this approach will
+result matters relating to environmental, social and governance ("ESG") becoming an even larger part of Touchstone's corporate culture. We want to ensure that all employees have a clear connection to our ESG initiatives, understanding our mission is to not only ensure that we follow all environmental and employment standards, but to exceed them, making Trinidad a better place each and every year we operate.
+This report is structured to provide an overview of where we are and
+where we plan to go based on clear key performance indicators. While this may be referred to as a baseline report, we view this report as a clear starting point for continuous improvement and as an opportunity to create value for our stakeholders through the implementation of our corporate standards.
+In the past years we have had a number of accomplishments that clearly outline that ESG responsibility is not something new to Touchstone, it has always been an ingrained value. Notable accomplishments we have achieved thus far include: • helping people within the communities we operate in with direct support through education, healthcare, wellness and essentials for living; • eliminating surface release of effluent discharge from our facilities by developing a series of injection sights to properly dispose of the content back into produced reservoirs; and • targeting our exploration on natural gas opportunities that can provide cleaner feedstock and energy for Trinidad.
+2020 Sustainability Report 3 As the Company enters the next phase of growth, we have a unique opportunity to develop minimal emission natural gas processing facilities, powered by a combination of solar and waste gas from the processing facilities. We believe we can meet our objective of being the cleanest onshore oil and gas production company in Trinidad through the design and implementation of new technology in all aspects of our organization.
+We hope you find this report of interest and look forward to being accountable for the goals we set going forward.
+2020 Sustainability Report 4 John D. Wright Chair of the Board Paul R. Baay Director, President and Chief Executive Officer
+2020 ESG HIGHLIGHTS Committed to having zero produced water released into the environment from 2023 onward Set a greenhouse gas emissions baseline from which we can continue to minimize our environmental impact Achieved zero employee incidents Participated in a LGBTQ2S+ audit and signed the Canadian Council of Business Leaders Against Anti-Black Systemic Racism Pledge Adapted our operations quickly during the COVID-19 pandemic while ensuring the well-being of our employees and supporting residents within the communities we operated Initiated an HSSE Committee mandating specific ESG and sustainability responsibilities Updated our director skills matrix to include new skill attributes of ESG and sustainability experience 2020 Sustainability Report 5
+ABOUT TOUCHSTONE EXPLORATION INC.
+• Kraken, targeting the Cretaceous Formation; • Steelhead, targeting the Karamat Formation; • Guabine, targeting the Herrera Formation; and • Royston Deep, targeting the Herrera Formation.
+Core Exploration Acreage 34,731 net working interest acres Touchstone Exploration Inc. ("Touchstone", "we", "our", "us" or the "Company") is an upstream oil and gas company that is publicly traded on both the Toronto Stock Exchange ("TSX") and AIM market of the London Stock Exchange ("AIM") under the trading symbol TXP. The Company is headquartered in Calgary, Alberta, Canada with operations in the Republic of Trinidad and Tobago ("Trinidad"). We are one of the largest independent onshore oil producers in Trinidad, with an experienced management team that have a track record of delivering value to shareholders.
+In Trinidad, the Company has approximately 40,886 core net working interest acres of exploration and development rights. Touchstone holds 5,101 working interest acres of onshore producing properties that have known crude oil reserves as well as 35,785 exploration and undeveloped working interest acres that are being evaluated. The Company's producing properties have provided stable oil production since inception. As at and for the year ended December 31, 2020, Touchstone averaged 1,392 bbls/d of crude oil that were assigned approximately 16,461 Mboe of proved plus probable reserves. All oil production is sold to the state-owned oil and gas company, Heritage Petroleum Company Limited ("Heritage").
+In 2019, Touchstone began phase one of its exploration program on the Ortoire block, which was a significant milestone. This program had an 80% success rate with four of the five wells having commercial grade oil and gas discoveries. The four successful wells include Coho-1, Cascadura-1ST1, Cascadura Deep-1, and Royston-1.
+As of December 31, 2020, Coho-1 and Cascadura-1ST1 have been evaluated by our independent reserves evaluator and have added an additional 48,486 Mboe to our proved plus probable reserves. Based on production testing results, the estimated net initial production from phase one Ortoire exploration program is as follows: • Coho-1 well 1,333 boe/d (100% natural gas); and • Cascadura-1ST1 well 6,133 boe/d (87% natural gas).
+In addition to the exploration wells on the Ortoire property, the Company also has internally identified development targets at Coho, Cascadura and Royston. Looking forward, we plan to commence phase two of our Ortoire exploration program, which is anticipated to include the following exploration wells: Developed Acreage 6,155 net working interest acres 2020 Sustainability Report 6 Oil Pool Gas Pool
+OUR VISION AND VALUES Vision Our purpose is to maximize shareholder value through producing economic and sustainable energy from international onshore assets by striving to ensure that
+environmental, social and governance standards are embedded in our values and priorities.
+Key Values Honesty and Integrity We conduct ourselves with honesty and integrity by being transparent, ethical, respectful and timely.
+We are committed to all our stakeholders and work to enhance the local communities involved in our daily operations.
+Safety and Environment We operate in a manner that ensures the safety of all our stakeholders, including employees, contractors and the public.
+When a conflict arises between safety and production, we empower our employees to choose safety.
+We strive to operate in an environmentally responsible manner to reduce our environmental footprint and aim for continuous improvement.
+Respect, Empowerment and Accountability We act as shareholders and are accountable for our actions.
+We provide an inclusive work environment that is enjoyable and respectful to all.
+We provide learning opportunities and challenges to employees to foster growth.
+We conduct our business that encourages new thoughts and ideas.
+2020 Sustainability Report 7
+1.0 ABOUT THIS REPORT
+SCOPE Touchstone recognizes that our stakeholders have a growing interest in and awareness of climate change, greenhouse gas emissions, water waste management and our impact on people and the communities
+where we operate. For that reason, this report provides performance metrics and descriptions of our activities regarding topics most relevant to Touchstone and our stakeholders. The boundary of this report covers Touchstone's operations and assets based in the Republic of Trinidad and Tobago as well as activities conducted in our head office in Calgary, Alberta, Canada.
+The information included in this report was prepared and reviewed by relevant employees and senior management and approved by the President and Chief Executive Officer ("CEO") and the Board of Directors (the "Board").
+All data presented throughout this report is summarized or outlined in Appendix "A".
+REPORTING PERIOD Data presented in this report reflects our activities from January 1, 2020 to December 31, 2020, unless otherwise stated. Historical data is given when possible and where appropriate. Going forward, Touchstone intends to update the data and publish a Sustainability Report on an annual basis.
+REPORTING STANDARDS The Company was guided by various ESG reporting standards in creating this inaugural Sustainability Report, which included:
+THIS IS TOUCHSTONE'S INAUGURAL
+SUSTAINABILITY REPORT AND
+PROVIDES INSIGHT INTO OUR
+ENVIRONMENTAL STEWARDSHIP,
+COMMUNITY INVOLVEMENT AND
+EFFECTIVE GOVERNANCE
+PRACTICES.
+• Global Reporting Initiative Sustainability Reporting Standards 2018 ("GRI") guide companies to disclose their impact on the economy, the environment, and people and communities; • Sustainability Accounting Standards Board - Oil and Gas - Exploration and Production (EM-
+EP) Standard ("SASB") reports on environmental, social and governance issues most relevant to
+the financial performance in each industry; and • Task Force on Climate-related Financial Disclosures ("TCFD") are recommendations, which
+are climate change specific and focus on the organization's governance around climate-related risks and opportunities, the impact of climate-related risks and opportunities on the organization, and how a company identifies, assesses and manages climate-related risks.
+2020 Sustainability Report 8 E S G Occupational Health and Safety Local Communities Empowering People
+Corporate Governance and ESG Accountability Government Relations and Political Advocacy Anti-corruption and Ethics
+MATERIAL TOPICS AND PRIORITIES Since inception, Touchstone has had ESG considerations embedded in our operations and understands its importance to our stakeholders. This led us to the creation of the Board's HSSE Committee in March 2021. Subsequently, Touchstone engaged an external consultant to complete an analysis of peers and standards as well as to conduct interviews with internal stakeholders to identify material topics and capture their perspectives. Input for this Sustainability Report was derived from stakeholder engagement, interviews with executives, workshops and an internal survey with employees from all levels within the Company in both Trinidad and Canada, as well as benchmarking against our peers. Through this process, we identified a short-list of priority topics based on desktop research and commonly used reporting standards which were presented to and validated with Management and the Board to confirm the material ESG topics covered in this report and to inform our ESG strategy.
+Climate Change and Greenhouse Gas ("GHG") Emissions Water and Waste Management "Our strategy while developing this sustainability report was to keep it aligned with the Company's vision and values which hold environmental stewardship, social responsibility and
+corporate governance at the forefront."
+- Paul Baay, President and Chief Executive Officer Touchstone is committed to ongoing engagement above and beyond the scope of this report and will formally consult external stakeholders for subsequent sustainability reports as well as formally review our material topics at least every three years to ensure they are aligned with our core values and emerging ESG guidance.
+OUR APPROACH TO STAKEHOLDER ENGAGEMENT We recognize our responsibility to all our stakeholders, which encompasses our people, operating partners, suppliers, local communities, investors, government, regulatory bodies and shareholders. Touchstone continuously reviews our identified stakeholders each year based on their proximity, dependence, influence and impact associated with our operations. Throughout the year we effectively engage our stakeholders through communication channels that allow participation and develop mutually beneficial relationships.
+2020 Sustainability Report 9 Our People • Occupational health and safety • Training and development • Diversity and inclusion • Employee well-being • Employee compensation • Human rights • Occupational health and safety • Financial sustainability
+• Environmental performance • Anti-corruption and ethics • Community investment Operating Partners Suppliers • Local procurement • Occupational health and safety • Community investment • Financial sustainability • Anti-corruption and ethics
+• Environmental performance • Emergency response readiness
+• Safety performance • Community investment • Local employment • Local procurement • Anti-corruption and ethics Local Communities Investors
+• Corporate governance • Business ethics • Climate risks and opportunities • Financial and operational
+performance • Anti-corruption and ethics • Climate risk and opportunities
+• Governance relations and political advocacy • Community relations Government and Regulatory Bodies The following table summarizes how we communicate with our stakeholders regarding certain topics.
+Stakeholders Relevant Topics Communication Channels 2020 Sustainability Report 10 • Employee engagement surveys • Weekly management and operation meetings • Weekly and quarterly employee newsletters • CEO communication through breakout meetings and corporate town halls • Annual certification executed by all employees confirming knowledge and adherence to all Company policies
+• Annual employee performance reviews • Safety cards • Quarterly operational committee meetings • Quarterly technical committee meetings • Auditing of technical and financial reporting • General ongoing communication through emails and telephone • Formal request for quote/proposal process • Vendor prequalification • Formal Master Service Agreement • Regular HSE meetings • Proactive communication through a Community Liaison Officer • Project notifications via letter/email/social media • Stakeholder meetings • Grievance redress plan with communication through telephone, mail or fax • Community drop boxes • Corporate website • Quarterly and annual reports on earnings and operations • Conferences, interviews, virtual presentations and meetings • News releases • Annual general meeting • Quarterly operational committee meetings • Quarterly technical committee meetings • Participation in regulatory discussions • Consultations and approval on projects
+2.0 DRIVING RESPONSIBLE ENVIRONMENTAL STEWARDSHIP
+2.1 TACKLING CLIMATE CHANGE
+IN OUR NEXT PHASE OF
+GROWTH
+DRIVING RESPONSIBLE
+ENVIRONMENTAL STEWARDSHIP
+APPROACH Touchstone strives to be a leader in environmental stewardship wherever we operate, with our focus today being in the Republic of Trinidad and Tobago. The Company recognizes that climate change is a reality, and we proactively manage our operational impacts to make responsible use of natural resources in efforts to mitigate climate change and to protect biodiversity and ecosystems, thereby minimizing our environmental footprint and aligning with our stakeholders' values. We believe that supporting environmental best practices and governmental regulatory standards is fundamental to ensuring sustainable development and community well-being. It is important to us that the residents in the communities where we operate are informed about our operations and that we exceed the highest safety and environmental standards in everything we do. Based on this, it was important to the Company that in this inaugural Sustainability Report that we set the standard now to become early adaptors to adhere to TCFD guidelines.
+In Trinidad, we work with the various governmental stakeholders to guarantee compliance and adherence to all environmental guidelines and regulations. Environmental impacts are considered prior to initiating any project, and we monitor all operations to ensure that our environmental impact is consistent with our standards.
+Our philosophy is to follow all current in-place environmental standards, policies, and procedures and to grow to be a green leader by implementing additional climate change and emissions initiatives within the Company. By acting now, Touchstone strives to improve our environmental footprint by reducing emissions with a reduction roadmap that reflects both actionability and accountability.
+Touchstone is currently aiming to be a leading Trinidad onshore producer of natural gas, transitioning our focus to a lower carbon product in our product mix as we develop our recent natural gas discoveries in our Ortoire licence area to production.
+2020 Sustainability Report 11 Scope 1 Emissions (tonnes of CO2e) 0.30% 158,962 97.99% Vent Gas Vehicles Drilling operations Flare gas We have identified several exploration prospects on our Ortoire property based on 2D and 3D seismic data, historical well logs, and geological similarities to offsetting gas deposits in the area. First gas production has a targeted onstream date in the first quarter of 2022 from the Coho-1 discovery well.
+The Company believes that by recording and reporting both our direct and indirect Scope 1 and Scope 2 emissions, we can fully understand the magnitude and source of our GHG emissions and, most importantly, identify where we can reduce our emissions in all aspects of our operations.
+2020 Baseline calculations GHG emissions are reported in tonnes of gas emitted in carbon dioxide equivalent (CO2e) using Global Warming Potentials ("GWP") from the Intergovernmental Panel on Climate Change ("IPCC"). The GWP used for all emissions calculations for a particular GHG used a consistent GWP value of IPCC AR4. For this report, Touchstone included CO2 and methane (CH4) emissions and excluded the other five GHG components (nitrous oxide, hydrofluorocarbon, perfluorocarbon, sulfur hexafluoride, and nitrogen trifluoride) as these are considered minimal and non-relevant for our material operations.
+The 2020 calculation of emissions intensity was a result of the review and evaluation of our aggregate annual Scope 1 and Scope 2 emissions of 162,593 tonnes CO2e, divided by the Company's 2020 production of 578,001 boe. This resulted in a 2020 GHG emissions intensity of 0.28 tonnes CO2e/boe. As we shift the focus of our developmental program to identified natural gas reservoirs, this GHG emission intensity on is expected to be reduced in the future.
+0.28 tonnes CO2e/boe Scope 1 and 2 GHG emissions intensity 1,449 0.89% 1,327 0.82% 88.77% 2020 Sustainability Report 12 Scope 2 Emissions (tonnes of CO2e) 11.23% Power Trinidad office Power Calgary office
+SCOPE 1 AND 2 EMISSIONS BREAKDOWN In 2020, the Company calculated a detailed baseline of Scope 1 and 2 emissions data, as Scope 1 and Scope 2 emissions were fully under the Company's operational control. Scope 3 emissions were excluded due to the uncertainty of third-party data gathering.
+As 2020 is the first year that Scope 1 and Scope 2 emission data was collected, this data represents the baseline for future data gathering, reporting and ultimate improvement. For Scope 1 data, we collected vent gas emissions, flare gas emissions, vehicle emissions, and emissions derived from drilling operations. For Scope 2 data, we recorded power consumption data used in our operations, separating usage of power from our producing oil wells as well as power consumed in our Fyzabad (Trinidad) and Calgary (Canada) offices. The discussion below highlights the findings of our 2020 baseline evaluation.
+Associated gas Representing 97.99% of our aggregate Scope 1 emissions, the major contributor within our operations is vent gas released from our producing oil wells. Vent gas was calculated from the review and evaluation of 128 pumping oil well wells which produced in 2020. Emissions were derived based on estimated daily gas production from each well using a gas oil ratio. Additional analysis was performed to measure the fraction of methane from key wells to more accurately calculate GHG emissions intensity.
+Flare gas Flare gas emissions were solely from the 2020 production testing performed on our Cascadura-1ST1 exploration well. Two tests were completed, spanning a total of two days each. The CH4 fraction of total combined gas produced from the tests was calculated, and the GHG density was derived resulting in 1,327 tonnes CO2e of flare gas emissions.
+Vehicles Vehicle emissions were reported from directly owned and operated vehicles working for Touchstone. For 2020, there was a total of 27 vehicles in the Scope 1 emissions data collection, resulting in 481 tonnes of CO2e.
+Drilling Drilling emissions result from diesel power consumption while operating drilling rigs during operations. In 2020, two wells were drilled on the Ortoire block, Chinook-1 and Cascadura Deep-1. Chinook-1 was drilled over 65 days with total calculated emissions of 974 tonnes of CO2e. Cascadura Deep-1 was drilled over a total of 72 days, resulting in emissions of 1,449 tonnes of CO2e. Both present day and future environmental improvements in drilling emissions are discussed below.
+Power consumption Power consumption was calculated for both of our offices located in Fyzabad (Trinidad) and Calgary (Canada) as well as usage from our operated oil wells. The operation of these assets and offices collectively had a power usage of 921,239 kWh resulting in 2020 estimated GHG Scope 2 emissions of 374 tonnes of CO2e.
+2020 Sustainability Report 13
+GHG GRI 2020 PERFORMANCE METRICS Direct (Scope 1) GHG emissions Disclosure Total Gross direct (Scope 1) GHG emissions (tonnes CO2e) ML (305-1-a) 162,219 Percentage of methane ML (305-1-b) 97.99 Energy indirect (Scope 2) GHG emissions Disclosure Total Gross location-based energy indirect (Scope 2) GHG emissions (tonnes CO2e) ML (305-2-a) GHG emissions intensity Disclosure Total GHG emissions intensity ratio for the organization (tonnes CO2e/boe) ML (305-4-a) 0.28 Organization-specific metric (the denominator) chosen to calculate the ratio (boe) ML (305-4-b) 578,001
+GHG SASB 2020 PERFORMANCE METRICS EM-EP-110a.1. Gross global Scope 1 emissions, percentage methane, percentage covered under emissions- limiting regulations Disclosure All areas Disclose its gross global Scope 1 GHG emissions to the atmosphere of the seven GHGs covered under the Kyoto Protocol (tonnes CO2e) Scope 1 GHG emissions from methane emissions (CH4 percentage) EM-EP-110a.1:3 97.99 EM-EP-110a.2. Amount of gross global Scope 1 emissions from: (1) flared hydrocarbons, (2) other combustion, (3) process emissions, (4) other vented emissions, and (5) fugitive emissions (tonnes CO2e) Disclosure All areas (1) Flared hydrocarbons EM-EP-110a.2 1,327 (2) Other combustion EM-EP-110a.2 1,930 (3) Process emissions EM-EP-110a.2 - (4) Other vented emissions EM-EP-110a.2 158,962 (5) fugitive emissions EM-EP-110a.2 -
+POLICIES, INITIATIVES AND ACTION PLANS Environmental policy Touchstone believes that environmental preservation and sustainability begins with our own operations.
+We are therefore committed to reducing our environmental impact and continually improving our
+environmental performance as an integral and fundamental part of our business strategy. To achieve this, we created an Environmental Policy to closely monitor, comply with, and exceed requirements of local legislation and industry best practices. Our commitment includes minimizing the consumption of natural resources and using energy efficiently, reducing waste and overall emissions from our operations, and implementing initiatives to reuse and recycle as much as reasonably practicable. This policy is reviewed every three years to ensure it remains relevant and applicable to changing industry standards regarding GHG emissions. We commit to address the environmental impacts of our emissions through transparent reporting and internal targets aimed at minimizing these emissions.
+2020 Sustainability Report 14 EM-EP-110a.1:1 162,219 Physical risks Severe weather can present itself in either a physical or transitional state. Touchstone's Severe Weather Response Plan was created in response to impacts of climate change by the recurring Atlantic hurricane season that typically occurs from June 1 to November 30. The plan establishes procedures for the protection of employees and equipment, to ensure upmost safety of our employees as well as continuity of operations during severe weather systems. The plan provides personnel the ability to make accurate assessments and decisions, ensuring correct lines of communication and a proper ensuing response. It encompasses all facilities operated by Touchstone, its personnel, installations, and its neighbouring communities. In the event that the capabilities and resources of the Company are exceeded, all actions will be coordinated and undertaken according to the Trinidad and Tobago Disaster Emergency Standard Operating Procedures and the Contingency Plan formulated by the Office of Disaster Preparedness and Management under the National Framework for Disaster Management.
+Physical risks of climate change that affect our operations and daily business appear in the form of the frequency and intensity of severe weather impacts. In Trinidad, these weather events typically include hurricanes, fires, and flooding, all of which can halt operations hastily and for long periods of time. Along with the Severe Weather Response Plan mentioned above, Touchstone has policies and procedures in place for extreme weather events, and we are committed to the health and safety of all our stakeholders.
+Transition risks Present and future transition risks of climate change within Trinidad are addressed through regulations set by the Ministry of Energy and Energy Industries ("MEEI") to reduce GHG emissions. The National Climate Change Policy 2011 established the principles that mandate the direct response to climate change within Trinidad. In 2015, the MEEI published the Strategy for Reduction of Carbon Emissions in Trinidad and Tobago, 2040, which is an action plan for the mitigation of GHG emissions in the electrical power generation, transport and industry sectors. This long-term strategy recommends that an in-depth review is conducted approximately every five years to address ever changing impacts and include emerging technologies and climate change strategies. The document details mitigation roadmaps through knowledge, actions, awareness, and policy. The discussion of greener technologies and practices and the idea to implement economic incentives, such as pricing of pollution and natural resource use through taxes or tradeable permits would incentivize the innovation of GHG emissions reductions as well as providing economic benefits within Trinidad.
+Along with the MEEI, the Energy Chamber of Trinidad and Tobago, an energy sector non-governmental organization representing the oil, gas, petrochemical, and heavy industrial sectors since 2014, has stated they will explore a transformational shift towards low-carbon development with the introduction of the Caribbean Carbon Pricing Initiative ("CCPI"). In 2016, a five-year plan was designed to develop and launch the CCPI. The CCPI would look to put a price on carbon emissions to generate capital for focusing on GHG emissions reduction investments in the country. There are currently no carbon pricing initiatives in Trinidad.
+Touchstone will eagerly research emerging emission regulations in Trinidad and will work with the regulatory agencies as required.
+Operational management Touchstone has strategized how to address climate-related risks and opportunities with an initiative roadmap outlining several ways to manage our operations while considering our impact on the environment.
+Such planning decisions ultimately improve the productivity of our operations and may result in lower project costs. For example, the Company high grades projects that can be performed in the Trinidad dry season (January to May) versus the wet season, which mitigate our environmental impact and subsequently reduces capital and repair expenditures.
+We also attempt to avoid power shutdowns and production delays by proactively clearing trees in the vicinity of our power lines, which also mitigates the risk of forest fires. We also prefer to drill from existing drilling 2020 Sustainability Report 15 pads and use existing right-of-ways for access road and pipeline construction operations. When evaluating potential acquisitions, we monitor potential environmental risks and prefer assets that have existing infrastructure.
+We source our debt capacity from local institutions that understand the issues and regulations where we operate, ensuring locally sourced capital is invested domestically. Our lenders understand the Trinidad local environment and support a measured approach to development.
+Environmental stewardship is incorporated in the requirements of our shareholders which allows for a lower cost of capital to fund our projects. Our shareholders also consider social responsibility and corporate
+governance factors for their investment criteria.
+Drilling We strive to continually reduce the environmental impacts of our drilling operations. Over the next five years, the Company plans to transition to newer and more efficient drilling rigs that operate using diesel electric versus stand-alone diesel, which will reduce emissions for future drills. Such modern and more efficient drilling rigs should reduce the number of required drilling days, thereby reducing fuel emissions.
+On our Ortoire exploration wells, we utilize synthetic oil-based drilling fluids, which are then cleaned, recycled, and re-used for drilling subsequent wells. We are planning on using smaller hole sizes in the future, allowing for faster drilling time, less fuel, drilling fluids and cement usage, and more casing per truck load which in turn reduces volumes that are transported.
+In all operating areas, both development and exploration, should the drilling program accelerate that we require more than one rig or a drilling program with no downtime, future initiatives include establishing drilling fluid recycling stations in the applicable drilling areas to reduce transportation. Further, Touchstone is evaluating multiple drilling targets to be drilled off of a single surface site, allowing us to walk the drilling rig and decrease equipment mobilization. Fewer drilling sites reduces our environmental footprint, minimizes the number of vehicles used, reduces the number of access roads and minimizes the trees required to be removed in our operations.
+Facilities Further emission optimization in the Ortoire area is anticipated to occur at the facility level. We are designing the Coho and Cascadura natural gas and associated liquids facilities as closed systems with no natural gas vented or flared in regular operations. To conserve any natural gas that may vent from the condensate and water storage tanks, a vapour recovery unit will be installed to compress any vent natural gas back into the facility process. The facilities will also contain gas detection devices to avoid any fugitive emissions. In addition, the power supplied for certain facility equipment and on-site lighting will be provided by solar lighting panels, providing a sustainable, efficient, and abundant power source while reducing CO2 and CH4 emissions.
+Additional initiatives Acknowledging that the major contributor in our operations is the vent gas associated with our producing oil wells, we have commenced evaluating various options to utilize this gas in power generation, steam generation, gas injection and possible joint projects with the National Gas Company of Trinidad and Tobago ("NGC"). Specific vent gas initiatives include the potential for using and recycling produced gas to generate steam to warm tanks in our facilities and using gas emissions for power generation in motors in pumping units and boiler systems. In addition, we are continually researching processes to utilize and repurpose gas emissions to benefit residents within the communities we operate in.
+In 2022, Touchstone plans to implement a reforestation program that will ensure every tree removed for the purpose of lease, road or pipeline construction is replaced. Touchstone has also committed to the implementation of community gardens within many of the communities where we operate. This initiative will 2020 Sustainability Report 16 increase locally produced goods, reducing the need for imported food supply chains and related transportation.
+Case Study Carbon sequestration is a direct process that will reduce atmospheric CO2 in the Republic of Trinidad and Tobago. Touchstone is currently engaged in technical studies that will examine reservoirs deeper than approximately 2,625 feet for the long-term storage and removal of CO2. Reservoirs that can retain CO2 have been identified, and pilot studies are currently underway to investigate economic and implementation feasibility.
+2020 Sustainability Report 17
+2.2 MINIMIZING WATER AND WASTE IN OUR NEXT PHASE OF
+GROWTH
+APPROACH Water Water scarcity is an increasingly critical issue in many parts of the world. As economies grow and as the climate changes, water resources come under greater pressure, placing the oil and gas industry as well as the communities that depend on it at risk. Touchstone considers itself a leader in water management in onshore operations in Trinidad. Source water for our operations typically involves a combination of recycled produced water, saline and non-saline (fresh) water. Produced water associated with our oil production is typically saline water. Fresh water resources are effectively managed by the government in Trinidad to ensure there are no significant regional effects on water.
+In 2020, Touchstone recorded all produced, operationally consumed, injected, and disposed water.
+Produced water yielded a total of 44,051 m3 from our operated oil wells. 11% of the produced water was bio treated, filtered, and injected in disposal wells. There were no hydraulically fractured operations performed in 2020.
+The remaining 89% of produced and used water in our operations was tested to ensure that the required water quality objectives were met prior to release. In compliance with government regulations, water volumes were treated prior to being returned to the environment.
+2020 WATER METRICS SUMMARY Water usage (m3) All areas Production 44,051 Consumption in operations 4,885 Consumption in drilling Discharged in drilling Injected 4,927 Discharged for operations 39,124 Consumption in Calgary office Total water usage (m3) All areas Injected 4,927 Consumed 5,989 Discharged 39,621 Produced 44,051 2020 Sustainability Report 18 50,000 45,000 40,000 35,000 30,000 Volume (m3) 25,000 20,000 15,000 10,000 5,000 • elimination of poor storage conditions; Water Summary 2020 Water injected Water consumed Water discharged Water produced Waste The production of waste places a strain on the environment and can threaten the ecosystem if not handled responsibly. Waste is defined as any material, substance, or by-product from our current oil operations, such as chemicals, materials and plastics, as well as domestic and office waste such as consumables, paper, and packaging. Touchstone has adopted an internationally agreed hierarchy of techniques for waste management and minimization which follows the "5 Rs" in the following order of preference: reduce, reuse, recycle, recover and responsible disposal.
+In 2020, we could not accurately record waste data due to the unavailability of employees in response to novel coronavirus ("COVID-19") pandemic-imposed restrictions. We are currently in the process of developing a system to measure and track all waste generated in our daily operations. The data will be captured for future sustainability reports.
+POLICIES, INITIATIVES AND ACTION PLANS Waste minimization procedure We created a waste minimization procedure to reduce and manage waste we produce and to ensure continual improvement in protecting and preserving the environment. Waste minimization covers a wide range of techniques. The general categories of good practice of reduction are: • rotation of product stocks to reduce inventory; • regular preventative maintenance to avoid leaks, overfilling and spillages; • reduction in the volume of waste by compaction, shredding, drying, etc.; • rescheduling production to reduce cleaning operations; and • establishing a Waste Reduction Action Plan ("WRAP") for each location.
+Waste minimization is one of the core elements of the Company's HSE Policy. Touchstone intends to reduce our overall waste to landfill with the establishment of WRAP. The plan will focus on a detailed review 2020 Sustainability Report 19 of the Company's current packaging and waste methods and aims to introduce alternatives where practicable and applicable.
+Our water performance in 2020 • In 2020, we estimated total water withdrawal of 933 m3 for utilization in drilling operations which was sourced from local surface water.
+• In 2020, produced water of approximately 44,051 m3 was generated from our operated oil wells.
+• Our estimated total water consumption in 2020 was 5,989 m3, which was used in our daily operations, our drilling operations, and consumed in our Fyzabad and Calgary office locations.
+Safe injection and disposal of water are of the upmost importance to Touchstone as we are currently the only onshore company in Trinidad disposing produced water into an injection well for the purpose of avoiding release into the environment. In 2020 4,927 m3 of water was injected into one disposal well, and 39,124 m3 of water was treated and released into the environment.
+4,927 CUBIC METRES OF WASTE WATER AVOIDED
+IN THE ENVIROMENT First onshore water disposal well in Trinidad 2020 Sustainability Report 20
+PERFORMANCE
+Water GRI 2020 performance metrics Water withdrawal (m3) Disclosure All areas Surface water ML (303-3-a-i) Ground water ML (303-3-a-ii) - Seawater ML (303-3-a-iii) - Produced water ML (303-3-a-iv) - Third-party water ML (303-3-a-v) - Total water withdrawal ML (303-3-a) Water discharge (m3) Disclosure All areas Surface water ML (303-4-a-i) Ground water ML (303-4-a-ii) - Seawater ML (303-4-a-iii) - Produced water 39,124 Third-party water ML (303-4-a-iv) - Water discharge by freshwater and other water ML (303-4-b-i) 39,621 Water discharge by level of treatment - No treatment ML (clause 2.4.2) - Treatment level (remove hydrocarbon content) ML (clause 2.4.2) 39,621 Water consumption (m3) Disclosure All areas Total water consumption ML (303-5-a) 5,989
+Water SASB 2020 performance metrics EM-EP-140a.1: (1) total fresh water withdrawn, (2) total fresh water consumed, percentage of each in regions with high or extremely high baseline water stress (thousands m3) Disclosure All areas (1) Total fresh water withdrawn EM-EP-140a.1: 1 0.93 (2) Total fresh water consumed, percentage of each in regions with high or extremely high baseline water stress EM-EP-140a.1: 2 5.99 EM-EP-140a.2: Volume of produced water and flowback generated; percentage (1) discharged, (2) injected, (3) recycled; hydrocarbon content in discharged water (thousands m3, metric tonnes (t), %) Disclosure All areas Produced water EM-EP-140a.2: 1 44.05 Produced water discharged EM-EP-140a.2: 4 39.12 Produced water injected EM-EP-140a.2: 4 4.93 Produced water recycled EM-EP-140a.2: 4 - 2020 Sustainability Report 21 Case studies and forward thinking As early as 2015, the Company was at the forefront of environmental responsibility. In co-operation with the MEEI, the Environmental Management Authority ("EMA") and the Water and Sewage Authority, we proposed and successfully implemented the first onshore water disposal well in Trinidad, and by 2018 we utilized water disposal on our development acreage to reduce effluent release at surface and protect ground and surface water. In 2020 this initiative prevented 4,927 m3 of produced water from being directly released into the environment. Despite concerted efforts from the EMA, effluent from produced water, specifically chlorides, had been in excess of permissible limits for many years and was historically unattainable by numerous operators, including Touchstone. Chloride levels (and thus salinities) from produced water are similar and compatible with reservoir formation water. Salinities also tend to increase with depth, and thus, by injecting the treated water into the formation from which it originated, we can achieve the most environmentally sustainable solution. Aligned with our goal to eliminate all surface and ground water contamination, the treatment and injection of produced formation water in 2020 were below the EMA's allowable threshold.
+Aligning with the Company's initiative to eliminate surface release of produced water, we expect to have three additional disposal wells by the end of 2022 and are targeting zero produced water released into the environment from 2023 onwards.
+Touchstone is currently working on similar initiatives in all of our development and exploration properties.
+Both water disposal and waterflooding will be processed by injecting treated water back into the compatible formations. Benefits from this initiative are numerous such as immediate protection of the environment (surface and ground water, flora and fauna), as well as long-term pressure maintenance in the subsurface (increased oil production without increasing our environmental footprint). These ongoing initiatives are paramount in the pursuit of sustainable and environmentally responsible programs.
+2020 Sustainability Report 22
+3.0 BEING A RESPONSIBLE PARTNER TO OUR PEOPLE AND COMMUNITIES
+3.1 ENSURING A ZERO INJURY
+WORKPLACE
+BEING A RESPONSIBLE PARTNER TO
+OUR PEOPLE AND COMMUNITIES
+APPROACH Touchstone's operations involve a complex and intricate web of processes, in which the Company is cognizant of its potential to have significant impacts on the health and safety of our employees, contractors and the communities where we operate.
+At Touchstone, we believe that the health and safety of every person is a fundamental aspect in every business decision.
+We believe all operational activities shall take place only after giving due consideration to the health and safety of our employees and contractors, as well as any other persons who may be affected by our work activities. For each operation, analysis of risk (via risk assessments or job safety analyses) is conducted to ascertain the risks associated with each task. Control measures are then implemented to either eliminate (where possible) or mitigate and reduce risk to as low as reasonably practicable. In cases where additional expertise is required, we work with specialized contractors to assist with the operations.
+In analyzing the impacts of our operations, personnel injuries and illnesses including fatality, as well as property damage have been identified as the significant impacts that could possibly occur. It is imperative that we maintain our safety systems and procedures in our operations, as this is integral to ensuring the well-being of our employees and contractors.
+Under the Occupational Safety and Health Act of Trinidad ("OSH"), we are also guided by the legislative requirement of our duty as an employer to ensure, so far as is reasonably practicable, the safety, health and welfare at work of all our employees. This includes, but not limited to: • the provision and maintenance of plant, machinery and systems of work that are, so far as is reasonably practicable, safe and without risks to health as well as adequate amenities and arrangements for their welfare at work; 2020 Sustainability Report 23 • the provision of adequate and suitable personal protective clothing or devices of an approved standard to employees who in the course of employment are likely to be exposed to the risk of head, eye, ear, hand or foot injury, injury from air contaminant or any other bodily harm and providing adequate training for using these protective clothing or devices; and • the provision of such information, instruction, training and supervision as is necessary to ensure, so far as is reasonably practicable, the safety and health at work of the employees.
+Our goal is to achieve zero accidents and injuries throughout our operations by preventing the occurrence of all work-related injuries, illnesses and property damages. The provision of safe work conditions, as well as safety systems and procedures, training and supervision are paramount for achieving our goal.
+Additionally, we continuously strive to achieve total compliance with the relevant legislation where our operations are based. Where applicable, this would also include applying the highest international standards and best practices (in the absence of local legislation) that apply to our operations, including that of our operating partners. We constantly endeavor to identify, eliminate and reduce unsafe actions and conditions, which we believe sets us on the right path.
+POLICIES, ACTION PLANS AND INITIATIVES Touchstone's employees are our most valuable assets, and we firmly believe that the effective implementation of an in-depth and thorough Health, Safety and Environmental Management System ("HSEMS") is crucial for attaining and maintaining a safe work environment. Our HSEMS encompasses evaluation of hazards associated with our workplace and the development and enforcement of adequate and suitable policies, procedures and plans to systematically manage health and safety at work. This system governs the day-to-day operations at all our facilities, with the intent of minimizing and preventing the risk of injury and illness from any of our operations and ensuring continuity of operations.
+Our HSEMS assists not only in the promotion of a safe workplace but also in the encouragement of a positive safety culture throughout our organization. We require our contractors and suppliers to comply with our system and our policies and procedures when conducting any operations on our behalf. While the system is managed by our HSE department, roles and responsibilities are incorporated into each plan for Management, supervisory personnel and other employees to aid in identifying and maintaining a culture of safety. We send every employee for safety training appropriate to their job position and requirements, which is conducted by external consultants specialized in the field. Certification renewals are conducted every two to three years, varying based on the type of training received. We also mandate contractors on all sites to have adequately trained staff in order to be eligible for consideration for hire. In addition, our government partners and external legislative organizations conduct frequent workplace inspections. All work operations are covered by a job safety analysis and task-based risk assessment, which outline corrective measures to be implemented to ensure our operations run efficiently. We also require employees to undergo pre- employment medical screenings and random drug and alcohol screenings on a routine basis.
+Employees and contractors are also empowered to report any concerns via our Safety Awareness for Everyone (SAFE) card system, which allows for anonymous (if desired) reporting of any unsafe actions and conditions observed on any of our facilities. Options for submission include both physical and virtual, and concerns are reviewed as they are submitted. We work to rectify any concerns in a timely manner. Another opportunity for voicing concerns is through our refusal to work policy, which can be enacted once there is the belief of a serious and imminent danger to a person or unusual circumstances have arisen which are hazardous or injurious to health or life. We will not penalise an employee or contractor for reporting concerns under the refusal to work policy, and we investigate and rectify the concern at the earliest opportunity. In the unfortunate occurrence of an incident, the Company's accident/incident reporting and investigation policy takes precedence. This allows for the investigation of an incident with the intention of determining the root cause and subsequent implementation of measures to prevent a recurrence.
+Management approves the resources required for the maintenance of our safety procedures and processes, whether it be through the incorporation of new technology, training, provision of personal 2020 Sustainability Report 24 Year Total Recordable protective equipment, or any items required to manage a safe work environment. This is evaluated every year through strategy sessions at the Management and Board level. Evaluations include review of budgets
+and expenditures, Company statistics, achievement of previously identified key performance indicators, any relevant applicable legislation (or changes that need to be incorporated) and examining the current approach and adjusting it where required.
+It is important to note that it is a legislative requirement under Trinidad's OSH to have certain basic elements implemented, which includes: • a health and safety policy; • an emergency response and fire plan; • risk assessments; and • a refusal to work policy.
+Furthermore, Touchstone has taken the initiative to include additional elements in our HSEMS which are above and beyond local jurisdictional requirements and help bring us in alignment with the Safe-to-Work ("STOW") certification specification overseen by the Energy Chamber of Trinidad and Tobago. The HSEMS also encourages and reinforces compliance with other aspects of the OSH and maintains the mandates outlined.
+In addition to having this system in place to govern our operations, Touchstone has adopted initiatives to assist with achieving a safe workplace. We have historically included safety incident rates in our Management and employee short-term incentive plan, directly linking our compensation to the fulfillment of our annual safety targets. We have also hired an external consultant to audit our HSEMS, as we continually strive for policy and process improvement.
+During the onset of the COVID-19 pandemic in March 2020, Management's main concern was the safety and well-being of our employees and stakeholders. We immediately introduced operating measures to protect the well-being of all stakeholders in line with local public health official guidelines while continuing to maintain safe operations and business continuity.
+International travel was immediately restricted, and remote working and physical distancing measures were implemented where possible. In Trinidad we implemented a Coronavirus Guidance and Response Procedure, which provided guidelines for the handling and management of the pandemic at all our facilities.
+We enforced preventative measures, such as thermal screening, staff rotations, separation of office spaces and social distancing guidelines, for both our staff and contractors. Sanitization measures were also increased and implemented across all our office and field locations. Measures were also established for testing and quarantining staff in the circumstance that there was a contraction of the disease.
+PERFORMANCE Incident Rate Fatality Rate Near Miss Frequency Rate HSE Training E C E C E C Employees only Nil Nil Nil Nil 2,486 Nil Nil Nil 1,609 Nil Nil Nil Nil Nil 1,361 E - Employee C - Contractor We saw a reduction in training hours in 2020 from 2019 due to reduced staff numbers and limitations on training sessions. In response to the COVID-19 pandemic, regulatory restrictions (e.g., lockdowns of facilities, limitations on number of people gathering) were implemented by the Trinidad and Tobago government, which impacted Touchstone's ability to facilitate training sessions for staff members in the 2020 Sustainability Report 25 Cumulative Hours of Our community engagement is important to us and is adopted through our corporate Community Relations Policy. The purpose of this policy is to ensure that we work with the communities within Trinidad to assist those in need, help worthy causes, create partnerships and build lasting relationships.
+We are currently focused on: customary format. As such, Touchstone worked closely with our service providers to deliver sessions virtually where possible. The Company has also committed to hosting more sessions where in-person training is needed for a particular skillset, so that all required renewals are completed.
+3.2 SUPPORTING LOCAL COMMUNITIES
+APPROACH We depend on the communities we live and work in, both in Canada and Trinidad. Each community is unique and faces a set of distinct challenges. One of our key values at Touchstone is to enhance the local communities involved in our daily operations, which is why the management of our engagement, employment, procurement, and investment practices in the communities we operate is always at the forefront. When hiring or procuring equipment or services, the first question must be, "Can it be sourced within Trinidad?" Looking forward, when investing in the community, we intend to hire a Community Relations Officer ("CRO") to identify initiatives within local communities that will have a lasting positive impact for the residents.
+We know that the communities where we operate are our communities too, and it is also home for many of our employees, which is why we are enthusiastic about providing support and having a positive impact.
+• creating local employment opportunities, both within the oil and gas industry and within existing local industries; • supporting local businesses by creating mutually beneficial relationships; and • working with local communities to assist in creating a positive impact based on the needs and concerns expressed by relevant stakeholders.
+POLICIES, INITIATIVES AND ACTION PLANS Local employment When it comes to local employment, we believe it is vitally important to ensure that we hire employees within the communities we operate. Who knows the culture and best business practices better than local candidates? When hiring for a position within the Company the number one objective is to recruit a resident within Trinidad.
+2020 Sustainability Report 26 Employees 17% 83% The graphs below summarize the percentage of employees and Management located in Trinidad and Canada.
+Management 44% Supporting local business In these relationships, we respect the boundaries of others while setting our own that we expect to be acknowledged.
+Currently the Company has service contracts with 193 providers that are locally operated in Trinidad. In 2020, the Company incurred approximately US$18.7 million in Trinidad and US$0.8 million in Canada on local procurement.
+Supporting local programs Our corporate charitable strategy focuses on health and safety, education and having a positive impact on the communities where we operate. Our commitment to these projects ensures that our communities are well supported. In addition, we also assist local organizations aligned with our employees' interests through a matching gift program and paid volunteer time.
+Health and safety 2020 was an unprecedented year with the COVID-19 pandemic, affecting many communities in need of assistance. Touchstone worked closely with local members of parliament and counsel to assist when possible. In addition, we had taken on many initiatives to ensure the well-being of the people within the communities we operated.
+2020 Sustainability Report 27 56% Touchstone believes that building relationships with local authorities, goods and service providers, social and environmental organizations, health and education leaders, youth leaders, and role models is essential to the Company's core values and beliefs. When we establish healthy, positive business relationships with other entities that directly or indirectly contribute to the success of our organization and fosters friendships, camaraderie, and valuable professional networks.
+We will always attempt to genuinely understand those we work with and the underlying meaning of their actions. In our exchanges with other organizations within the community, we seek mutual understanding and support when we communicate with our partners. Touchstone will prioritize their needs and work toward helping them reach their goals.
+Trinidad Canada 500+ Food Hampers Made by local community grocery stores Case Study Rio Claro Learning and Development Centre In 2020, we partnered with the Rio Claro Learning and Development Centre to assist in the refurbishment of a vacant building and the surrounding grounds to provide a new learning facility, which currently works with 41 students from the community with special needs. Touchstone will continue to make strides to ensure that every child enrolled in the centre has the opportunity to grow and flourish.
+Supporting Communities During the COVID-19 Pandemic
+TT$25,000 Vaccine Administration Back-to-School Kits Donated back-to-school packages, including tablets, to ensure students could attend Donated to ensure safe transport and handling of COVID-19 vaccination school virtually Education At Touchstone we believe that education is key to the future success on the islands of Trinidad and Tobago.
+We are committed to find opportunities within the local communities to enhance education and learning through donations, volunteering and training.
+2020 Sustainability Report 28 Computers Donated to local schools and families to assist with the transition to online learning Solar panels donated to local families "On behalf of the Constituency of Mayaro, I would like to express by appreciation to Touchstone Exploration (Trinidad) Ltd. for your continued community outreach throughout the Constituency of Mayaro.
+Over the years Touchstone has made and continues to make several notable contributions to Mayaro."
+Rushton Paray, MP • Skills • Knowledge • Regional and industry experience • Education • Gender • Age • Ethnicity Local communities We are committed to actively engage within the communities where we operate and creating mutually beneficial relationships. Many of our day- to-day community relations initiatives are done without the need for recognition, as the Company participates in making a meaningful contribution to local residents.
+We intend to have a local liaison between Touchstone and the communities to ensure that we have the maximum positive impact on the communities with the resources that we provide.
+The CRO will help manage risks and opportunities associated with the rights and interests of the people and the communities in areas where we conduct business.
+The CRO will listen and respond to the concerns of the local residents and provide us with recommendations on what programs we should implement based on the needs of the communities.
+3.3 EMPOWERING OUR PEOPLE Our employees drive our business and are the greatest asset to our success. We encourage employee growth by supporting their continuous professional development and success with the Company. We believe in a culture of inclusion and empowerment, where differences in ideas, perspectives and thoughts are appreciated, which is the foundation of a positive work environment. Touchstone aims to create a workplace that is diverse, free from harassment and people are treated with dignity and respect.
+APPROACH Touchstone believes that a diverse workplace has a positive impact on decision-making and overall
+corporate performance.
+When hiring new employees, we consider the candidates' experience and the value that they will bring to the organization with consideration of the benefits of diversity. The Company measures diversity based on the following criteria.
+2020 Sustainability Report 29 16% Trinidad 22% 78% Trinidad 12% Average age 38.6 71% 17% Trinidad 22% 9% 68% Skills and Knowledge 33% 3% 3% 14% 30% Gender Canada 44% Age Canada 38% Average age 47.3 56% 6% Ethnicity Canada 19% 81% 2020 Sustainability Report 30 Executives Sr. Management Jr. Management Professionals Administration Field staff Male Female 56% Under 30 30 to 50 Over 50 Caucasian Other East Indian African Employee Turnover Turnover Index by Gender 3.26% Male Female Turnover Index by Country Canada Trinidad 25.6 Training and development hours per employee in 2020 100% Employees participated in annual
+performance reviews
+POLICIES, INITIATIVES AND ACTION PLANS Employee development and engagement Our goal is to ensure that all employees feel engaged, valued, respected and in control of their own career development and success. We believe that through our corporate culture, training and development, effective succession planning, and caring about our employee's health and wellness that we can attract and retain the best talent.
+New Hire Tenure Corporate Canada and Trinidad Corporate Canada and Trinidad New Hire Index by Gender 4.35% Male Female New Hire Index by Country Canada Trinidad Training and development Touchstone understands the benefits and value added when we invest in our employees, which is why we encourage them to create and maintain a career development plan and pursue relevant industry development and professional designations related to their field of work. Our goal is for all employees to make the maximum contribution to the Company, while having opportunities to develop their talents, to acquire and use new skills, and to achieve greater career effectiveness, satisfaction and growth. We also believe that the success of our employees will strengthen the communities and the country as a whole.
+Career development opportunities include mentoring as well as informal and formal education and training.
+To assist our employees in planning their career development, all staff participate in informal performance discussions throughout the year and a formal annual review where corporate and personal goals and objectives are discussed with Management. We reimburse all applicable expenses for employees to participate in short-term development courses, such as seminars and week-long courses, supported by our training and development policies. Furthermore, staff are eligible for reimbursement on a long-term development program, such as a graduate program.
+2020 Sustainability Report 31 7.3 Average years of employment < 2 Years 2 - 5 Years 5 - 10 Years > 10 Years Case Study Developing talent: Christopher George In 2011 I completed the Master of Engineering in Petroleum Engineering at the University of Trinidad and Tobago.
+Shortly after in August 2011, I joined Touchstone as its Junior Petroleum Engineer.
+My first role at Touchstone was identifying recompletion prospects and preparing programs for approval. This coincided with the drive to increase production at the time through both drilling and recompletions.
+As Touchstone grew, I was given the opportunity to move into a Petroleum Engineer II position and transitioned my career to focus on workover programming and production optimization. This provided me with additional experience through several exciting projects and technologies employed at Touchstone, which included the use of stand-alone screens for sand control, gravel packing, hydraulic fracking and improved pump technologies.
+Touchstone also brought new equipment into Trinidad, such as an echo meter well, providing me with a great platform for learning and improvement.
+Subsequently, through the support of my peers and my desire to acquire knowledge, I was able, supported by Touchstone, to direct my focus to learn about artificial lift design, completion design and workover rig scheduling, providing engineering support for major projects and managing our first progressing cavity pump test station. During this time, I also started to take courses on how to transition to a supervisory role. Following the completion of the program, I was promoted to Operations Manager, and most recently I was promoted to the position of General Manager of Operations. It has been an awesome 10+ years journey with Touchstone, and I look forward to what lies ahead.
+Employee well-being Our staff are considered our biggest asset, and we must ensure their health and wellness is a priority. Prior to the COVID-19 pandemic, the Company hosted annual health and wellness fairs and biannual health webinars. The health and wellness fair provided staff health checks and assessments as well as onsite health talks, workshops and meal preparation ideas.
+In 2020, employee wellness and mental health were more important than ever as we faced unprecedented times managing families, home stresses and work. As a result of the pandemic, we had to pivot our wellness and mental health approach to support a remote setting by partnering with third-party consultants to provide webinars on topics such as mental health, communicating with diplomacy, work from home and work-life balance, stress management, emotional intelligence, and conflict management and resolution.
+2020 Sustainability Report 32 matches employee contributions of up to 5% of an employee's salary; • comprehensive benefits plan, providing medical and dental coverage, prescriptions drug coverage, life insurance and travel insurance; • disability insurance, protecting an employee's income when sick; and • flexible spending account; which allows employees to direct a portion of their benefits to support personal fitness or well-being goals.
+In Trinidad our employee benefits consist of: • comprehensive benefits plan, providing medical and dental coverage, prescriptions drug coverage, vision, life insurance and travel insurance; • disability insurance; • gym membership program, reimbursing staff for 50% of fitness expenses for themselves and their partner; and • employee assistance program, providing confidential services to help employees and their family members
+with any personal well-being and/or work performance matters.
+Compensation and benefits Touchstone offers all full-time employees a comprehensive employment package, which includes competitive compensation, vacation, benefits and an annual incentive bonus, which is determined based on individual and corporate performances. The employment package is competitive within our industry and ensures our people have peace of mind and the means to build a secure and healthy future.
+In Canada, our employee benefits consist of: • employee share purchase plan, a savings plan that US$ Millions Human rights Human rights are fundamental rights and freedoms to which every individual is equally entitled to. While governments have the duty to protect the rights of citizens, we recognize human rights as an obligation to stand by, and we are committed to respect human rights as set out in the United Nations' Guiding Principles on Business and Human Rights and in its Universal Declaration of Human Rights. Our internal policies are aligned to the Voluntary Principles on Security and Human Rights, and they uphold the International Labour Organization's conventions on freedom of association, collective bargaining, forced labour, child labour, fair wages, and discrimination.
+Additionally, under our Code of Conduct and Ethics we require all directors, employees and consultants to uphold the highest standards of business and personal ethics and practice honesty and integrity in fulfilling their responsibilities with all human rights laws and regulations. Furthermore, we do not support corruption, bribery, human trafficking, child labour, slavery, forced labour, and we recognize an individual's rights to fair wages and collective bargaining. To date, we have had zero reports of a violation of human rights.
+Under our Code of Conduct and Ethics all directors, employees and consultants have the responsibility to 2020 Sustainability Report 33 2020 Corporate Compensation 4.4 1.5 0.2 - Salaries Benefits Employer contributions report, if preferred anonymously and confidentially, any violation or suspected violation. All reports will be managed in a timely manner to remediate in a fair and equitable means.
+On an annual basis, Touchstone's employees and contractors are required to sign an Annual Certification acknowledging their compliance with the Company's business conduct standards, policies and practices relating to confidentiality, anti-corruption, bribes, kickbacks, insider trading, business dealings, conflicts of interest, ethics and whistleblowing as described in the "Business Conduct Standard and Policies" and to disclose, if applicable, any or potential affiliations or conflicts of interest.
+We will implement a Grievance Redress Plan ("GRP") by which a stakeholder can bring any concerns, anonymously and confidentially, to the Company's attention. Our GRP will be an important part of mitigating environmental and social risk for when there is a risk of potential adverse impacts, actions and results related to project activities or programs. Affected stakeholders, whether individuals or groups, will have access to a transparent, fair and equitable mechanism that can act with a degree of independence from any project. The grievance reporting system will be widely publicised during all stakeholder engagement exercises during the project's life cycle.
+In 2020, Touchstone developed strategies to promote inclusion for all types of diversity. We participated in a LGBTQ2S+ audit, and the Company's President and CEO signed the Canadian Council of Business Leaders Against Anti-Black Systemic Racism pledge.
+Zero cases of discrimination in 2020 2020 Sustainability Report 34
+4.0 EMBEDDING RESPONSIBLE BEHAVIOUR THROUGHOUT THE COMPANY As an international upstream oil and gas company, Touchstone is focused on being a sustainable business, which includes ensuring that the communities in which we operate benefit from our operations, and the environment, health and safety of the communities and all stakeholders are not compromised. Touchstone actively engages local stakeholders to ensure our actions and initiatives yield positive socio-economical benefits, including local employment and community investments.
+Touchstone works diligently to ensure that all employees, contractors, agents and directors act with honesty, integrity, respect and reliability in all activities. Given the international nature of our business, we ensure that our practices reflect the highest standards arising under the laws of Trinidad, Alberta, Canada and the United Kingdom. Where there are differing standards between these jurisdictions, we have
+adopted the most stringent measures. Governance at Touchstone is overseen by the Board's Compensation and
+Governance Committee, working closely with Management and our external advisors. Each year the Compensation and
+Governance Committee reviews Touchstone's policies and consults with external advisors to ensure that our policies reflect any changes in the laws of any of the jurisdictions in
+which we operate. Good governance is central to everything we do at Touchstone, and Management has committed to
+ensuring that our governance policies shape the way in which we carry out our business.
+A foundation of solid corporate governance guides Touchstone's corporate culture. All business activities and operations are to be conducted in an ethical and transparent manner as outlined in the Company's Code of Conduct and Ethics and the applicable laws and regulations where we operate and with due consideration for local customs.
+EMBEDDING RESPONSIBLE BEHAVIOUR
+THROUGHOUT THE COMPANY 2020 Sustainability Report 35
+4.1 DRIVING ACCOUNTABILITY AND GOOD GOVERNANCE Touchstone is committed to operating in a safe, efficient and environmentally responsible manner by identifying and disclosing our environmental and social impacts and setting targets to improve on them. Our
+corporate governance policies, business strategies and risk management processes are structured and implemented to enhance our sustainability efforts and to ensure long-term stakeholder value and investor
+confidence. Our approach to governance supports corporate adaptability to changing economic, environmental and social conditions, treating them as both risks and opportunities with the purpose of long- term value creation.
+VISION AND VALUES STATEMENT Touchstone believes that maintaining high standards of business conduct is essential to the long-term success of the Company. The Company maintains a Vision and Values Statement that sets out our commitment on health, safety, shareholder value, our employees, environmental sustainability and public engagement in the areas where we operate, all within the context of business integrity. The Board and Management view that the Vision and Values Statement encourages and promotes a culture of ethical business conduct with a focus on ESG initiatives. Please see the "Our Vision and Values" section for our Vision and Values Statement.
+BOARD OF DIRECTORS The Board of Directors, Touchstone's highest governing body, in conjunction with Management, is
+responsible for the Company's day-to-day business activities and has established a governance structure, tools and procedures to meet our strategic business objectives, with a clear focus on risk management and ESG impacts.
+Touchstone's culture is built upon our core values of integrity, fair dealing, creative thinking and collaboration. Our success depends upon having the right individuals on our Board and on our Management team and building the framework required to implement our vision. The Board of Touchstone is responsible for the stewardship of the Company on behalf of our shareholders and stakeholders to ensure our long- term success. The Board exercises this stewardship with care, diligence and the skills necessary to advocate transparency and responsiveness to the markets and stakeholders and performs its responsibilities honestly and in good faith with the best interests of Touchstone.
+Our Board monitors the development and execution of a long-term strategic plan and short-term business and operating plans which are designed to achieve the Company's objectives, while identifying the principle 2020 Sustainability Report 36 Beverley Smith Dr. Harrie Vredenburg strategic and operational opportunities and risks of Touchstone's business. The Board's responsibilities include overseeing the management of the Company, overseeing Touchstone's risk management process, overseeing ESG issues, integrating ESG factors into business planning, overseeing ethics-related practices and policies, approving key business decisions, and evaluating and setting the compensation plan for our
+directors, officers and employees to align with the Company's overall long-term performance targets.
+Our Board is comprised of the following individuals: Director Committee Positions John D. Wright Board Chair Member, Reserves Committee Paul R. Baay President and CEO Kenneth R. McKinnon
+Chair, Compensation and Governance Committee Member, Audit Committee Peter Nicol Chair, Reserves Committee Member, Audit Committee Stanley T. Smith Chair, Audit Committee
+Member, Compensation and Governance Committee Thomas Valentine Corporate Secretary Member, HSSE Committee
+Member, Compensation and Governance Committee Member, HSSE Committee Member, Reserves Committee
+The governance policies that Touchstone has developed are based upon best practices followed in Trinidad, as augmented by the requirements of the exchanges where we trade. The Guidelines of the TSX, the Alberta and Canadian Securities Commissions and the directives provided by London's AIM have been
+incorporated into our governance policies. Touchstone recognizes that diversity and inclusion are broad concepts which continue to evolve and that the Company is committed to viewing diversity and inclusion issues on that basis. Matters such as Board independence, environmental matters and climate change,
+and majority voting are all important elements of our governance policies. Touchstone's Board and Management work with our external advisors to ensure that our corporate and social responsibility practices are current, meaningful, understandable and properly consider the interests of all of our stakeholders.
+Board composition Members of the Board of Directors are elected for a one-year term during the Company's Annual General Meeting, which is normally held in June. All directors are elected individually under a majority vote standard where shareholders participate in the process. The Board currently has eight members, including seven independent, non-executive directors and the President and CEO. The Board is chaired by an independent non-executive director. The directors have a range of leadership in the international oil and gas industry, as well as expertise in other disciplines that we feel are beneficial to the Company and its stakeholders.
+The Board facilitates its exercise of independent supervision over Management by ensuring that the Board includes independent directors. On at least an annual basis, the Board conducts an analysis and makes a determination as to the independence of each member of the Board.
+2020 Sustainability Report 37 Chair, HSSE Committee
+Member, Compensation and Governance Committee Member, Reserves Committee Age <60 60 - 69 25% Average age 62.4 75% Independence Independent Non-independent 12.5% 87.5% Below is an overview of our directors by age, gender, tenure, independence and geographical locations.
+Gender Male Female 12.5% 87.5% 25% Board skills and experience
+The Board is responsible to assess, on an ongoing basis, its overall performance and that of its committees.
+The objective of the review is to contribute to a process of continuous improvement in the Board's execution of its responsibilities. The review identifies any areas where the directors of the Company or Management believe that the Board could make a better collective contribution to overseeing the affairs of the Company.
+In 2020, the Board developed a skills matrix pursuant to best practices and identified priorities for current and future director skills. The Board completed and reviewed the skill matrix, outlining the experience and background of the directors in a variety of key subject areas. The matrix is maintained so that members of the Board can identify areas for strengthening the Board as a whole, can identify potential areas of director education, and address any issues through the Board renewal process. The skills and experience of current Board members are summarized in the following table.
+2020 Sustainability Report 38 Tenure <5 years 5-10 years 37.5% Average tenure 6.4 62.5% Geographical Location Canada UK 75% Experience and/or Expertise Geopolitical - experience with analysis of how a country's geography, history, culture, and economy influence its politics and the resulting impact on business.
+Health, safety and environment - experience with industry regulations and best practices regarding workplace health, safety and environmental issues.
+ESG and sustainability - experience with or knowledge of managing risks related to evolving environmental, climate related and social issues, including reporting and shareholder engagement.
+Mergers and acquisitions - experience in identifying, evaluating and executing on strategic, value-added opportunities and leading a business through potential mergers and acquisitions.
+Human resources - experience with responsibility for human resources, including knowledge of creating effective compensation plans.
+Legal - experience with international oil and gas laws, capital markets, merger and acquisitions disclosure and related reporting requirements.
+K. McKinnon P. Baay
+Corporate Governance - experience with and understanding of the
+requirements of good corporate governance.
+● ● ● ● ● ● ● ● Strategic planning - experience in developing, implementing and monitoring short and long-term strategic planning.
+● ● ● ● ● ● ● ● Risk management - experience in evaluating, managing and mitigating overall business risks.
+● ● ● ● ● ○ ● ● General oil and gas industry - experience with various aspects of oil and gas business and operations.
+● ● ● ● ● ● ● ● Oil and gas exploration - experience with oil and gas exploration activities, including geological, drilling operations and technology.
+● ● ● ● ○ ● ● ● Reserves evaluation - experience with oil and gas reserves evaluation and reporting requirements.
+● ● ● ● ● ● ○ ● International operations - experience with international oil and gas operations.
+● ● ● ● ● ● ● ● Financial literacy - ability to critically review and analyze financial reporting documents.
+● ● ● ● ● ● ● ● Financial experience - corporate finance and financial management experience, including internal controls and financial reporting.
+● ● ● ○ ● ○ ● ● Capital markets - ability to access and assess capital market opportunities in Canada and internationally.
+● ● ● ● ● ○ ● ● ● - Expertise in this area ● - General expertise in this area ○ - Limited experience in this area 2020 Sustainability Report 39 H. Vredenburg T. Valentine J. Wright B. Smith S. Smith P. Nicol ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● ● Director continuing education Touchstone requires its directors to be informed about issues affecting Touchstone's business and the industry in which we operate, including current and emerging ESG issues, and as such, all directors are encouraged to attend applicable educational programs at the expense of Touchstone. Educational programs are also provided for directors on an "as requested" basis, and directors are polled on a regular basis regarding potential education opportunities. All directors have unrestricted direct access to any member of Management and their staff at any time. Each director has the responsibility for ensuring that they maintain the skill and knowledge necessary to meet their obligations as a director.
+Four current directors of the Board are members of the Institute of Corporate Directors: Mr. Paul Baay, Mr.
+Kenneth McKinnon, Mr. Stanley Smith and Dr. Harrie Vredenburg. The Institute of Corporate Directors prescribes minimum annual continuing education requirements. Further, all of the Company's directors have significant experience in the international oil and gas industry. The majority are members of professional organizations such as the Association of Professional Engineers and Geoscientists of Alberta, the Geological Society of London, the Chartered Professional Accountants of Canada, the Law Society of Alberta and the Canadian Bar Association. Each of those organizations has continuing education requirements that apply to its members.
+The Board believes that these procedures are a practical and effective approach in light of Touchstone's current circumstances, including the size of the Board, the size of Touchstone, the nature and scope of Touchstone's business and operations and the experience and expertise of the members of the Board.
+Strategic planning and regular assessments The Board holds regularly scheduled meetings at least quarterly, and the Board and Management host strategic planning sessions at least annually and revisit the strategy plan at each quarterly Board meeting to discuss the long-term objectives for the Company in detail. From time to time, external advisors are invited to present at these meetings.
+See our most recent information circular for the Company's governance practices on our corporate website (www.touchstoneexploration.com) and under our corporate profile on SEDAR (www.sedar.com).
+2020 Sustainability Report 40
+MANAGING ESG RISKS AND OPPORTUNITIES Timely and effective risk management is fundamental to Touchstone's strategic decision-making and Management's success. Consideration of ESG risks in business planning and execution positively impacts the Company and ensures its competitiveness and sustainability in the market.
+The Company has identified several ESG risks, including the following highest rated risks: • restricted access to capital and insurance due to decarbonization policies and changing investor sentiment of investors, lenders and insurers; • emerging climate, environmental and GHG emission regulations from increasing support for the transition to a lower carbon future; and • new alternatives to and changing demand for petroleum products.
+To address these climate-related risks, Touchstone is currently developing a long-term ESG strategy, which includes, among other initiatives, reducing natural gas venting, increasing the proportion of natural gas, which is a low carbon product in the Company's product mix, and transparent disclosure of ESG
+performance.
+2020 Sustainability Report 41 Board and Management Board oversight of ESG matters The Board provides oversight of ESG matters and may delegate its duties to and receive reports and recommendations from any Board committees. The Board committees and Management monitor and assess Touchstone's practices and internal controls ensuring that the Company's overall approach and direction are within the Company's ESG framework. The Board has established the following committees, all of which include independent directors with a series of responsibilities including: Audit Committee
+(Governance)
+Compensation and Governance Committee
+(Environmental, Social and Governance) Reserves Committee
+(Governance) Reviews the Company's oil and gas reserves evaluation disclosure and practices.
+HSSE Committee The Board exercises its responsibility over sustainability goals through its HSSE Committee. The HSSE Committee provides oversight of climate-related and other sustainability-based topics, including risks, opportunities, corporate policies and strategies and reports to the Board. It makes recommendations on the development and implementation of the Company's policies, standards and practices with respect to health, safety, social and the environment. The HSSE Committee is comprised of three independent Board members, and they meet quarterly with Management to: • oversee our policies, procedures, practices, internal control systems and strategies relating to climate-related issues, environmental protection, sustainability issues, health, safety and social matters to ensure due assessment, consideration and management of risks, opportunities and
+potential performance improvements; • monitor our business to assist us in conducting our operations in a socially responsible, ethical and transparent manner that includes engagement, respect and support for the communities where we operate; 2020 Sustainability Report 42 Oversees the financial risks including balance sheet risk, reviews the financial-related risk management policies and strategies and manages the concerns submitted pursuant to the Company's Whistleblower Policy.
+Reviews matters relating to corporate governance and human resource policies and compensation of the Company's directors, officers and employees.
+Health, Safety, Social and Environment Committee
+(Environmental, Social and Governance) Initiated in March 2021 with specific ESG and sustainability responsibilities - reviews, reports and makes recommendations on the development and implementation of the Company's policies, standards and practices with respect to health, safety, social and environment including climate and sustainability.
+• review and report to the Board with respect to the consideration and integration of climate-related issues, environmental protection, health, safety and social matters in the development of our business strategy and financial planning; • receive periodic reports from Management regarding our initiatives and opportunities to optimize
+climate-related matters, environmental protection, and health and safety performance including processes to reduce emissions and waste, reduce or substitute energy and water use, and minimize land disturbance; • review our ongoing compliance with all current and emerging applicable laws, regulations and our policies with respect to health, safety, social matters and the environment; •
+consider and review the establishment of and performance against targets, benchmarks, procedures and disclosures used to measure progress in absolute terms and relative to our peers; • review our disclosure, reporting and external communication practices pertaining to climate-related
+matters, environmental protection, health and safety performance including but not limited to assessments of materiality and sustainability report development and disclosure; •
+consider and review third-party reports on our sustainability performance and peer sustainability
+performance and ESG-related feedback from external stakeholders; and • review shareholder proposals relating to sustainability issues and provide a report to the
+Compensation and Governance Committee.
+2020 Sustainability Report 43
+In 2020, we added environmental-related performance criteria to our Management and employee short-term incentive plan, directly linked to continued progress towards, and ultimate achievement of, measuring, documenting and planning on reducing water discharge and natural gas venting in our operations.
+Management's responsibility over ESG matters The HSSE Committee has delegated its authority and accountability of ESG matters to the Company's executive officers. Our executive officers currently have weekly meetings with our local management team that encompasses the identification, measurement and assessment of ESG risks and opportunities. In addition, our executive officers have regular meetings with our government partners (MEEI, Heritage and NGC) that include discussions regarding current and emerging ESG issues and environmental regulations.
+Currently, our President and CEO oversees the Company's safety and social programs; our Chief Operating Officer manages our environmental risks and opportunities; and our Chief Financial Officer stewards our
+governance practices.
+Shareholder alignment
+Touchstone's corporate governance directs how the Company manages effectively its environmental and
+social impacts through aligning the executives' performance compensation and long-term incentives with the Company's objectives and shareholders' interests, including financial and operating targets and ESG factors.
+Annual incentive plan This was designed in accordance with our philosophy where a significant component of compensation is variable and linked to the achievement of strategic goals and objectives. Linking environmental-related
+performance criteria to our annual short-term incentive plan is intended to drive continuous improvement each year.
+Disclosure Committee Touchstone has a Disclosure Committee that currently consists of the Company's executive officers to oversee all Company announcements and related public disclosures, including ESG related disclosures.
+They meet weekly to assess and verify that all disseminated and anticipated disclosures are accurate and transparent. The disclosure process and controls are in place to prevent any litigation and reputational risks that may arise from materially inaccurate ESG disclosures and to provide stakeholders rigorous information regarding Touchstone's business and operations.
+2020 Sustainability Report 44
+KEY ESG GOVERNANCE INITIATIVES
+The Company has committed to the following governance-related goals for 2021 and 2022 to establish Board oversight of ESG matters and prepare the Company for long-term business sustainability through developing an adequate structure for managing ESG risks and opportunities that are relevant to our stakeholders.
+2021 Governance-related goals • Initiate an HSSE Committee mandating specific ESG and sustainability responsibilities.
+• Publish an inaugural Sustainability Report.
+• Increase our key environmental and safety targets within our corporate goals to an aggregate 40 percent of our annual incentive compensation plan containing safety and ESG objectives.
+2022 Governance-related goals • Form a formal ESG Committee comprised of our executive officers and employees to assist the HSSE Committee and Board with the identification, management, measurement and assessment of ESG risks and opportunities.
+• Establish a minimum equity ownership policy for directors and officers.
+• Implement a Company-wide diversity and inclusion policy.
+• Implement an executive officer clawback policy.
+2020 Sustainability Report 45
+4.2 BEING A RESPONSIBLE CORPORATE CITIZEN
+The Compensation and Governance Committee works closely with Management and our external advisors to monitor current laws and evolving trends in the law, so we can minimize potential compliance gaps and ensure that we have identified and mitigated risks. In this way, Touchstone identifies issues before they become potential problems, and we develop strategies to ensure that we are properly positioned for change. We monitor legal and policy trends and drivers in ESG matters and implement a holistic approach to manage risk and create policy strategies in anticipation of and in response to government policy making.
+Touchstone recognizes that ESG considerations have become as important as business growth, return on
+investment and other measures of financial performance, and we understand that a forward-looking assessment of government policies and direction shifts are critical. Management regularly engages with the MEEI and Heritage for candid, forward-looking planning sessions ensuring that Touchstone continues to be regarded as an industry leader in Trinidad.
+POLITICAL CONTRIBUTIONS Touchstone has a policy in place against making contributions on behalf of the Company to political parties and/or their representatives.
+Please see the "Embedding an Ethical Approach to Business" section in this report for further information.
+REGULATORY COMPLIANCE Touchstone consistently and rigorously works to ensure compliance with current regulations and international treaties and agreements in the jurisdictions where we operate. Through our participation in energy organizations, we regularly monitor legislative initiatives related to the hydrocarbon industry, identifying risks and opportunities.
+2020 Sustainability Report 46 Touchstone works with the MEEI and Heritage as required on regulatory matters relating to day-to-day operations as well as all exploration and development projects. Oil and gas exploration and development activities and the petroleum industry overall are governed by the Petroleum Act (1969), the Petroleum Regulations (1970), and the Petroleum Tax Act (1974). Activities conducted on lease operatorship agreement properties are further governed by operating agreements with Heritage which give Heritage a measured oversight of all activities occurring on the properties. We strive to meet or exceed the regulatory standards outlined by all governing agreements and regulations, and we are currently compliant with all requirements outlined under the various governmental regulations. In addition, Touchstone openly communicates with Heritage on ESG regulatory matters that can be improved.
+The Company operates under the jurisdiction of a number of regulatory bodies and agencies in Trinidad that regulate numerous prohibitions and requirements with respect to planning and approval processes related to land use, sustainable resource management, water management, waste management, responsibility for the release of presumed hazardous materials, protection of wildlife and the environment and the health and safety of workers. The legislation addresses various permits, including for drilling, well completion, installation of pipelines and surface equipment, air monitoring, surface and ground water monitoring in connection with these activities, waste management and access to remote or environmentally sensitive areas.
+In addition, certain types of operations may require the submission and approval of environmental impact assessments.
+The Company's main environmental strategies include the preparation of comprehensive environmental impact assessments and creating all encompassing environmental management plans. We are committed to meeting our responsibilities to protect the environment wherever we operate and will take such steps as required to ensure compliance with environmental legislation. Monitoring and reporting programs for HSE
+performance in day-to-day operations, as well as inspections and assessments, are designed to provide assurance that environmental and regulatory standards are met in Trinidad. That is why we maintain an active comprehensive integrity monitoring and management program for our wells, surface piping, facilities and storage tanks. Contingency plans are in place for a timely response to an environmental event, and abandonment, remediation and reclamation programs are in place and utilized to restore the environment.
+In 2020, there were no penalties or sanctions imposed against the Company for non-compliance to environmental laws and regulations.
+More information regarding regulatory regime and compliance can be found in our 2020 annual information form available on our corporate website (www.touchstoneexploration.com) and under our profile on SEDAR (www.sedar.com).
+4.3 EMBEDDING AN ETHICAL APPROACH TO BUSINESS Touchstone demands the highest standard of professional and ethical conduct from our Directors, Management, employees, contractors, consultants and agents. Our reputation for honesty and integrity is critical to the success of our business and is vitally important to us. We believe that a practice of ethical conduct mitigates reputational risk and may transfer to the members of the communities where we operate, leading to higher political stability.
+Our Code of Conduct and Ethics is based upon the laws of Trinidad and Tobago, Canada and the United Kingdom and specifically addresses: conflicts of interest; corporate opportunities; confidentiality; protection and proper use of corporation assets; insider trading; fair dealing; compliance with laws, rules and regulations; compliance with environmental laws; discrimination and harassment; safety and health; accuracy of corporation records and reporting; use of electronic mail, corporate cell phones and internet 2020 Sustainability Report 47 services; use of social media; political activities and contributions; illicit payments; payments to officials; reporting of any illegal or unethical behaviour; directors' role in the code of conduct and ethics; and compliance procedures.
+Touchstone's business ethics and anti-corruption policies together with our annual certification program and in-house training programs help ensure that all our dealings with government officials are fully transparent and reflect best international practices. We have worked diligently with our external advisors to create policies and design programs that draw upon the standards provided by the laws of Trinidad, Canada and the United Kingdom, expanded upon as appropriate and having the best-in-class policies and practices.
+We prohibit the offer or acceptance of a bribe or kickback in any form, on any portion of a contract payment, or the use of other routes or channels to provide improper benefits to clients, agents, contractors, suppliers or employees of any such party, government officials or politically exposed persons or engaging in any illegal activity for their benefit or that of their families, friends, associates or acquaintances. Touchstone employees shall not offer or accept gifts from an individual or organization of any kind doing business with Touchstone that may influence or appear to influence their business decisions.
+Business entertainment of any activity with business contacts or government officials at Touchstone's expense shall only be with the purpose to further business relations, be of generally accepted business practice, be in accordance with applicable law and be of a kind or sort that would not be controversial in nature.
+Training on our business ethics is provided for all new employees and contractors. On an annual basis, Touchstone's employees and consultants are required to sign an Annual Certification acknowledging their compliance with the Company's business conduct standards, policies and practices relating to confidentiality, anti-corruption, bribes, kickbacks, insider trading, business dealings, conflict of interest, ethics and whistleblowing and to disclose, if applicable, any or potential affiliations or conflict of interest.
+Within the Company, our President and CEO holds ultimate responsibility for these policies, while our
+Compensation and Governance Committee operates with an open-door policy for anyone with concerns about any issues. This is augmented by a confidential email option that allows staff and the public to anonymously report concerns or seek advice from our Corporate Secretary, who is a senior partner of our external legal counsel and not a Touchstone employee. Our Corporate Secretary takes those concerns 2020 Sustainability Report 48 directly to the Management or Board, depending on the reported issue. Concerns are investigated with results raised to Management and the Board as appropriate given the risk severity identified.
+In addition, Touchstone's employees and consultants must ensure that third-party vendors, such as suppliers and service providers, who enter an agreement with Touchstone meet our policies, standards, procedures and practices as stated in the Company's Code of Conduct and Ethics and adhere to our obligations in providing a workplace free of harassment and violence.
+Analysis of corruption risks is specifically included in all new business development. When we consider entering a new commercial arrangement, we conduct an initial assessment based on our business ethics policies. Subsequent to proceeding with a new business arrangement, additional research and due diligence are performed based on the results of the initial assessment, including the degree of risk presented by the partner and the nature and sensitivity of the opportunity.
+When hiring consultants, we provide our anti-corruption policies to them and require them to execute a compliance certificate agreeing to abide by our policies and the anti- bribery laws in the jurisdiction where the statement of work is being fulfilled.
+Our partners are also required to acknowledge both local and Canadian and United Kingdom laws and guarantee that they will not violate anti-corruption laws or authorize or provide any kind of payment that would be in contravention of those laws or our policies. Further information is contained in our Code of Conduct and Ethics and our anti-corruption policies.
+In 2020, there were no cases and penalties related to unfair competition and anti-corruption practices. One hundred percent of Touchstone's employees and consultants have received training in compliance and anti-corruption and executed the Annual Certification. There were no cases of violation of the Code of Conduct and Ethics policies and zero confirmed cases of corruption. In addition, Trinidad and Tobago was ranked 86th in the Transparency International's Corruption Perceptions Index and therefore was not amongst the 20 lowest ranking countries, thereby not representing a significant risk to Touchstone's operations. Further information regarding our Code of Conduct and Ethics is available on our corporate
+website (https://www.touchstoneexploration.com/governance/code-of-conduct-and-ethics).
+DISCLOSURE CONFIDENTIALITY AND TRADING POLICY Additionally, the Board has adopted an extensive disclosure, confidentiality and trading policy to which all Directors, Management and employees are subject to. This policy encourages ethical conduct and confidentiality in respect of Touchstone's activities and restricts trading in the securities of Touchstone at times when individuals may be in possession of material non-public information.
+WHISTLEBLOWER POLICY As part of our efforts to ensure the integrity of Touchstone and our financial, health and safety, and other information, we encourage Touchstone employees and consultants who have concerns regarding any possible violations of our business standards and code of conduct and ethics, our disclosure policy or financial reporting to raise them with the appropriate people as per our Whistleblower Policy.
+2020 Sustainability Report 49 In 2020 Nil cases and penalties related to unfair competition and anti-corruption practices 100% employees and consultants received training in compliance and anti-corruption Nil cases of violation of our Code of Conduct and Ethics policies We encourage people to initially report any possible violations or concerns to their immediate supervisor. If it is preferred, the matter may be raised to an executive officer of the Company. Concerns may be reported in person or via phone, mail or electronic mail. If the person is uncomfortable informing a supervisor or executive officer, they have the option to directly contact the Chair of our Audit Committee or our Corporate Secretary.
+We follow best international practices, and all concerns are promptly and thoroughly investigated by the appropriate officers or independent Directors. Information disclosed during the course of the investigation will remain confidential, except as necessary to conduct the investigation and administer any remedial action, in accordance with applicable laws. Corrective action will be taken where warranted by the investigation. Any concerns reported are expected to be in good faith and will not be subject to retaliatory action. Our Whistleblower Policy ensures that individuals may safely and confidentially report complaints and concerns regarding, but not limited to, accounting practices, internal auditing controls or auditing matters, ESG matters, or infringement of the Company's Code of Conduct and Ethics policies, without the fear of victimization, discrimination or disadvantage. In addition, annually our external auditors will conduct tests to confirm that our Whistleblower Policy is operative.
+In 2020, there was one reported case of grievance through the whistleblower program. The case was investigated and resolved between all parties, and the matter was closed in October 2020.
+More about our Whistleblower Policy is available on our corporate website
+(https://www.touchstoneexploration.com/governance/whistleblower-policy).
+ESTMA The Extractive Sector Transparency Measures Act ("ESTMA") was enacted by the Government of Canada. ESTMA delivers on Canada's international commitments to contribute to global efforts to increase transparency and deter corruption in the extractive sector. ESTMA requires Canadian extractive entities to publicly disclose, on an annual basis, specific payments made to all governments in Canada and abroad.
+Payments reported in our 2020 ESTMA report reflect payments made by Touchstone and its subsidiaries and are in Canadian dollars by converting Trinidad and Tobago dollars. In 2020, C$8,831,000 were paid for royalties, C$2,200,000 in taxes and C$2,158,000 in other fees using the average 2020 exchange rate of 1 TTD = C$0.1983.
+Our annual ESTMA filings are available on our corporate website (https://www.touchstoneexploration.com/investors/estmareports).
+2020 Sustainability Report 50 In 2020
+C$8,831,000 in royalty payments
+C$2,200,000 in taxes
+C$2,158,000 in other fees
+US$101,333,000 in royalty payments
+TTEITI The Company is proud to participate in the Trinidad and Tobago Extractive Industries Transparency Initiative ("TTEITI"). The TTEITI encompasses a voluntary coalition of stakeholders (governments, extractive companies and civil society) working together to improve disclosure and accountable management of the revenues earned from the extractive sector. Its practices are recognized as the global gold standard for transparency and accountability in the management of extractive industries. The Extractive Industries Transparency Initiative is headquartered in Oslo, Norway, and the initiative is currently being implemented in over 50 countries worldwide.
+To date, the TTEITI has published seven reports, with the latest covering the October 1, 2017 to September 30, 2018 period. During this period, the Company's Trinidad-based subsidiaries reported an aggregate TT$8,964,266 in government payments.
+As of December 31, 2020, Touchstone has historically paid the following amounts in royalties and in petroleum taxes: Additional information on the Company's income taxes and royalty payments can be found in its 2020 annual information form available on our corporate website (www.touchstoneexploration.com) and under our profile on SEDAR (www.sedar.com).
+2020 Sustainability Report 51
+US$49,130,000 in petroleum taxes
+APPENDIX "A" - DATA AND INDEX TABLES
+GRI TABLE Disclosure 305-1: Direct (Scope 1) GHG emissions Disclosure 305-2: Energy indirect (Scope 2) GHG emissions Disclosure 305-4: GHG emissions intensity Disclosure 305-5: Reduction of GHG emissions Disclosure 305-6: Emissions of ozone-depleting substances (ODS) Disclosure 305-7: Nitrogen oxides (NOX), sulfur oxides (SOX), and other significant air emissions Disclosure 302-4: Reduction of energy consumption Disclosure 302-5: Reduction in energy requirements of products and services Environment: Climate change and GHG emissions Response, link or additional information
+2.1 TACKLING CLIMATE CHANGE IN OUR NEXT
+PHASE OF GROWTH > GHG GRI 2020
+PERFORMANCE METRICS Disclosure 305-3: Other indirect (Scope 3) GHG emissions 2020 Sustainability Report 52
+2.1 TACKLING CLIMATE CHANGE IN OUR NEXT
+PHASE OF GROWTH > GHG GRI 2020
+PERFORMANCE METRICS Scope 3 emissions were not included due to the uncertainty of third-party data gathering.
+2.1 TACKLING CLIMATE CHANGE IN OUR NEXT PHASE OF GROWTH > APPROACH > 2020 Baseline calculations
+2.1 TACKLING CLIMATE CHANGE IN OUR NEXT
+PHASE OF GROWTH > GHG GRI 2020
+PERFORMANCE METRICS
+2.1 TACKLING CLIMATE CHANGE IN OUR NEXT
+PHASE OF GROWTH > POLICIES, INITIATIVES AND ACTION PLANS > Drilling
+2.1 TACKLING CLIMATE CHANGE IN OUR NEXT
+PHASE OF GROWTH >POLICIES, INITIATIVES AND ACTION PLANS > Facilities
+2.1 TACKLING CLIMATE CHANGE IN OUR NEXT
+PHASE OF GROWTH > POLICIES, INITIATIVES AND ACTION PLANS > Additional initiatives ODS were not included in this report as they were considered minimal and non-relevant for our material operations.
+These GHG components were not included in this report as they were considered minimal and non- relevant for our material operations.
+2.1 TACKLING CLIMATE CHANGE IN OUR NEXT
+PHASE OF GROWTH > POLICIES, INITIATIVES AND ACTION PLANS > Drilling
+2.1 TACKLING CLIMATE CHANGE IN OUR NEXT
+PHASE OF GROWTH > POLICIES, INITIATIVES AND ACTION PLANS > Facilities
+2.1 TACKLING CLIMATE CHANGE IN OUR NEXT
+PHASE OF GROWTH > POLICIES, INITIATIVES AND ACTION PLANS > Additional initiatives
+2.1 TACKLING CLIMATE CHANGE IN OUR NEXT
+PHASE OF GROWTH > POLICIES, INITIATIVES AND ACTION PLANS > Drilling
+2.1 TACKLING CLIMATE CHANGE IN OUR NEXT
+PHASE OF GROWTH > POLICIES, INITIATIVES AND ACTION PLANS > Facilities Disclosure 303-1: Interactions with water as a shared resource Disclosure 303-2: Management of water discharge- related impacts Disclosure 303-3: Water withdrawal Disclosure 303-4: Water discharge Disclosure 303-5: Water consumption Disclosure 306-2: Management of significant waste- related impacts Disclosure 403-1: Occupational health and safety management system Disclosure 403-5: Worker training on occupational health and safety Disclosure 403-7: Prevention and mitigation of occupational health and safety impacts directly linked by business relationships Disclosure 413-1: Operations with local community engagement, impact assessments, and development programs Environment: Water and waste management Response, link or additional information
+2.2 MINIMIZING WATER AND WASTE IN OUR NEXT
+PHASE OF GROWTH > 2020 WATER METRICS
+SUMMARY Disclosure 306-1: Waste generation and significant waste-related impacts Disclosure 306-3: Waste generated
+2.2 MINIMIZING WATER AND WASTE IN OUR NEXT
+PHASE OF GROWTH > APPROACH Social: Occupational health and safety Response, link or additional information
+3.1 ENSURING A ZERO INJURY WORKPLACE >
+APPROACH
+3.1 ENSURING A ZERO INJURY WORKPLACE >
+POLICIES, ACTION PLANS AND INITIATIVES Disclosure 403-2: Hazard identification, risk assessment, and incident investigation Disclosure 403-9: Work-related injuries
+3.1 ENSURING A ZERO INJURY WORKPLACE >
+PERFORMANCE Disclosure 403-10: Work-related ill health No current classification Social: Local communities Response, link or additional information Disclosure 413-2: Operations with significant actual and potential negative impacts on local communities
+3.2 SUPPORTING LOCAL COMMUNITIES 2020 Sustainability Report 53
+2.2 MINIMIZING WATER AND WASTE IN OUR NEXT
+PHASE OF GROWTH > APPROACH
+2.2 MINIMIZING WATER AND WASTE IN OUR NEXT
+PHASE OF GROWTH > Our water performance in
+2.2 MINIMIZING WATER AND WASTE IN OUR NEXT
+PHASE OF GROWTH > APPROACH
+2.2 MINIMIZING WATER AND WASTE IN OUR NEXT
+PHASE OF GROWTH > Our water performance in
+2.2 MINIMIZING WATER AND WASTE IN OUR NEXT
+PHASE OF GROWTH > PERFORMANCE > Water GRI
+2020 performance metrics
+2.2 MINIMIZING WATER AND WASTE IN OUR NEXT
+PHASE OF GROWTH > PERFORMANCE > Water GRI
+2020 performance metrics
+2.2 MINIMIZING WATER AND WASTE IN OUR NEXT
+PHASE OF GROWTH > APPROACH
+2.2 MINIMIZING WATER AND WASTE IN OUR NEXT
+PHASE OF GROWTH > POLICIES, INITIATIVES AND ACTION PLANS > Waste minimization procedure
+3.1 ENSURING A ZERO INJURY WORKPLACE >
+POLICIES, ACTION PLANS AND INITIATIVES
+3.1 ENSURING A ZERO INJURY WORKPLACE >
+APPROACH
+3.1 ENSURING A ZERO INJURY WORKPLACE >
+POLICIES, ACTION PLANS AND INITIATIVES
+3.1 ENSURING A ZERO INJURY WORKPLACE >
+APPROACH
+3.1 ENSURING A ZERO INJURY WORKPLACE >
+POLICIES, ACTION PLANS AND INITIATIVES
+3.2 SUPPORTING LOCAL COMMUNITIES Disclosure 401-1: New employee hires and employee turnover Total number of new employees in Trinidad in 2020 Total number of new employees in Canada in 2020 Total number of new female employees in 2020 Total number of new male employees in 2020 Total number of new employees under 30 in 2020 Total number of new employees 30-50 in 2020 Total number of new employees over 50 in 2020 Total number of employee turnover in Trinidad in 2020 Total number of employee turnover in Canada in 2020 Total number of female employee turnover in 2020 Total number of male employee turnover in 2020 Total number of employee turnover under 30 in 2020 Total number of employee turnover 30-50 in 2020 Total number of employee turnover over 50 in 2020 Disclosure 401-2: Benefits provided to full-time employees that are not provided to temporary or part- time employees Total number of male employees that were entitled to parental leave in 2020 Total number of female employees that took parental leave in 2020 Total number of male employees that took parental leave in 2020 Total number of female employees that returned to work after parental leave in 2020 Total number of male employees that returned to work after parental leave in 2020 Total number of female employees that returned to work after parental leave are still employed 12 months after Total number of male employees that returned to work after parental leave are still employed 12 months after Percentage of female employees that returned to work after parental leave 100% Percentage of male employees that returned to work after parental leave 100% Disclosure 404-1: Average hours of training per year per employee Disclosure 404-2: Programs for upgrading employee skills and transition assistance programs Disclosure 404-3: Percentage of employees receiving
+regular performance and career development reviews Disclosure 412-2: Employee training on human rights policies or procedures Social: Empowering people Response, link or additional information
+3.3 EMPOWERING OUR PEOPLE > POLICES, INITIATIVES AND ACTION PLANS > Compensation and benefits Disclosure 401-3: Parental leave Total number of female employees that were entitled to parental leave in 2020
+3.3 EMPOWERING OUR PEOPLE > POLICIES, INITIATIVES AND ACTION PLANS > Training and development Disclosure 406-1: Incidents of discrimination and corrective actions taken
+3.3 EMPOWERING OUR PEOPLE > POLICIES, INITIATIVES AND ACTION PLANS > Human rights Disclosure 412-1: Operations that have been subject to human rights reviews or impact assessments 2020 Sustainability Report 54
+3.3 EMPOWERING OUR PEOPLE > POLICIES, INITIATIVES AND ACTION PLANS > Training and development
+3.3 EMPOWERING OUR PEOPLE > POLICIES, INITIATIVES AND ACTION PLANS > Training and development We did not conduct a human rights assessment in 2020.
+3.3 EMPOWERING OUR PEOPLE > POLICIES, INITIATIVES AND ACTION PLANS > Human rights Disclosure 412-3: Significant investment agreements and contracts that include human rights clauses or that underwent human rights screening
+Disclosure 102-18: Governance structure Disclosure 102-19: Delegating authority Disclosure 102-20: Executive-level responsibility for economic, environmental and social topics 46 master service agreements that have clauses within the agreements that hold the contractor accountable to comply with Company, governmental and statutory regulations, which include human rights
+Governance: Corporate governance and ESG accountability Response, link or additional information 2020 Sustainability Report 55
+4.0 EMBEDDING RESPONSIBLE BEHAVIOUR
+THROUGHOUT THE COMPANY
+GOVERNANCE
+GOVERNANCE > VISION AND VALUES STATEMENT
+GOVERNANCE > BOARD OF DIRECTORS
+GOVERNANCE > BOARD OF DIRECTORS > Board composition
+GOVERNANCE > BOARD OF DIRECTORS > Board skills and experience
+GOVERNANCE > BOARD OF DIRECTORS > Director continuing education
+GOVERNANCE > BOARD OF DIRECTORS > Board composition OPPORTUNITIES > Board oversight of ESG matters OPPORTUNITIES > HSSE Committee
+4.0 EMBEDDING RESPONSIBLE BEHAVIOUR
+THROUGHOUT THE COMPANY
+GOVERNANCE > BOARD OF DIRECTORS > Strategic planning and regular assessments
+OPPORTUNITIES OPPORTUNITIES > Board oversight of ESG matters OPPORTUNITIES > HSSE Committee
+Disclosure 102-22: Composition of highest governance body and its committees
+Governance: Government relations and political Disclosure 415-1: Political contributions advocacy Response, link or additional information 2020 Sustainability Report 56 OPPORTUNITIES > Management's responsibility over ESG matters OPPORTUNITIES > Disclosure Committee
+GOVERNANCE > KEY ESG GOVERNANCE
+INITIATIVES
+4.2 BEING A RESPONSIBLE CORPORATE CITIZEN
+GOVERNANCE > BOARD OF DIRECTORS
+GOVERNANCE > BOARD OF DIRECTORS > Board composition
+GOVERNANCE > BOARD OF DIRECTORS > Board skills and experience
+GOVERNANCE > BOARD OF DIRECTORS > Director continuing education OPPORTUNITIES > Board oversight of ESG matters OPPORTUNITIES > HSSE Committee OPPORTUNITIES > Disclosure Committee
+4.2 BEING A RESPONSIBLE CORPORATE CITIZEN
+4.2 BEING A RESPONSIBLE CORPORATE CITIZEN >
+POLITICAL CONTRIBUTIONS
+4.2 BEING A RESPONSIBLE CORPORATE CITIZEN >
+REGULATORY COMPLIANCE
+4.3 EMBEDDING AN ETHICAL APPROACH TO
+BUSINESS Disclosure 205-1: Operations assessed for risks related to corruption Disclosure 205-2: Communication and training about anti-corruption policies and procedures
+Governance: Anti-corruption and ethics Response, link or additional information
+4.3 EMBEDDING AN ETHICAL APPROACH TO
+BUSINESS
+4.3 EMBEDDING AN ETHICAL APPROACH TO
+BUSINESS > DISCLOSURE CONFIDENTIALITY AND
+TRADING POLICY
+4.3 EMBEDDING AN ETHICAL APPROACH TO
+BUSINESS > WHISTLEBLOWER POLICY Disclosure 205-3: Confirmed incidents of corruption and actions taken
+4.3 EMBEDDING AN ETHICAL APPROACH TO
+BUSINESS > WHISTLEBLOWER POLICY 2020 Sustainability Report 57 OPPORTUNITIES > HSSE Committee OPPORTUNITIES > Shareholder alignment OPPORTUNITIES > Annual incentive plan OPPORTUNITIES > Disclosure Committee
+4.3 EMBEDDING AN ETHICAL APPROACH TO
+BUSINESS
+4.3 EMBEDDING AN ETHICAL APPROACH TO
+BUSINESS > DISCLOSURE CONFIDENTIALITY AND
+TRADING POLICY
+4.3 EMBEDDING AN ETHICAL APPROACH TO
+BUSINESS > WHISTLEBLOWER POLICY
+4.3 EMBEDDING AN ETHICAL APPROACH TO
+BUSINESS > ESTMA
+4.3 EMBEDDING AN ETHICAL APPROACH TO
+BUSINESS > TTEITI EM-MD-110a.1 Greenhouse Gas Emissions EM-MD-110a.2 Air Quality EM-EP-120a.1 EM-EP-140a.1 EM-EP-140a.2 Water Management EM-EP-140a.3 EM-EP-140a.4
+SASB TABLE As evidenced by this inaugural Sustainability Report, we are committed to be more transparent about our
+non-financial metrics. For those seeking to focus specifically on comparing our performance against our peers, we include the following SASB disclosure. This appendix includes all disclosures for the 2020 year as defined by the SASB framework for "oil and gas - exploration and production".
+This is our first SASB disclosure, and we expect it to evolve over time. Where noted, in accordance with SASB Standards Application Guidance section 2.2, certain information is excluded. Where possible, we include the rationale for this as the information is either not considered material, is privileged or confidential, or is not currently collected in a manner wholly correlative with the relevant SASB metric.
+SASB topic SASB metric Accounting metric Response, link or additional Gross global Scope 1 emissions, percentage methane, percentage covered under emissions-limiting regulations Discussion of long-term and short-term strategy or plan to manage Scope 1 emissions, emissions reduction targets,
+and an analysis of performance against those targets Air emissions of the following pollutants: (1) NOx (excluding N2O), (2) SOx, (3) volatile organic compounds (VOCs), and (4) particulate matter
+(PM10) (1) Total fresh water withdrawn, (2) total fresh water consumed, percentage of each in regions with high or extremely high baseline water stress Volume of produced water and flowback generated; percentage (1) discharged, (2) injected, (3) recycled; hydrocarbon content in discharged water Percentage of hydraulically fractured wells for which there is public disclosure of all fracturing fluid chemicals used Percentage of hydraulic fracturing sites where ground or surface water quality 2020 Sustainability Report 58
+2.1 TACKLING CLIMATE CHANGE IN
+OUR NEXT PHASE OF GROWTH >
+GHG SASB 2020 PERFORMANCE
+METRICS
+2.1 TACKLING CLIMATE CHANGE IN
+OUR NEXT PHASE OF GROWTH >
+POLICIES, INITIATIVES AND ACTION PLANS > Drilling
+2.1 TACKLING CLIMATE CHANGE IN
+OUR NEXT PHASE OF GROWTH >
+POLICIES, INITIATIVES AND ACTION PLANS > Facilities
+2.1 TACKLING CLIMATE CHANGE IN
+OUR NEXT PHASE OF GROWTH >
+POLICIES, INITIATIVES AND ACTION PLANS > Additional initiatives
+4.1 DRIVING ACCOUNTABILITY AND
+GOOD GOVERNANCE > MANAGING
+ESG RISKS AND OPPORTUNITIES These GHG components were not included in this report as they were considered minimal and non-relevant for our material operations.
+2.2 MINIMIZING WATER AND WASTE
+IN OUR NEXT PHASE OF GROWTH >
+PERFORMANCE > Water SASB 2020
+performance metrics
+2.2 MINIMIZING WATER AND WASTE
+IN OUR NEXT PHASE OF GROWTH >
+PERFORMANCE > Water SASB 2020
+performance metrics Not applicable. Touchstone did not hydraulically fracture any wells in 2020.
+Not applicable. Touchstone did not hydraulically fracture any wells in 2020.
+EM-MD-160a.1 EM-MD-160a.2 Biodiversity Impacts EM-MD-160a.3 EM-MD-160a.4 EM-EP-210a.1 Security, Human Rights and Rights of Indigenous Peoples EM-EP-210a.2 EM-EP-210a.3 EM-EP-210b.1 Community Relations EM-EP-320a.1 Workforce Health and Safety EM-EP-320a.2 EM-EP-420a.1 Reserves Valuation and Capital Expenditures EM-EP-420a.2 SASB topic SASB metric Accounting metric Response, link or additional deteriorated compared to a baseline Description of environmental management policies and practices for active operations Percentage of land owned, leased, and/or operated within areas of protected conservation status or endangered species habitat Terrestrial acreage disturbed; percentage of impacted area restored Number and aggregate volume of hydrocarbon spills, volume in Arctic, volume in Unusually Sensitive Areas (USAs), and volume recovered Percentage of (1) proved and (2) probable reserves in or near areas of conflict Percentage of (1) proved and (2) probable reserves in or near indigenous land Discussion of engagement processes and due diligence practices with respect to human rights, indigenous rights, and operation in areas of conflict Discussion of process to manage risks and opportunities associated with community rights and interests EM-EP-210b.2 Number and duration of non- technical delays 2, 3.1 days (1) Total recordable incident rate (TRIR), (2) fatality rate, (3) near miss frequency rate (NMFR), and (4) average hours of health, safety, and emergency response training for (a) full-time employees, (b) contract employees, and (c) short-service employees Discussion of management systems used to integrate a culture of safety throughout the exploration and production lifecycle Sensitivity of hydrocarbon reserve levels to future price projection scenarios that account for a price on carbon emissions Estimated carbon dioxide emissions embedded in proved hydrocarbon reserves 2020 Sustainability Report 59 Unable to disclose. We do not currently have the measurement and reporting systems in place to track this metric.
+Unable to disclose. We do not currently have the measurement and reporting systems in place to track this metric.
+Unable to disclose. We do not currently have the measurement and reporting systems in place to track this metric.
+Unable to disclose. We do not currently have the measurement and reporting systems in place to track this metric.
+0% of our operations are in or near areas of conflict.
+0% of our operations are in or near indigenous land.
+3.3 EMPOWERING OUR PEOPLE >
+POLICIES, INITIATIVES AND ACTION PLANS > Human rights
+3.2 SUPPORTING LOCAL
+COMMUNITIES > POLICIES,
+INITIATIVES AND ACTION PLANS > Supporting local programs > Local communities
+3.1 ENSURING A ZERO INJURY
+WORKPLACE > PERFORMANCE
+3.1 ENSURING A ZERO INJURY
+WORKPLACE > POLICIES, ACTION
+PLANS AND INITIATIVES Unable to disclose. This data is not currently measured and reported internally.
+Unable to disclose. This data is not currently measured and reported internally.
+EM-EP-420a.3 EM-EP-420a.4 EM-EP-510a.1 Business Ethics and Transparency EM-EP-510a.2 Legal and Regulatory Management EM-EP-530a.1 SASB topic SASB metric Accounting metric Response, link or additional Amount invested in renewable energy; revenue generated by renewable energy sales Discussion of how price and demand for hydrocarbons and/or climate regulation influence the capital expenditure strategy for exploration, acquisition, and development of assets Percentage of (1) proved and (2) probable reserves in countries that have the 20 lowest rankings in Transparency International's Corruption Perceptions Index Description of the management system for prevention of corruption and bribery throughout the value chain Discussion of corporate positions related to government regulations and/or policy proposals that address environmental and social factors affecting the industry 2020 Sustainability Report 60 Unable to disclose. This data is not currently measured and reported internally.
+Unable to disclose. This data is not currently measured and reported internally.
+4.3 EMBEDDING AN ETHICAL
+APPROACH TO BUSINESS
+4.1 DRIVING ACCOUNTABILITY AND
+GOOD GOVERNANCE > VISION AND
+VALUES STATEMENT
+4.1 DRIVING ACCOUNTABILITY AND
+GOOD GOVERNANCE > MANAGING
+ESG RISKS AND OPPORTUNITIES > Disclosure Committee
+4.3 EMBEDDING AN ETHICAL
+APPROACH TO BUSINESS
+4.3 EMBEDDING AN ETHICAL
+APPROACH TO BUSINESS >
+DISCLOSURE CONFIDENTIALITY AND
+TRADING POLICY
+4.3 EMBEDDING AN ETHICAL
+APPROACH TO BUSINESS >
+WHISTLEBLOWER POLICY
+4.1 DRIVING ACCOUNTABILITY AND
+GOOD GOVERNANCE > BOARD OF
+DIRECTORS
+4.1 DRIVING ACCOUNTABILITY AND
+GOOD GOVERNANCE > MANAGING
+ESG RISKS AND OPPORTUNITIES
+4.1 DRIVING ACCOUNTABILITY AND
+GOOD GOVERNANCE > MANAGING
+ESG RISKS AND OPPORTUNITIES > HSSE Committee
+4.1 DRIVING ACCOUNTABILITY AND
+GOOD GOVERNANCE > MANAGING
+ESG RISKS AND OPPORTUNITIES > Management's responsibility over ESG matters
+4.1 DRIVING ACCOUNTABILITY AND
+GOOD GOVERNANCE > MANAGING
+ESG RISKS AND OPPORTUNITIES > Disclosure Committee EM-EP-540a.1 Critical Incident Management EM-EP-540a.2
+EM-EP-000.A Activity Metrics Describe the Board's oversight of climate- related risks and opportunities
+Governance SASB topic SASB metric Accounting metric Response, link or additional Process Safety Event (PSE) rates for Loss of Primary Containment (LOPC) of greater consequence (Tier 1) Description of management systems used to identify and mitigate catastrophic and tail- end risks
+2.1 TACKLING CLIMATE CHANGE IN
+OUR NEXT PHASE OF GROWTH > APPROACH > 2020 Baseline calculations
+EM-EP-000.B Number of offshore sites Not applicable. All onshore.
+EM-EP-000.C Number of onshore sites Not applicable. All onshore.
+TCFD TABLE Production of: (1) oil, (2) natural gas, (3) synthetic oil, and (4) synthetic gas Topic Recommendation Description Response Discuss the processes and frequency by which the board and/or board committees (e.g., audit, risk, or other committees) are informed about climate-related issues.
+2020 Sustainability Report 61
+4.1 DRIVING ACCOUNTABILITY AND
+GOOD GOVERNANCE > KEY ESG
+GOVERNANCE INITIATIVES
+4.2 BEING A RESPONSIBLE
+CORPORATE CITIZEN
+4.2 BEING A RESPONSIBLE
+CORPORATE CITIZEN >
+REGULATORY COMPLIANCE Unable to disclose. This data is not currently measured and reported internally.
+Unable to disclose. This data is not currently measured and reported internally.
+BOARD OF DIRECTORS > Director continuing education
+BOARD OF DIRECTORS > Strategic planning and regular assessments
+OPPORTUNITIES > HSSE Committee Discuss whether the board and/or board committees consider climate-related issues when reviewing and guiding strategy, major plans of action, risk management policies, annual budgets, and business plans as well as setting the
+organization's performance objectives, monitoring
+BOARD OF DIRECTORS > Strategic planning and regular assessments
+GOOD GOVERNANCE > KEY Topic Recommendation Description Response implementation and
+performance, and overseeing major capital expenditures, acquisitions, and divestitures?
+How the board monitors and oversees progress against goals and targets for addressing climate-related issues?
+Discuss whether the organization has assigned climate-related responsibilities to management-level positions or committees; and, if so, whether such management positions or committees report to the board or a committee of the board and whether those responsibilities include Describe management's role in assessing and managing climate-related risks and opportunities 2020 Sustainability Report 62
+ESG GOVERNANCE
+INITIATIVES OPPORTUNITIES > Board oversight of ESG matters
+OPPORTUNITIES > HSSE Committee
+GOOD GOVERNANCE > KEY
+ESG GOVERNANCE
+INITIATIVES OPPORTUNITIES > Board oversight of ESG matters
+OPPORTUNITIES > HSSE Committee
+OPPORTUNITIES > Shareholder alignment OPPORTUNITIES > Annual incentive plan
+OPPORTUNITIES > HSSE Committee Strategy Topic Recommendation Description Response assessing and/or managing climate-related issues?
+Provide a description of the associated organizational structure(s) and processes by which management is informed about climate-related issues.
+How management (through specific positions and/or management committees) monitors climate-related issues?
+Provide a description of what they consider to be the relevant short-, medium-, and long-term time horizons, taking into consideration the useful life of the organization's assets or infrastructure and the fact that climate-related issues often manifest themselves over the medium and longer terms.
+Describe the climate- related risks and opportunities the organization has identified over the short, medium and long-term A description of the specific climate-related issues for each time horizon (short-, medium*, and long-term) that could have a material financial impact on the organization 2020 Sustainability Report 63
+OPPORTUNITIES > Management's responsibility over ESG matters
+BOARD OF DIRECTORS > Board oversight of ESG matters
+OPPORTUNITIES > HSSE Committee
+OPPORTUNITIES > Management's responsibility over ESG matters
+4.2 BEING A RESPONSIBLE
+CORPORATE CITIZEN >
+REGULATORY COMPLIANCE
+OPPORTUNITIES > HSSE Committee
+4.2 BEING A RESPONSIBLE
+CORPORATE CITIZEN >
+REGULATORY COMPLIANCE ACTION PLANS > Physical risks ACTION PLANS > Physical risks ACTION PLANS > Transition risks Topic Recommendation Description Response A description of the process(es) used to determine which risks and opportunities could have a material financial impact on the organization Discuss how identified climate- related issues have affected their businesses, strategy, and financial planning (e.g., products and services, supply chain and/or value chain, adaptation and mitigation activities, investment in research and development, operations i.e., types of operations and location of facilities).
+Describe the impact of climate-related risks and opportunities on the organization's business, strategy and financial planning 2020 Sustainability Report 64
+OPPORTUNITIES
+DRIVING GROWTH RESPONSIBLY > A Message to Our Stakeholders ACTION PLANS > Physical risks ACTION PLANS > Operational management ACTION PLANS > Physical risks ACTION PLANS > Operational management
+OPPORTUNITIES Organizations should describe how climate-related issues serve as an input to their financial planning process, the time period(s) used, and how these risks and opportunities are prioritized. Organizations' disclosures should reflect a holistic picture of the interdependencies among the factors that affect their ability to create value over time.
+Organizations should also consider including in their disclosures the impact on financial planning in the following areas: operating costs and revenues, capital ACTION PLANS > Operational management
+OPPORTUNITIES Risk Management Topic Recommendation Description Response Describe the resilience of the organization's strategy, taking into consideration different climate related scenarios, include a 2°C or lower scenario Describe the organization's processes for identifying and assessing climate- related risks Describe the organization's processes expenditures and capital allocation, acquisitions or divestments, access to capital.
+If climate-related scenarios were used to inform the organization's strategy and financial planning, such scenarios should be described.
+Organizations should describe how resilient their strategies are to climate-related risks and opportunities, taking into consideration a transition to a lower-carbon economy consistent with a 2°C or lower scenario and, where relevant to the organization, scenarios consistent with increased physical climate-related risks.
+Organizations should consider discussing where they believe their strategies may be affected by climate-related risks and opportunities; how their strategies might change to address such potential risks and opportunities; and the climate-related scenarios and associated time horizon(s) considered.
+How relative significance of climate-related risks in relation to other risks is determined?
+Organizations should describe whether they consider existing and emerging regulatory requirements related to climate change (e.g., limits on emissions) as well as other relevant factors considered.
+Discuss the processes for assessing the potential size and scope of identified climate- related risks and definitions of risk terminology used or references to existing risk classification frameworks used.
+Organizations should describe their processes for managing climate-related risks, including 2020 Sustainability Report 65 ACTION PLANS > Operational management ACTION PLANS > Transition risks
+OPPORTUNITIES
+1.0 ABOUT THIS REPORT >
+REPORTING STANDARDS
+ACTION PLANS > Environmental policy
+OPPORTUNITIES
+1.0 ABOUT THIS REPORT >
+MATERIAL TOPICS AND
+PRIORITIES Topic Recommendation Description Response for managing climate- related risks Describe how processes for identifying, assessing, and managing climate- related risks are integrated into the organization's overall risk management Disclose the metrics used by the organization to assess climate-related risks and opportunities in line with its strategy and risk management process Metrics and Targets how they make decisions to mitigate, transfer, accept, or control those risks. In addition, organizations should describe their processes for prioritizing climate-related risks, including how materiality determinations are made within their organizations.
+How their processes for identifying, assessing, and managing climate-related risks are integrated into their overall risk management?
+APPROACH > 2020 Baseline calculations
+2.2 MINIMIZING WATER AND
+WASTE IN OUR NEXT PHASE
+OF GROWTH > 2020 WATER
+METRICS SUMMARY
+2.2 MINIMIZING WATER AND
+WASTE IN OUR NEXT PHASE
+OF GROWTH > POLICIES,
+INITIATIVES AND ACTION PLANS > Our water
+performance in 2020
+2.2 MINIMIZING WATER AND
+WASTE IN OUR NEXT PHASE
+OF GROWTH > 2020 WATER METRICS SUMMARY > Waste Where climate-related issues are material, organizations should consider describing whether and how related
+performance metrics are incorporated into remuneration policies.
+Organizations should provide the key metrics used to measure and manage climate- related risks and opportunities.
+Organizations should consider including metrics on climate- related risks associated with water, energy, land use, and waste management where relevant and applicable.
+2020 Sustainability Report 66
+1.0 ABOUT THIS REPORT >
+OUR APPROACH TO
+STAKEHOLDER
+ENGAGEMENT APPROACH > 2020 Baseline calculations
+ACTION PLANS > Environmental policy
+OPPORTUNITIES Not Applicable Topic Recommendation Description Response Where relevant, organizations should provide their internal carbon prices as well as climate-related opportunity metrics such as revenue from products and services designed for a lower-carbon economy.
+Metrics should be provided for historical periods to allow for trend analysis. In addition, where not apparent, organizations should provide a description of the methodologies used to calculate or estimate climate- related metrics.
+Organizations should provide their Scope 1 and Scope 2 GHG emissions and, if appropriate, Scope 3 GHG emissions and the related risks. GHG emissions should be calculated in line with the GHG Protocol methodology to allow for aggregation and comparability across organizations and jurisdictions.
+Disclose Scope 1, Scope 2 and, if appropriate, Scope 3 GHG emissions, and the related risks As appropriate, organizations should consider providing related, generally accepted industry specific GHG efficiency ratios. GHG emissions and associated metrics should be provided for historical periods to allow for trend analysis. In addition, where not apparent, organizations should provide a description of the methodologies used to calculate or estimate the metrics.
+2020 Sustainability Report 67 ACTION PLANS > Transition risks Not Applicable. Company's inaugural report.
+SCOPE 1 AND 2 EMISSIONS
+BREAKDOWN
+PHASE OF GROWTH > GHG
+GRI 2020 PERFORMANCE
+METRICS
+PHASE OF GROWTH > GHG
+SASB 2020 PERFORMANCE
+METRICS APPROACH > 2020 Baseline calculations
+PHASE OF GROWTH > GHG
+GRI 2020 PERFORMANCE
+METRICS
+PHASE OF GROWTH > GHG
+SASB 2020 PERFORMANCE
+METRICS Topic Recommendation Description Response Organizations should describe their key climate-related targets such as those related to GHG emissions, water usage, energy usage, etc., in line with anticipated regulatory requirements or market constraints or other goals.
+Other goals may include efficiency or financial goals, financial loss tolerances, avoided GHG emissions through the entire product life cycle, or net revenue goals for products and services designed for a lower-carbon economy. In describing their targets, organizations should consider including the following: whether the target is absolute or intensity based, time frames over which the target applies, base year from which progress is measured,
+and key performance indicators used to assess progress against targets.
+Where not apparent, organizations should provide a description of the methodologies used to calculate targets and measures.
+Describe the targets used by the organization to manage climate- related risks and opportunities and
+performance against targets 2020 Sustainability Report 68 APPROACH > 2020 Baseline calculations ACTION PLANS > Drilling ACTION PLANS > Facilities ACTION PLANS > Additional initiatives
+2.2 MINIMIZING WATER AND
+WASTE IN OUR NEXT PHASE
+OF GROWTH > POLICIES,
+INITIATIVES AND ACTION PLANS > Our water
+performance in 2020
+ABBREVIATIONS The following is a list of abbreviations that may be used in this Sustainability Report: Oil and gas measurement bbl(s) barrel(s) bbls/d barrels per day Mbbls thousand barrels Mcf thousand cubic feet Mcf/d thousand cubic feet per day MMcf million cubic feet MMcf/d million cubic feet per day MMBtu million British Thermal Units boe barrels of oil equivalent boe/d barrels of oil equivalent per day Mboe thousand barrels of oil equivalent Other
+AIM AIM market of the London Stock Exchange plc Board Board of Directors Brent Dated Brent C$ Canadian dollar
+ESG
+Environmental, social and governance
+GHG Greenhouse gas Heritage Heritage Petroleum Company Limited
+HSSE Health, safety, social and environmental
+MEEI Trinidad and Tobago Minister of Energy and Energy Industries
+NGC The National Gas Company of Trinidad and Tobago NGL(s) Natural gas liquid(s) Trinidad The Republic of Trinidad and Tobago
+TSX Toronto Stock Exchange
+TT$ Trinidad and Tobago dollar UK United Kingdom
+WTI Western Texas Intermediate $ or US$ United States dollar 2020 Sustainability Report 69
+ADVISORIES
+FORWARD-LOOKING STATEMENTS Certain information provided in this Sustainability Report may constitute forward-looking statements and information (collectively, "forward-looking statements") within the meaning of applicable securities laws. All statements and information, other than statements of historical fact, made by Touchstone that address activities, events, or developments that the Company expects or anticipates will or may occur in the future are forward-looking statements. Such forward-looking statements include, without limitation, forecasts, estimates, expectations and objectives for future operations and initiatives that are subject to assumptions, risks and uncertainties, many of which are beyond the control of the Company. Forward-looking statements are statements that are not historical facts and are generally, but not always, identified by the words "expects", "plans", "anticipates", "believes", "intends", "estimates", "projects", "potential" and similar expressions, or are events or conditions that "will", "would", "may", "could" or "should" occur or be achieved.
+Forward-looking statements and information involve significant risks, assumptions, uncertainties and other factors that may cause actual future results or anticipated events to differ materially from those expressed or implied in any forward-looking statements or information and, accordingly, should not be read as
+guarantees of future performance or results.
+Such statements represent the Company's internal projections, estimates or beliefs concerning, among other things, future growth, results of operations, production rates, production decline rates, the magnitude of and ability to recover oil and gas reserves, plans for and results of exploration, drilling and recompletion activities, well abandonment costs, the ability to secure necessary personnel, equipment and services,
+environmental matters, social matters, governance matters, health and safety matters, future commodity prices, changes to prevailing regulatory, human rights, employment, royalty, tax and environmental laws and regulations, the impact of competition, future capital and other expenditures (including the amount, nature and sources of funding thereof), future financing sources, business prospects and opportunities, risk that the Company will not be able to obtain contract extensions or fulfill the contractual obligations required to retain its rights to explore, develop and exploit any of its properties and risks related to lawsuits.
+Although the Company believes that the expectations reflected in the forward-looking statements are
+reasonable, it cannot guarantee future results, levels of activity, performance or achievement since such expectations are inherently subject to significant business, economic, operational, competitive, political and social uncertainties and contingencies. Many factors could cause the Company's actual results to differ materially from those expressed or implied in any forward-looking statements made by, or on behalf of, Touchstone.
+Statements relating to "reserves" are by their nature forward-looking statements, as they involve the implied assessment, based on certain estimates and assumptions, that the reserves described exist in the quantities predicted or estimated and can be profitably produced in the future. The recovery and reserve estimates of Touchstone's reserves provided herein are estimates only, and there is no guarantee that the estimated reserves will be recovered. As a consequence, actual results may differ materially from those anticipated in the forward-looking statements.
+Since forward-looking statements address future events and conditions, by their very nature they involve inherent risks and uncertainties. Actual results could differ materially from those currently anticipated due to a number of factors and risks. Certain of these risks are set out in more detail in the Company's 2020 Annual Information Form dated March 25, 2021 which has been filed on SEDAR and can be accessed at www.sedar.com.
+Forward-looking statements and other information contained herein concerning the oil and natural gas industry in the countries in which the Company operates and the Company's general expectations concerning this industry are based on estimates prepared by Management using data from publicly available industry sources as well as from resource reports, market research and industry analysis and on assumptions based on data and knowledge of this industry which the Company believes to be reasonable.
+However, this data is inherently imprecise, although generally indicative of relative market positions, market 2020 Sustainability Report 70
+shares and performance characteristics. While the Company is not aware of any material misstatements regarding any industry data presented herein, the oil and natural gas industry involves numerous risks and uncertainties and is subject to change based on various factors.
+Management has included the above summary of assumptions and risks related to forward-looking statements and other information provided in this Sustainability Report in order to provide Shareholders and investors with a more complete perspective on the Company's current and future operations and ESG
+initiatives, and such information may not be appropriate for other purposes. Actual results, performance or achievement could differ materially from that expressed in or implied by any forward-looking statements or information in this Sustainability Report, and accordingly, investors should not place undue reliance on any such forward-looking statements or information. Further, any forward-looking statement or information speaks only as of the date on which such statement is made, and Touchstone undertakes no obligation to update any forward-looking statements or information to reflect information, events, results, circumstances or otherwise after the date on which such statement is made or to reflect the occurrence of unanticipated events, except as required by law, including securities laws. All forward-looking statements and information contained in this Sustainability Report is qualified by such cautionary statements. New factors emerge from time to time, and it is not possible for Management to predict all of such factors and to assess in advance the impact of each such factor on Touchstone's business or the extent to which any factor, or combination of factors, may cause actual results to differ materially from those contained in any forward-looking statements.
+OIL AND GAS MEASURES Where applicable, natural gas has been converted to barrels of oil equivalent based on six thousand cubic feet to one barrel of oil. The barrel of oil equivalent rate is based on an energy equivalent conversion method primarily applicable at the burner tip, and given that the value ratio based on the current price of crude oil as compared to natural gas is significantly different than the energy equivalency of the 6:1 conversion ratio, utilizing the 6:1 conversion ratio may be misleading as an indication of value.
+OIL AND GAS MATTERS Any references in this Sustainability Report to production test rates and initial flow rates are useful in confirming the presence of hydrocarbons; however, such rates are not determinative of the rates at which
+the well will commence production and decline thereafter and are not indicative of long-term performance or of ultimate recovery. While encouraging, readers are cautioned not to place reliance on such rates in calculating the aggregate production for the Company.
+2020 Sustainability Report 71
+CORPORATE INFORMATION Directors Head Office Legal Counsel John D. Wright Touchstone Exploration Inc.
+Norton Rose Fulbright LLP Chair of the Board 4100, 350 7th Avenue SW Calgary, Alberta Calgary, Alberta, Canada London, United Kingdom Paul R. Baay
+T2P 3N9 Kenneth R. McKinnon Nunez and Co.
+Peter Nicol Port of Spain, Trinidad Beverley Smith Registered Office Stanley T. Smith 3700, 400 3rd Avenue SW Thomas E. Valentine Calgary, Alberta, Canada Transfer Agent and Registrar Harrie Vredenburg
+T2P 4H2 Odyssey Trust Company Calgary, Alberta Officers and Senior Operating Office Link Group Executives Touchstone Exploration London, United Kingdom Paul R. Baay (Trinidad) Ltd.
+President and Chief Executive Officer #30 Forest Reserve Road Fyzabad, Trinidad, W.I.
+UK Nominated Advisor and Scott Budau Joint Broker Chief Financial Officer Shore Capital Stock Exchange Listings London, United Kingdom James Shipka Toronto Stock Exchange Chief Operating Officer London Stock Exchange AIM Symbol: TXP UK Joint Broker Brian Hollingshead Canaccord Genuity Vice President Engineering and London, United Kingdom Business Development Auditor
+KPMG LLP Alex Sanchez Calgary, Alberta UK Public Relations Vice President Production and Camarco Environment London, United Kingdom Reserves Evaluator Cayle Sorge GLJ Ltd.
+Vice President Finance Calgary, Alberta 2020 Sustainability Report 72

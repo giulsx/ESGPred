@@ -1,5 +1,4 @@
-# dati e cache (troppo pesanti / privati per il repo)
-data/
+# dati e cache 
 cache/
 *.pt
 errori_*.csv

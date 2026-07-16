@@ -1,0 +1,505 @@
+FONTE: NYSE_ANET_2020.pdf 2020 Corporate Responsibility Report Copyright © Arista Networks, Inc. 2021. All rights reserved.
+A BOU T T HIS R E P OR T As the market in which Arista does business transforms, so do the expectations and standards of our customers, investors, employees, and communities in which we work. To ensure we step up to meet these expectations, we're proud to present our third Corporate Responsibility (CR) Report. This report demonstrates our commitment to the Arista Way, signifying our intentions to increase transparency regarding our
+environmental, social and governance performance.
+We plan to continue producing annual CR updates moving forward.
+This report has been prepared in accordance with the GRI Standards: Core Option, covering fiscal year 2020 (January 1 - December 31 2020), with multi-year trend data provided where possible.
+The report's scope includes all entities addressed in our financial statements and focuses on ESG topics relating to Arista's business operations.
+For more information about our sustainability programs, please visit our Sustainability webpage.
+We value all stakeholder feedback and encourage you to engage with us. To learn more about this
+report or to enquire about our ESG performance, please email sustainability@arista.com.
+ABOUT US Message From Jayshree Ullal Arista's Response to COVID-19 About Arista Our Customers Our Products Materiality Assessment
+GOVERNANCE Board of Directors Highlights
+Board Governance Risk Management Business with Integrity
+ENVIRONMENT Environmental Management System Efficient Offices Greenhouse Gas Emissions and Energy Waste Management Product Design and Efficiency Product Stewardship Product Packaging
+SOCIAL
+RESPONSIBILITY Doing Right by our Employees Community Engagement Employee Wellness and Culture Diversity and Inclusion Human Rights This report may contain forward-looking statements. All statements other than statements of historical fact are statements that could be deemed forward- looking statements. Forward-
+looking statements are subject to risks and uncertainties that could cause actual performance or results to differ materially from those expressed in the forward-looking statements including: our limited operating history and experience with developing and releasing new products; product, support or service quality problems; rapidly evolving changes in technology, customer requirements and industry standards as well as other risks stated in our filings with the SEC available on Arista's website at www.arista.com and the SEC's website at www.sec.gov. Arista disclaims any obligation to publicly update or revise any forward-looking statement to reflect events that occur or circumstances that exist after the date on which they were made.
+SUPPLY CHAIN Supply Chain Policy Supply Chain Responsibility
+CORPORATE
+RESPONSIBILITY
+GOALS Goal Progress Report Goals for 2021 - 2022
+GRI CONTENT INDEX
+SASB INDEX 2020 Arista Corporate Responsibility Report | 2
+A B O U T U S Message from Jayshree Ullal At Arista we have a set of core values we call the Arista Way. It is centered around one key principle: Always do the right thing for customers, employees and shareholders. The COVID-19 global pandemic has challenged us in ways that we never imagined. As we enter the post-pandemic world we will maintain our focus on reducing our carbon footprint while continuing to build cloud networks that further enable distributed workspaces around the world. We remain steadfast in our tenets and I am proud to say that Arista has upheld these principles in the face of uncertainty and monumental change.
+BUSINESS WITH INTEGRITY We remain committed to maintaining the highest level of professional and ethical standards in the conduct of our business around the world. Our cloud networking products, services and support are essential to the continued operation of critical infrastructure connecting people and businesses at a time when global communities are driven to physical isolation. We are committed to overcoming the challenges presented by this pandemic to support the continued operation of our networks and their ability to handle increasing demand.
+MINIMIZING DISRUPTION We are working proactively to minimize any disruptions and customer responsiveness remains our top priority.
+Arista has asked all employees globally to work from home with limited exceptions. Essential workers have access to our facilities as may be permitted under local laws after instituting additional health and safety measures to reduce their risk of COVID-19. We have taken measures to reduce supply chain disruptions by leveraging our multiple locations and multiple supplier capability more dramatically and by authorizing an increase in inventory levels.
+CULTURE AND COMMUNITY The rapid acceleration of COVID-19 developments across the world has been sudden and shocking. It has forced us to take a new perspective on gratitude for what we have, including our families, health and an opportunity to rethink our goals. We are focused on the welfare of our employees, customers and community. Core to our culture are these three goals: 1) Employee Health and Safety. Arista mobilized quickly in providing deep cleaning for essential workers in the office and using the latest video conference technology to keep remote workers connected.
+2) Healthy Hospitals and Happy Customers. Arista committed to working with key hospitals across the country to donate specific gear that makes new technology adoption possible. We are also working with all mission critical customers to support their infrastructure in this time of uncertainty and need.
+3) Serving the Community. The Arista Foundation took a leadership role in matching employee contributions early in the pandemic when food and blood shortages were taxing a system in crisis.
+We are deeply grateful to our employees, partners, customers and shareholders who have supported us and navigated through this unsettling time together.
+We remain committed to you all.
+Jayshree Ullal
+PRESIDENT AND CEO The COVID-19 global pandemic has challenged us this year in ways that we never imagined. I am proud to say that Arista has upheld these principles in the face of uncertainty and monumental change.
+2020 Arista Corporate Responsibility Report | 3
+A B O U T U S Arista's Response to COVID-19 As the news of increasing COVID-19 cases first emerged outside of China, it brought with it great uncertainty in early 2020. Arista leaders took decisive proactive actions to ensure the safety of our employees by launching COVID-19 company-wide policies and advising ALL global employees to pivot and virtually work-from-home ahead of most state, local, international closures and recommendations. After closing and securing our global offices, we shifted focus to relief by launching a Global Call to Action to give blood and plasma and facilitate employee donations to address hunger in our communities.
+EXECUTIVE TASK FORCE CHARTERED TO
+RESPOND TO COVID-19 CHALLENGES As an additional response, Arista immediately formed a Task Force with Executive level participation from HR, Legal, Facilities, IT chartered with developing policies, response procedures, safety training and protocols to ensure the safety of our customers, suppliers and employees. The Task Force efforts resulted in successfully returning selected essential employees back to HQ safely by the end of May and continues to drive improved capabilities, processes, programs and tools. Facilities improvements included: new lab spaces and seating protocols to ensure social distancing, changes to elevators & restroom capacities & walkway aisles and state-of-the-art improvements to airflow and air filtration systems.
+ARISTA SUPPORTS EMPLOYEE HEALTH
+AND WELLNESS Arista has maintained focus on supporting employee wellness throughout the crisis: • Arista launched a COVID-19 toolkit for employees and an on-going webinar series focused on providing information and resources about remote working, parenting and family, kids learning, physical health and nutrition and support through our Employee Assistance Program.
+• Arista accelerated our wellness offerings to support our global employees and quickly pivoted to an all virtual format. Regular content was provided multiple times per month to share practical wellness takeaways, strategies for stress reduction, and informative webinars.
+• In April 2021, Arista was one of the first companies in Silicon Valley to organize and host a drive- through COVID-19 vaccination clinic on-site at our Headquarters for approximately 400 of our employees and their dependents.
+ARISTA GIVES GENEROUSLY IN OUR
+GLOBAL COMMUNITIES In addition to our Healthy Hospital Program, developed to support community health in response to the pandemic, Arista rapidly conceptualized and implemented an Arista COVID-19 Giving Strategy to support: • COVID-19 Medical Research through substantial grants to Stanford Medical and Gladstone/UCSF.
+• Vital Global Community Aid through grants to the Red Cross, the World Health Organization, PM Cares India and the Temple Street Hospital, Dublin, Ireland.
+To close 2020, Arista launched our first Global Giving Challenge to End World Hunger by encouraging employees to give to local food banks and aid organizations in their communities including: Second Harvest of Silicon Valley; Feeding America; NH Food Bank; Central Texas Food Bank; Food Bank of Central & Eastern North Carolina; the Red Cross; FoodCloud Ireland; PM Cares; and Foodbank Australia. In alignment with our Arista Way corporate culture of giving back, we were able to raise funds to provide over 1.1 million meals to those in need because of COVID-19, globally- surpassing our aggregate total of all previous fundraisers.
+2020 Arista Corporate Responsibility Report | 4
+A B O U T U S
+A BOU T
+A RIS TA Arista Networks is an industry leader in software-driven cloud networking solutions for large data center and campus environments.
+Arista's award-winning platforms deliver availability, agility, automation analytics and security through CloudVision® and Arista EOS®, an advanced network operating system. For more information visit www.arista.com.
+2004 - 2010 Early Trials Bing L3 ECMP Network 10G 2010 - 2012 Cloud Designs Automation Multi-tier Layer3 Azure Network Founded Number of Customers 7,000+ Revenue $2.32 billion Total Global Employees 2,613 High-speed Storage Transition from 10G to 40G across entire network Software Defined WAN Traffic engineered WAN with in-house controller or "SWAN" transitioning to 40G Number of Offices 15 offices 8 countries We are headquartered in Santa Clara, California, with global offices in Austin - Texas, Sydney - Australia, Bangalore and Pune - India, Dublin and Shannon - Ireland, Malaysia, Nashua - New Hampshire, Cary - North Carolina, San Francisco - California, Singapore, Vancouver - Canada, New York - New York, and Seongnamsi - Korea.
+Regional Spines Innovation in 100G optical technology that enabled massive 100G Regional Fabrics across the globe 2017 - 2018 Security and Encryption Regional fabrics and regional datacenters equipped with high-speed crypto technology 2019 - 2020 More Transformation Natural transition to 400G networks * Numbers are as of 12.31.2020 2021 - 2022 Client to Cloud Enterprise Cognitive Campus, AI-Fabrics, OSFP,
+400G ZR, 2.5M Routes 2020 Arista Corporate Responsibility Report | 5 2020 Arista Corporate Responsibility Report | 5
+A B O U T U S Our Customers Our customers include leading global technology companies in financials, web 2.0 and cloud/service providers, building public and private cloud computing systems. We build scalable datacenters for many Fortune 500 companies and deliver products worldwide through distribution partners, systems integrators and resellers with a strong dedication to partner and customer success.
+Our Products
+We are a leader in building scalable, high-performance and ultra-low latency cloud networks with low power consumption and a small footprint for modern datacenter and campus environments.
+We have disrupted the market with two significant innovations. Our principal invention is an advanced network operating system, Arista EOS® (Extensible Operating System), that is built from the ground-up on a standards-based open architecture that delivers high reliability and unique programmability at all system levels. The system allows integration with third-party software to achieve best-of-breed solutions in multi-vendor networks. Our other key innovation is the exclusive use of best-of-breed merchant silicon that enables open standards-based networking with rapid time-to-market. Our products are available worldwide directly and through partners.
+In 2020, Arista expanded its Cognitive Campus portfolio with the new 750 Series modular chassis for enhanced security solutions and simplified automation workflows.
+Arista introduced its optical line system for 400G, Arista OSFP-LS, which is a highly compact, low power and cost effective solution for increasing bandwidth between data centers without the need for external optical line systems.
+reference our latest SEC filings.
+For more information on Arista's
+financial performance, please visit our Investor Relations webpage to
+A B O U T U S Materiality Assessment
+DETERMINING MATERIALITY Our corporate responsibility report is an important opportunity for us to enhance our disclosure on key
+environmental, social, and governance (ESG) topics that our internal and external stakeholders deem significant. To assess which topics to include in this report, we undertook a high-level materiality exercise in 2019 to identify material ESG topics that represent a strategic priority for our business based on the significance of potential financial and reputation impacts.
+We may experience these impacts directly, for example by their operational impact to our buildings, employees, or suppliers, or indirectly due to the influence they have on our stakeholders and their assessments of our company.
+Lower priority topics that we do not consider as material to our business but are still of interest to our stakeholders are also disclosed in our GRI Content Index. Our SEC filings and Annual Reports provide regular insights into our business and financial
+performance, and address material risks as defined by SEC whereby a reasonable shareholder would deem the risk important.
+Environmental Social • Product Materials • Responsible Supply Chains • Climate Change • Employee Morale & • Product & Packaging Engagement Design • Diversity & Inclusion • Waste Management
+APPROACH AND RESULTS Our analysis included a peer review process, evaluation of external stakeholder inputs, and an internal stakeholder feedback session to validate the list of material corporate responsibility topics.
+The assessment resulted in nine broad themes for which we disclose our management approach and response within the narrative of this report.
+Governance • Ethical Business Practices • Regulatory Compliance 2020 Arista Corporate Responsibility Report | 7
+G O V E R N A N C E
+GO V ER N A NC E
+We believe that good governance leads to high board effectiveness, promotes the long-term interests of our shareholders, strengthens the accountability of the board of directors and management, and improves our standing as a trusted member of the communities we serve. High standards and rigorous policies ensure that Arista's activities undertaken to pursue our objectives are aligned with responsible conduct and ethics.
+Our Board of Directors are the gatekeepers of these standards, providing accountability, objectivity, perspective, and judgment when
+monitoring performance, in addition to standard duties such as providing oversight in the formation of the long term strategic, financial and organizational goals of the Company and of the plans designed to achieve those goals.
+% Board of Directors Highlights I N D E P E N D E E L N A T M
+TOTAL
+BOARD
+SIZE E D F I R % E C T O E R L S A M % 12.5% 4− 6 years 12.5% 75%
+TENURE 37%
+DIVERSITY Gender or Ethnic Diversity 63% Our Board of Directors are the gatekeepers of these standards, providing accountability, objectivity, perspective, and judgment when
+monitoring performance.
+* In July 2020, Arista added a new board member, bringing our total board size to eight, three of whom are female (37%).
+1− 3 years 7+ years 25% 75%
+INDEPENDENCE Independence Non-Independence 2020 Arista Corporate Responsibility Report | 8 Arista Corporate Responsibility Report | 8
+G O V E R N A N C E
+Board Governance Our board is comprised of 8 industry veterans with extensive experience in the technology sector, including six independent members, our CEO Jayshree Ullal and Founder, Chief Development Officer and Chairman Andreas Bechtolsheim. This technical expertise has been vital in steering the growth of our company.
+We believe that diversity with respect to tenure is important in order to provide for both fresh perspectives and deep experience and knowledge of the Company.
+Our nominating and corporate governance committee considers diversity and a broad range of backgrounds and experiences in making determinations regarding nominations of directors.
+COMPENSATION Executive Compensation Refer to Executive Compensation section on page 34 in our 2021 Notice and Proxy Statement and 2020 Annual Report Description of executives' claw-back provisions Refer to Executive Compensation section on page 51 in our 2021 Notice and Proxy Statement and 2020 Annual Report
+OWNERSHIP & BUSINESS PRACTICE Stock Ownership Refer to Executive Compensation section on page 51 in our 2021 Notice and Proxy Statement and 2020 Annual Report
+AUDIT COMMITTEE Audit committee members satisfy the independence criteria set forth in Rule 10A-3 under the Securities Exchange Act of 1934, as amended (the ''Exchange Act''), and the listing standards of the New York Stock Exchange. In addition, compensation committee members also satisfy the independence criteria set forth under the listing standards of the New York Stock Exchange and SEC rules and regulations.
+For more information on our governing committees, senior management, and related
+governance documents, please visit the
+Corporate Governance page of our website.
+Top row, left to right Kelly Battles, Board Member; Andreas Bechtolsheim, Founder, Chief Development Officer and Chairman; Charles Giancarlo, Board Member; Ann Mather, Board Member Bottom row, left to right Dan Scheinman, Board Member and Lead Independent Director; Mark Templeton, Board Member; Nikos Theodosopoulos, Board Member; Jayshree V. Ullal, President and Chief Executive Officer and Board Member 2020 Arista Corporate Responsibility Report | 9
+G O V E R N A N C E Risk Management Risk is inherent with every business, and we face a number of risks, including strategic, financial, business and operational, legal and compliance, and reputational.
+We have designed and implemented processes to manage risk in our operations. Management is responsible for the day-to-day management of risks the Company faces while our board of directors has responsibility for the oversight of risk management.
+Our board committees assist our board of directors in fulfilling its oversight responsibilities in certain areas of risk. The adjacent chart illustrates the responsibilities of our board and board committees in overseeing risk in our operations.
+Business with Integrity We are committed to maintaining the highest level of professional and ethical standards in the conduct of our business around the world. Our reputation for honesty, integrity, and fair dealing is an important component of our success and the personal satisfaction of our employees.
+Ethical behavior is the cornerstone to a company's well-earned success. We've set policies and procedures in place to ensure that our operations, employees, and suppliers are held to rigorous standards regarding their conduct and compliance with expectations and regulations.
+BOARD OF DIRECTORS • Meets with CEO and other members of the senior management team at quarterly meetings of our board of directors where they discuss strategy and as designed.
+risks facing the Company.
+AUDIT COMMITTEE • Assists in the areas of internal control over financial reporting and disclosure controls and procedures, legal and regulatory compliance.
+• ●Discusses with management and the independent auditor guidelines investment policies.
+and policies with respect to risk assessment and risk management.
+• Reviews our major financial and procedures.
+risk exposures and the steps management has taken to control and monitor these exposures.
+• Monitors certain key risks on a regular basis throughout the fiscal year such as, cybersecurity risk and risk associated with internal control over financial reporting.
+• Satisfies itself that the risk management processes designed and implemented by management are appropriate and functioning • Reviews the adequacy and monitoring of our compliance programs for legal, ethical and regulatory requirements.
+• Reviews our risk management policies, including our • Reviews management reports on internal compliance policies • Reviews and discusses with management our policies and practices relating to environmental and social responsibility matters.
+• Reviews and discusses with management our information security policies and internal controls regarding information security.
+• Reviews strategic and operational risk in the context of reports from the management team, receives reports on all significant committee activities at each regular meeting, evaluates the risks inherent in significant transactions, and provides guidance to management.
+COMPENSATION COMMITTEE • Assesses risks created by the incentives inherent in our compensation policies.
+• Evaluates compensation policies and practices that could mitigate risks.
+NOMINATING AND CORPORATE
+GOVERNANCE COMMITTEE • Manages risks associated with board organization, membership
+and structure, corporate governance and succession planning.
+• Reviews any conflicts of interest.
+2020 Arista Corporate Responsibility Report | 10
+G O V E R N A N C E
+BUSINESS WITH INTEGRITY (CONT.)
+CODE OF CONDUCT Our Code of Ethics and Business Conduct defines these standards, providing a roadmap for behavior that aligns with our company's values and the Arista Way. Per the Code, employees are prohibited from receiving, offering, promising, authorizing, directing, or making any bribes, kickbacks, or payments of money or anything of value to obtain an improper business or any other advantage for Arista. We also strictly prohibit giving money or anything of value directly or indirectly to a government official for the purpose of corruptly influencing a foreign government. To underline compliance with these requirements, employees participate in periodic training on Arista's Anti-Corruption Compliance Policy and Code of Ethics and Business Conduct.
+ANTI-CORRUPTION We are committed to complying with applicable interna- tional and domestic anti-corruption laws, including the U.S. Foreign Corrupt Practices Act ("FCPA") and the U.K.
+Bribery Act. Our Anti-Corruption Compliance Policy and Guidelines outline the parameters of what is acceptable and what is not permissible from an anti-corruption point of view.
+Companies like Arista can be held liable for the bribery acts of third parties, including commercial intermediaries and other agent representatives and joint venture partners. To ward against these activities, we have established procedures for conducting due diligence on channel partners engaging in international sales, and manufacturers, suppliers, logistics providers, customs agents and other third parties that may be directly or indirectly interacting with foreign officials on our behalf.
+ANTI-COMPETITIVE BEHAVIOR We rigorously observe applicable antitrust or competition laws of all countries or organizations. Under our Code of Ethics and Business Conduct, anti-competitive agreements are prohibited.
+WHISTLEBLOWER POLICY Our Whistleblower Policy encourages transparency, facilitates confidentiality, ensures appropriate handling of complaints, and provides multiple avenues for employees and non-employees alike to submit concerns around accounting or auditing matters via our whistleblower website (www.arista.ethicspoint.com), our ethical/violation hotline (telephone numbers available at www.arista.ethicspoint.com), as well as via email or telephone.
+As of this report's publication, there are no pending litigation matters alleging anti-competitive behavior or antitrust violations by Arista.
+2020 Arista Corporate Responsibility Report | 11
+E N V IR O N M E N T
+EN V IR ONMEN T We believe that the Information and Communications Technologies (ICT) industry can enable great improvements for the planet. And although we do not manufacture products in house, leading to most of our environmental impacts occurring in the value chain, we take environmental stewardship to heart and are working hard to minimize our direct footprint.
+Environmental Management System We've implemented an Environmental Management System (EMS) that lays out our objectives for achieving pollution prevention, environmental protection and monitoring, and continual improvements in the
+environmental performance of our operations.
+Backed by our Environmental Policy, the EMS provides a framework for monitoring of progress, internal employee training to embed sustainability into our business, external stakeholder engagement to promote continuous learning of best practices,
+and setting measurable targets to drive performance.
+And while we do not manufacture products in-house, we ensure that our two contract manufacturers' facilities are ISO 14001 certified.
+Efficient Offices Our own efforts are grounded in a sustainable foundation for our operations. Two locations, our Santa Clara Headquarters and our San Francisco office are both LEED Gold certified. The certification, awarded by the US Green Building Council, is based on the properties' use of sustainable materials, water and energy efficiency, indoor environmental quality, location and transportation and overall innovation. Our headquarters includes environmentally friendly features such as floor- to-ceiling windows that filter heat and maximize natural light, and energy efficient lighting, heating, cooling and ventilation. In addition, high- efficiency plumbing fixtures and landscape irrigation systems are installed to conserve water at a critical time for California. We also promote alternative commuting with onsite electric vehicle charging stations, priority parking for hybrid vehicles and bike lockers throughout the campus. Nearby light-rail and bus service is provided by the Santa Clara Valley Transportation Authority.
+Our awareness of these foundational benefits means that we're moving many of our international offices to newer, energy efficient real estate. For example, we moved our Bangalore operations to a facility that was built according to LEED Gold Level rating benchmarks.
+2020 Arista Corporate Responsibility Report | 12
+E N V IR O N M E N T Greenhouse Gas Emissions and Energy Even as we work to reduce the energy requirements of our products, we also look to do the same for our own operational needs. Our LEED facilities offer a baseline that already meets higher efficiency standards than the average, however we know we can't stop there. As a young, growing company with a relatively small footprint, our initial efforts concentrated on growing our company while keeping our emissions intensity consistent, if not following a decreasing trend. In the meantime we've been gathering data to help inform new work, including at sites located outside of the US, to strengthen our efforts and set a course for future improvements. We're proud of our successful start to our efforts: our carbon intensity by revenue has decreased over 50% since 2014.
+While our revenue has continued to grow, our carbon intensity has decreased each year since 2014.
+Greenhouse Gas Emissions EMISSIONS (in metric tons carbon dioxide equivalent)
+SCOPE 1 SCOPE 2 (location-based) 5,873 6,606 4,280
+TOTAL SCOPE 1 AND 2 6,674 7,333 5,099
+TOTAL SCOPE 1 AND 2
+EMISSIONS INTENSITY
+BY REVENUE (mtCO2e/$100,000 revenue) 0.31 0.30 0.22
+SCOPE 3 1,510,073 1,469,387 1,567,544
+ENERGY CONSUMPTION (in MWh)
+DIRECT ENERGY USAGE (i.e. natural gas for heating) 4,365 3,956 4,492
+INDIRECT ENERGY USAGE (i.e. electricity for facilities) 18,397 20,746 19,373
+% RENEWABLE ELECTRICITY 30.78 30.28 33.50 * Renewable energy metrics relate to our standard energy mix as purchased from utilities.
+** Our carbon footprint is calculated according to the guidance of The Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard (Revised Edition). Data is collected from offices and sources for which we have operational control; emissions factors are sourced from the EPA, IEA, and Global Warming Potentials are based on the IPCC's Fifth Assessment Report (2015-2017).
+2020 Arista Corporate Responsibility Report | 13
+E N V IR O N M E N T Waste Management Our offices do not generate large quantities of waste; however we follow the simple rule of using less, re-using where possible, and ensuring that the materials that we use in our operations and in our products are recyclable.
+We're encouraged by the consistently low proportion of landfilled waste compared to total waste generated by our operations even as our data collection becomes more robust with the inclusion of more facilities. However, we see an opportunity to work harder to reduce the absolute amount of waste going to landfill.
+We're working hard to continually expand our recycling and reuse efforts. In 2019, we increased the amount of metal and packaging recycled by 26% and 70%, respectively. Meanwhile, our waste to landfill decreased by 33% from 2019. After seeing a slight increase in waste between 2018 and 2019 due to managing waste on behalf of a contract manufacturer, we've been able to decrease our total waste-both landfilled and recycled- through 2020 while increasing our diversion rate.
+Arista Waste by Type (lbs)
+BATTERIES
+LANDFILL 2,639 1,417
+RECYCLED E-WASTE 53,235 47,304 52,699
+RECYCLED METAL 24,844 31,433 23,462
+RECYCLED PACKAGING 6,159 10,500 3,077
+RETURNED MATERIAL 7,213 5,558 6,122
+GRAND TOTAL 94,223 96,238 86,390 * Landfill is comprised of ESD bags (metalized mylar bags), rubber, non-recyclable wood, silica desiccants, and packaging stickers.
+We employ design for environment principles to ensure that our products are designed with the least amount of
+materials possible, while still meeting performance and reliability requirements. For our product packaging, we design in materials that adequately protect the product while optimizing the volume of the packaged product. In addition, through our design for environment program, our products and packaging are designed for easy disassembly and recycling.
+For our products, we work with ISO-certified third- party recyclers to appropriately dispose of any e-waste generated by our operations.
+We're working hard to continually expand our recycling and reuse efforts.
+2020 Arista Corporate Responsibility Report | 14
+E N V IR O N M E N T Product Design and Eﬃciency We are committed to designing, manufacturing and delivering leading software-driven cloud networking solutions in an environmentally and socially sustainable manner. We aim to integrate sustainability in every aspect of our product's life cycle, from the materials that make up our products, all the way to the end of life of the product.
+DESIGN FOR ENVIRONMENT Our product design philosophy follows the principles of Design for Environment (DfE), which considers the environmental impact of the product at all stages, as early as possible in the design process. We focus on product material weight reduction, environmentally friendly material usage, energy efficiency, ease of recycling, options for reuse and refurbishing, and efficient packaging.
+PRODUCT ENERGY EFFICIENCY The operation of our datacenter products can require a large amount of energy, so we work to continually improve energy efficiency of new products to save on energy and reduce greenhouse gas emissions during the product's use phase. We have found that minimizing and upgrading components in product hardware design while simplifying the architecture
+can provide improved performance and throughput relative to power consumption.
+COOLING EFFICIENCY Datacenter cooling can be extremely energy intensive.
+Our products are available in front-to-rear or rear-to- front fan configurations, which support our customers' datacenter cooling strategies.
+POWER SUPPLY EFFICIENCY In electronic products, energy is lost through conversion and delivery of power to the product.
+Our new products use Platinum and Titanium efficiency power supplies, which reduces the total product power consumption and heat generated from the power supply. In FY16, 83% of our power supplies shipped to our customers were 80-Plus Platinum rated or better.
+In FY20, 97% of our power supplies shipped to our customers are rated Platinum or better.
+Power Supplies rated 80-Plus Platinum or better 3% 97% For the cost, density and
+performance we were looking for, we could find no other solution that got close to the level of the Arista switches. The move to Arista has led to a 6 to 8 times increase in throughput with a latency reduction.
+Christian Marnitz, Head of Technology, Picturemaxx 3% 97% 4% 96% 2020 Arista Corporate Responsibility Report | 15
+E N V IR O N M E N T Product Stewardship We strive to reduce the hazardous materials in our
+products without degrading product performance and reliability as well as comply with applicable product related environmental laws and legislations on the restriction of certain hazardous substances.
+ENVIRONMENTAL COMPLIANCE Our product stewardship program oversees materials that are regulated through both global product environmental laws and regulations as well as customer requirements. We ensure that our suppliers comply with applicable environmental laws and regulations for the parts that they supply or manufacture for us. This includes, but is not limited to: • Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on the Restriction of the Use of Certain Hazardous Substances in Electrical and Electronic Equipment (recast), including applicable exemptions as adopted by the European Commission (RoHS) Directive.
+• Commission Delegated Directive (EU) 2015/863 of 31 March 2015 amending Annex II to Directive 2011/65/ EU of the European Parliament and of the Council as regards the list of restricted substances.
+• Regulation (EC) No 1907/2006 of the European Parliament and of the Council of 18 December 2006 concerning the Registration, Evaluation, Authorization and Restriction of Chemicals (REACH).
+• EU Batteries Directive (EU Regulation 2006/66/EC) • The European Union's Waste Electrical and Electronic Equipment Directive (Directive 2002/96/EC, also known as WEEE).
+• SCIP is the database for information on Substances of Concern In articles as such or in complex objects (Products) established under the Waste Framework Directive (WFD). Companies supplying articles containing substances of very high concern (SVHCs) on the Candidate List in a concentration above 0.1% weight by weight (w/w) on the EU market have to submit information on these articles to ECHA, as from 5 January 2021.
+Compliance with these regulations has been verified using internal design controls, supplier declarations, and/or test data in accordance with clause 4.3 of standard EN50581:2012, which includes internal design controls, data from supplier declarations and/or material disclosures. Arista Networks possesses the technical documentation relating to this declaration of compliance.
+TAKEBACK AND RECYCLE As a producer of hardware products, Arista offers a takeback and recycle program in our US and European markets, which allows our customers to return end of life products. Our recycling partners use facilities that adhere to the international environmental standard ISO 14001 ensuring returned products are disposed of in an environmentally safe manner. Please refer to the table on page 14 for the quantity of material returned.
+Product Packaging Packaging at Arista starts with recycled materials and ends with recyclable materials. Even with this close attention to recyclability, we're also working to move up the waste hierarchy by exploring opportunities for reuse. By including product packaging in the product development cycle, we have effectively optimized the package/product relationship, thereby finding the most efficient and sustainable method for product protection.
+The majority of our products currently ship in corrugated board which contain post-consumer content and the high density polyethylene end caps which protect our products in the box are 100% post-consumer recycled.
+These packages are designed to optimize the size of the cube, reducing material and energy consumption in manufacturing while lowering the amount of energy required in delivering each product through dimensional weight reduction.
+PRINCIPLES OF SUSTAINABLE PACKAGING • Work cross-functionally to ensure that the most cost effective and environmentally sustainable solution is reached in the product/package relationship.
+• Design in materials that adequately protect the product while optimizing the volume of material and utilizing recycled goods.
+• Reduce cube size, directly impacting material usage and reducing the amount of energy expended in transportation.
+• Design utilizing recyclable and reusable materials, implementing tools for reclamation of reusable packaging.
+2020 Arista Corporate Responsibility Report | 16
+S OC I A L
+R E SP ONSIBIL I T Y Arista celebrates our employees- we strive to differentiate by supporting a fun and inclusive culture that supports every member of our team. We're extremely proud of our recognition as a US Great Place to Work as well as our recent achievement as an India Great Place to Work and our best-in-class ratings on Glassdoor, and comparably from our current and past employees.
+But our social impacts aren't limited only to the locations in which we work every day. Our responsible supply chain efforts are a testament to our commitment to the communities we work in and support.
+Doing Right by our Employees 2020 Arista Corporate Responsibility Report | 17
+S O C I A L R E S P O N S IBIL I T Y Community Engagement Community engagement and partnership is one of our core Arista values. We believe that fostering our relationship with the locales in which we work and serve creates a greater sense of belonging and satisfaction for our employees, enhancing our reputation as an employer of choice and exemplifying model corporate citizenship.
+Through our charitable foundation, Arista gives generously to numerous deserving non-profit organizations dedicated to developing impactful solutions to hunger, children's education and wellness, health and environmental sustainability issues. In 2020, Arista provided grants to Stanford Medical, Friends of the Children - New York, PM Cares India, Temple Street Hospital, Ireland, the World Health Organization, and local high schools near our HQ campus among others.
+In response to the pandemic and keeping our commitment to serve our communities, Arista quickly pivoted to partner with the American Red Cross of Silicon Valley to host a virtual volunteer event with Missing Maps. This will enable future first responders in Indonesia to deploy rapid emergency relief.
+We're continually working to identify additional opportunities for even more impactful engagement.
+In 2018, Arista launched our Global Community Engagement Planning & Strategy, supported by additional resources to facilitate the work. In 2019, we greatly exceeded our first-year goal of a multi-year tree planting initiative in India and in 2020, we completed our first ever simultaneous global giving event for hunger, raising funds to provide over 1.1 million meals globally to those in desperate need.
+Arista is extremely proud of our multi- year partnership with Second Harvest of Silicon Valley which provides food to more than 500,000 community members in need every month. In 2020, donations made by Arista employees and Foundation donations provided over 600,000 meals to needy community members.
+Gladstone Institutes/UCSF is an independent, non-profit biomedical research organization whose focus is to better understand, prevent, treat and cure cardiovascular, viral and neurological conditions. Our unrestricted Arista Foundation grant helped in part support the Nobel Prize in Chemistry winning research of Jennifer Doudna.
+Community Foundation of Santa Cruz County supports effective programs that address community issues and enrich the lives of Santa Cruz County residents. The Arista Foundation and our employees responded rapidly and generously in the summer of 2020 to give to those so tragically impacted by the historic wildfires in Santa Cruz County.
+The Central Texas Food Bank is the largest hunger-relief charity in Central Texas, whose mission is to nourish hungry people and lead its neighboring community in the fight against hunger.
+Arista was recognized as the 2020 Corporate Challenge Top per Capita Fundraiser.
+2020 Arista Corporate Responsibility Report | 18
+S O C I A L R E S P O N S IBIL I T Y
+BEFORE
+AFTER
+ARISTA CORPORATE PHILANTHROPY SPOTLIGHT: Arista Tree Planting Initiative In late 2018, after driving through a deforested, stark, and barren area near his hometown of Pune, India, Arista Executive Pravin Bhagwat was inspired to launch an ambitious, life- changing initiative to return the area to its previously lush, green history.
+Building Momentum through an Expanding Ecosystem and Number of Shareholders In 2020, through Pravin's tireless energy and enthusiasm, he built upon the successes of gaining support from government and local officials and inhabitants to expand his ecosystem and gain support through a number of enthusiastic supporters, such as the IIT Kanpur Alumni.
+View our Arista Tree Initiative Story and Journey!
+We invite you to view our Arista Tree Initiative Journey in partnership with the 14 Trees Foundation at the following Youtube link.
+2020 Arista Corporate Responsibility Report | 19
+S O C I A L R E S P O N S IBIL I T Y Employee Wellness and Culture In support and recognition of our truly dedicated employees, Arista proudly provides competitive and comprehensive benefit packages that give our employees the ability to optimize decisions for themselves, their families, and lifestyles.
+In 2020 and in response to the pandemic, Arista accelerated our wellness offerings to support our global employees and pivoted to an all virtual format. The intent was to provide practical wellness takeaways, strategies for stress reduction, and a regular program of informative webinars. The wellness pillars of focus were physical well-being, nutrition, mental well-being, social engagement and holistic health.
+2020 offerings included: • Monthly virtual webinars by wellness experts and quarterly interactive webinars led by medical professionals detailing the current state of COVID-19 across the globe, and recommended do's and don'ts, among others.
+• Monthly virtual fitness classes and quarterly virtual wellness weeks organized for the Americas, EMEA and APAC, which received strong, positive feedback from the employee base.
+• Toolkits accessible via intranet listing, including COVID-19 resources and work from home best practices.
+• Drive through flu shot clinics for HQ employees.
+• Two in-house fitness challenges with high employee participation: · Get Strong /41 Day Challenge 528 enrolled global employees who cumulatively completed 12,223 miles, · Battle of the Bulge/Charity Challenge 277 enrolled global employees who completed over 40 million steps or 20,415 miles and 8943 workouts sessions of at least 30 minutes.
+2020 Arista Corporate Responsibility Report | 20
+S O C I A L R E S P O N S IBIL I T Y Diversity and Inclusion Arista is all about respect, integrity, innovation, passion, pride and trust. We strive to build an inclusive culture that encourages, supports and celebrates the diverse voices of our employees. It fuels our innovation and connects us closer to the customers and communities we serve.
+At Arista, we believe that the voices of our employees are the ultimate barometer in evaluating the success of our Diversity and Inclusion efforts. In a recently completed employee survey, Arista received our highest scores (very high 90% percentile) from all demographic groups in the areas of fairness. Per Great Place To Work, our scores were higher than the average of the top 100 overall performing companies in the US!
+In addition, we are proud that on Glassdoor as of 12/31/20, Arista held a Diversity and Inclusion review score of 4.3 from our employees. Despite the changes in work/life activities to our employees caused by COVID-19, in 2020, Arista has experienced no negative demographic shifts in our workforce.
+We continue to be proud to be one of a very select few Fortune 1000 companies currently with a female CEO and CFO.
+DEVELOPING A MORE DIVERSE FUTURE PIPELINE As part of our ongoing goal to recruit a diverse workforce, Arista's recruiting team goes above and beyond posting jobs on typical job sites and extends our reach to underrepresented groups by frequently posting on such websites as the National Society of Black Engineers, United Latino Job Bank and Hire Veterans.
+We enthusiastically attend and recruit at diversity focused career fairs such as City Career Fair's Annual Diversity Employment Day.
+Through our Arista Foundation, Arista has a long rich tradition of going above and beyond in supporting underrepresented groups in our community in developing STEM talent and skills Some examples of amazing non- profits we are currently or have supported in the past include: Code 2040, NPower, and Women in Product.
+Though we are continuing on our journey to achieve greater gender balance in the traditionally challenged technical fields, we have made significant progress in non-technical and specifically, with our Finance, Legal and Marketing teams.
+ANTI-DISCRIMINATION Our Code of Ethics and Business Conduct formalizes our affirmation of the principle of equal employment opportunity. Arista affirms the principle of equal employment opportunity without regard to any protected characteristic, including color, gender, age, disability, pregnancy, marital status, military status, or sexual orientation. This principle of freedom from discrimination applies to all aspects of the employment relationship.
+14%
+OVERALL Employee Population by Gender in Human Rights At Arista, we believe that all employees should be treated with dignity and respect. As such, we are committed to complying with all applicable laws and regulations in the areas in which we operate. We work to ensure ethical practices and safe working environments in our operations and in our supply chain.
+Our Code of Ethics and Business Conduct establishes company standards for all employees and contractors that span across issues relating to regulatory compliance and ethical business practices. Similarly, we require that our suppliers abide by a similar set of principles.
+29%
+NON-TECHNICAL Employee Population by Gender in 71% 86% 61%
+FINANCE,
+HR, MARKETING
+& LEGAL Employee Population by Gender in 39% Women Men *Data is based on self-identification of employees in HR systems.
+2020 Arista Corporate Responsibility Report | 21
+SUPPLY
+C H A IN Manufacturing our products creates environmental and social impacts that extend far beyond the walls of Arista. We engage with suppliers throughout our global supply chain to manage and improve these impacts to conserve resources, save costs, and promote ethical social practices.
+Supply Chain Policy Just as we have stringent requirements for our own employees, partners and contractors, we've also established requirements for our suppliers.
+Our Supply Chain Sustainability Expectations Policy initially sets forth the requirement to align with industry expectations. As a member of the Responsible Business Alliance (formerly the Electronic Industry Citizenship Coalition), or RBA, we support the RBA's vision and mission, which strives to develop a global electronics industry supply chain that consistently operates with social, environmental and economic responsibility through a common RBA Code of Conduct. This code addresses topics including labor, health and safety, environmental, ethics, and management systems, referencing international norms and standards including the Universal Declaration of Human Rights, ILO International Labor Standards, OECD Guidelines for Multinational Enterprises, and ISO and SA standards.
+We have used the RBA Code of Conduct to standardize best practices on social, environmental and ethical responsibility in our supply chain. Just as we are working to align our own operations with the RBA Code of Conduct to ensure human rights are protected, we encourage our own first-tier suppliers to do the same.
+Supply Chain Responsibility Environmental sustainability and social responsibility are important for Arista's products and supply chain. In order for us to continually improve the impacts in our supply chain and meet our customers' expectations, we may request data on areas such as: • Greenhouse gas • Waste Management emissions • Labor • Energy use • Health and Safety • Water use We utilize industry standard data collection techniques to minimize our suppliers' work in providing data. In addition, we request that our suppliers report energy, greenhouse gas, water and waste data via the RBA On tool. Training is available in these areas as they arise.
+Facilitated by our alignment with the RBA Code of Conduct, which addresses freely chosen employment, child labor, discrimination, health and safety, harsh or inhumane treatment, minimum wages, and working hours, Arista takes the following steps to validate the absence of slavery, human trafficking and forced labor in our supply chain and therefore ensure compliance with the California Transparency in Supply Chains Act (SB657) and the UK Modern Slavery Act: • The "Freely Chosen Labor" section of the RBA Code of Conduct prohibits forced, bonded, or indentured labor; involuntary prison labor; and slavery or trafficking of persons.
+• Supplier Risk Assessments - We perform supplier risk assessments of our suppliers via the RBA's self- assessment questionnaires and will determine if any action is required.
+• Supplier Agreements - Our suppliers are encouraged to adhere to the RBA Code of Conduct.
+2020 Arista Corporate Responsibility Report | 22
+S U P P LY C H A IN
+SUPPLY CHAIN RESPONSIBILITY (CONT.)
+CALIFORNIA TRANSPARENCY IN
+SUPPLY CHAINS ACT (SB657) The California Transparency in Supply Chains Act (SB657) was signed into law in October 2010 and went into effect in January 2012. SB657 requires that certain companies doing business in California and have annual worldwide revenue exceeding one hundred million dollars to disclose on their specific actions to eradicate slavery and human trafficking in their supply chains
+HUMAN RIGHTS DUE DILIGENCE We are aware of the situation and in China and concerned about reports of human rights abuses against the Uighur Muslims in Xinjiang.
+We want to ensure human rights are protected within our supply chain and are working with our direct suppliers to exclude components manufactured from this region from our products. Our initial due diligence suggests that while no components of our products are sourced from or manufactured in Xinjiang, some suppliers may provide these materials to other customers. We will continue a program of work, investigation and vigilance in this area.
+UK MODERN SLAVERY ACT OF 2015 The UK Modern Slavery Act 2015 became law in the UK in 2015. The Act consolidates previous UK legislation tackling slavery, child labor, and human trafficking offenses, and requires that organizations make public the steps they are taking to ensure that modern slavery offenses are not taking place in either their business, or their supply chain.
+AUSTRALIAN MODERN SLAVERY ACT 2018 The Australian Modern Slavery Act of 2018 requires entities based, or operating, in Australia, which have an annual consolidated revenue of more than $100 million, to report annually on the risks of modern slavery in their operations and supply chains, and actions to address those risks. Other entities based, or operating, in Australia may report voluntarily.
+CONFLICT MINERALS Four valuable minerals that have been known to fund conflict in the Democratic Republic of Congo-are also a priority for us. We're a member of the Responsible Minerals Initiative (RMI) and have management systems in place to ensure that the components of our products are sourced responsibility. We collect conflict minerals data from all our suppliers and file Form SD every year.
+Due diligence is performed on all of our suppliers, and we work with our suppliers to remove the high risk smelters from their supply chain. To learn more, please see our Conflict minerals policy.
+COBALT REPORTING TEMPLATE We will start collecting data on Cobalt in our supply chain in accordance with the OECD Due Diligence Guidance for Responsible Supply Chains of Minerals from Conflict-Affected and High-Risk Areas, in 2022.
+2020 Arista Corporate Responsibility Report | 23
+COR P OR AT E
+R E SP ONSIBIL I T Y
+GOA L S Arista is proud of our progress and accomplishments achieved in 2020 but as consistent with Arista culture, but we continually aspire for even greater levels of corporate responsibility success and achievement.
+2020 - 2021 Goal Progress Report
+GOAL
+STATUS
+ COMPLETE Arista planted ~50,000 trees in 2020 in Expand Multi-Year Tree Planting Initiative in India partnership with 14 Trees Foundation and with the help and support of organizations such as IIT Kanpur.
+
+COMPLETE Increased data accuracy in 2020 by working Focus on Increasing Alignment and Engagement with CDP directly with our suppliers. We will be collecting key supplier's emissions data through CDP by adding a new scoring category during a phase 2 roll out of our supplier scorecard in 2021.
+COMPLETE Arista reduced the amount of waste to Reduce Waste Contribution to Landfills and Energy from Arista Headquarters landfill contributed from our main headquarters in Santa Clara by ~15%, and achieved a 15% reduction in our annualized energy consumption, assisted by changes caused by COVID-19.
+ COMPLETE In 2020 at our Burnaby BC campus, Arista Expand CR Goals Globally completed changes including replacing HVAC units and switching to LED lights for higher energy efficiency.
+2020 Arista Corporate Responsibility Report | 24
+S U P P LY C H A IN Our Goals for 2021 - 2022 For 2021, we've established the following goals:
+CONTINUATION AND MULTI-YEAR
+PLAN FOR ARISTA'S TREE
+PLANTING INITIATIVE IN INDIA Arista will plant a tree for every Arista employee (>2600 trees), as well as develop a multi-year plan with a long-term aspiration to begin to carbon offset and gain neutrality.
+SUPPLY CHAIN PARTNER
+ALIGNMENT WITH CDP AND
+ARISTA'S ESG EFFORTS In 2021, Arista will develop and roll out new scorecards to our key suppliers with increased focus on sustainability and engage with them on our ESG efforts and goals.
+EXPLORE SCIENCE BASED GREENHOUSE
+GAS GOALS AND TARGETS Arista will be working with the Science Based Targets Initiative (SBTi) to investigate the ability to develop science based corporate greenhouse gas goals and targets.
+APPLY SUSTAINABILITY PRINCIPLES TO
+POST-COVID-19 WORK PRACTICES In 2021, Arista will implement the use of reusable cleaning materials at our headquarters that will result in the reduction of 150,000 disposable wipes per year that would otherwise end up in a local landfill.
+2020 Arista Corporate Responsibility Report | 25
+GRI CON T EN T
+INDE X The following table presents these material topics, the specific considerations within that topic that are relevant to Arista, and whether the topic is relevant inside and/or outside of Arista.
+Arista 2020 CR Report GRI Content Index This table is a snapshot of Arista's material ESG topics, mapped to the Global Reporting Initiative's Sustainability Reporting Standards and Disclosures. These topics and Arista's approach are addressed in this Corporate Responsibility Report and our company webpages.
+Our topic-specific standard disclosures report on the material ESG topics identified through our materiality assessment.
+ARISTA'S MATERIAL
+ESG TOPICS
+SCOPE
+TOPIC BOUNDARY • Supply chain labor and human rights Responsible Supply Chains • Conflict minerals • Responsible materials sourcing Ethical Business Practices • Ethical conduct, including anti-corruption and anti-competitive behavior Product Materials • Restricted substances • Employee wellness and culture Employee Morale & Engagement • Community engagement Climate Change • GHG emissions reduction • Energy consumption Diversity & Inclusion • Inclusive company culture • Product Design for Environment philosophy • Product Energy Efficiency Product & Packaging Design • Hazardous materials reduction, compliance, and stewardship • Product packaging Regulatory Compliance • Social and environmental regulatory compliance Waste Management • Recycling and reuse • E-waste
+INSIDE ARISTA
+OUTSIDE ARISTA 2020 Arista Corporate Responsibility Report | 26 GRI General Disclosures
+ORGANIZATIONAL PROFILE
+GRI 102-2 Activities, brands, products, and services
+GRI 102-7 Scale of the organization
+ABOUT ARISTA 2020 SEC Form 10-K
+STRATEGY
+ETHICS & INTEGRITY
+GRI 102-16 Values, principles, standards, and norms of behavior
+GRI 102-17 Mechanisms for advice and concerns about ethics
+GRI DISCLOSURE
+NUMBER
+GRI DISCLOSURE
+TITLE
+LOCATION, NOTES, &
+ADDITIONAL REFERENCE
+GRI 102-1 Name of the organization Arista Networks (NYSE: ANET)
+ABOUT ARISTA 2020 SEC Form 10-K
+GRI 102-3 Location of headquarters 5453 Great America Parkway, Santa Clara, CA 95054
+GRI 102-4 Location of operations
+ABOUT ARISTA https://www.arista.com/en/company/contact-us
+GRI 102-5 Ownership and legal form Refer to SEC Form 10-K: Part I, Item 1 and Part 2 2020 SEC Form 10-K https://investors.arista.com/Financial-Information/default.aspx
+GRI 102-6 Markets served Refer to SEC Form 10-K: Part I, Item 1 2020 SEC Form 10-K https://d18rn0p25nwr6d.cloudfront.net/CIK-0001596532/41740dd3-22a9-4158-95ea-ac259899a9b1.pdf
+GRI 102-8 Information on employees and other workers
+ABOUT ARISTA
+DIVERSITY & INCLUSION
+GRI 102-9 Supply chain
+RESPONSIBLE SUPPLY CHAINS Sustainability - Responsible Supply Chains https://www.arista.com/en/company/sustainability/
+GRI 102-13 Membership of associations
+RESPONSIBLE SUPPLY CHAINS
+GRI 102-14 Statement from senior decision-maker
+A MESSAGE FROM JAYSHREE ULLAL
+GRI 102-10 Significant changes to the organization and its supply chain Arista made no significant changes to the organization's size, structure, ownership and supply chain during fiscal year 2018.
+GRI 102-11 Precautionary Principle or approach Our precautionary approach is demonstrated through several codes and policies implemented to mitigate the risks associated with doing business. These include Code of Ethics and Business Conduct
+GRI 102-12 External initiatives Arista endorses the following external voluntary environmental and social charters, principles, standards/sets of guiding principles: • Responsible Business Alliance (RBA) Code of Conduct • GRI Sustainability Reporting Standards
+• CDP • ISO (ISO 14001 required for our contract manufacturers)
+• LEED
+ANTI-CORRUPTION AND ANTI-COMPETITIVE BEHAVIOR POLICIES Code of Ethics and Business Conduct
+ANTI-CORRUPTION AND ANTI-COMPETITIVE BEHAVIOR POLICIES Whistleblower Policy 2020 Arista Corporate Responsibility Report | 27 GRI General Disclosures CONT.
+GOVERNANCE
+STAKEHOLDER ENGAGEMENT
+REPORTING PRACTICE
+GRI DISCLOSURE
+NUMBER
+GRI DISCLOSURE
+TITLE
+LOCATION, NOTES, &
+ADDITIONAL REFERENCE
+GRI 102-43 Approach to stakeholder engagement
+DETERMINING MATERIALITY
+GRI 102-44 Key topics and concerns raised
+DETERMINING MATERIALITY
+GRI-102-46 Defining report content and topic Boundaries
+DETERMINING MATERIALITY
+GRI-102-47 List of material topics
+DETERMINING MATERIALITY
+GRI-102-49 Changes in reporting Not applicable: We have made no changes in reporting.
+GRI 102-52 Reporting cycle Arista plans to publish forthcoming reports on an annual basis.
+GRI 102-53 Contact point for questions regarding the report Questions about this report can be directed to sustainability@arista.com
+GRI 102-54 Claims of reporting in accordance with the GRI Standards We self-declare that this report has been prepared in accordance with the GRI Standards: Core Option.
+GRI 102-55 GRI content index This GRI Content Index Table.
+GRI 102-18
+Governance structure
+CORPORATE GOVERNANCE
+Learn more about our Corporate Governance policies and practices, and our Board of Directors and committees here:
+https://investors.arista.com/Corporate-Governance/default.aspx
+GRI 102-40 List of stakeholder groups Our key stakeholder groups include, but are not limited to: current and former Arista employees and contractors; customers; suppliers and vendors; communities in which we operate; trade associations; government and regulatory agencies; and investors.
+GRI 102-41 Collective bargaining agreements Our employees are generally not covered by collective bargaining agreements; none of our employees were represented by unions as of Dec 31, 2020.
+GRI 102-42 Identifying and selecting stakeholders
+DETERMINING MATERIALITY Our employees, customers, and investors are among the primary stakeholders with whom Arista frequently engages as they represent key influencers of our decision-making process.
+GRI 102-45 Entities included in the consolidated financial statements Arista operates as one reportable segment as described in our SEC Form 10-K, Note 11: Segment Information. Accordingly, the Arista entity covered by Form 10-K is addressed by this Corporate Responsibility Report.
+GRI-102-48 Restatements of information Not applicable: We do not have any relevant restatements of information to disclose since our first disclosure of our response to material ESG topics.
+GRI-102-50 Reporting period The information shared in this report covers fiscal year 2020. We provide multi-year trend data where available.
+GRI 102-51 Date of most recent report This is our third Corporate Responsibility Report, dated Q4 2021. Our second Corporate Responsibility Report was published in Q4 2020.
+GRI 102-56 External assurance As Arista currently does not have a policy regarding external assurance for our Corporate Responsibility reporting, the information presented in our report is not externally assured.
+2020 Arista Corporate Responsibility Report | 28
+GRI DISCLOSURE
+NUMBER
+GRI DISCLOSURE
+TITLE
+LOCATION, NOTES, &
+ADDITIONAL REFERENCE GRI Specific Standard Disclosures - Economic
+ECONOMIC PERFORMANCE GRI-103-1 to 103-3 Explanation of the material topic and its Boundary
+ABOUT ARISTA
+GRI-201-1 Direct economic value generated and distributed
+ABOUT ARISTA 2020 SEC Form 10-K
+GRI-201-3 Defined benefit plan obligations and other retirement plans
+ANTI-CORRUPTION GRI-103-1 to 103-3 Explanation of the material topic and its Boundary
+ANTI-CORRUPTION AND ANTI-COMPETITIVE BEHAVIOR POLICIES
+GRI-205-2 Communication and training about anti- corruption policies and procedures
+ANTI-COMPETITIVE BEHAVIOR GRI-103-1 to 103-3 Explanation of the material topic and its Boundary
+ANTI-CORRUPTION AND ANTI-COMPETITIVE BEHAVIOR POLICIES
+GRI-206-1 Legal actions for anti- competitive behavior, anti- trust, and monopoly practices GRI Specific Standard Disclosures - Environment
+MATERIALS GRI-103-1 to 103-3 Explanation of the material topic and its Boundary
+PRODUCT DESIGN AND EFFICIENCY
+PRODUCT STEWARDSHIP
+GRI-301-2 Recycled input materials used
+PRODUCT DESIGN AND EFFICIENCY
+PRODUCT STEWARDSHIP
+GRI-301-3 Reclaimed products and their packaging materials
+PRODUCT DESIGN AND EFFICIENCY
+PRODUCT STEWARDSHIP
+ENERGY GRI-103-1 to 103-3 Explanation of the material topic and its Boundary
+GREENHOUSE GAS EMISSIONS AND ENERGY
+GRI-302-1 Energy consumption within the organization
+GREENHOUSE GAS EMISSIONS AND ENERGY
+GRI-302-3 Energy intensity
+GREENHOUSE GAS EMISSIONS AND ENERGY
+GRI-302-4 Reduction of energy consumption
+GREENHOUSE GAS EMISSIONS AND ENERGY
+WATER & EFFLUENTS We have established a tax-qualified Section 401(k) retirement plan for all employees who satisfy certain eligibility requirements, including re- quirements relating to age and length of service. In 2020, we made matching contributions for the contributions made to the 401(k) plan by our employees, including our Named Executive Officers. In addition, we provide other benefits to our Named Executive Officers on the same basis as all of our full- time employees. These benefits include standard health, vacation and other benefits offered to our employees.
+2021 Notice and Proxy Statement and 2020 Annual Report
+ANTI-CORRUPTION AND ANTI-COMPETITIVE BEHAVIOR POLICIES
+ANTI-CORRUPTION AND ANTI-COMPETITIVE BEHAVIOR POLICIES Code of Ethics and Business Conduct GRI-103-1 to 103-3 Explanation of the material topic and its Boundary Arista recognizes that several stakeholders have communicated an interest in this topic. As we do not own or manage any manufacturing facil- ities and our operational water requirements are minimal, we believe this indicator is not material to our business. We include this topic in this Content Index to facilitate transparency with interested stakeholders.
+GRI-303-2 Management of water discharge-related impacts Not applicable. Arista does not own or manage any manufacturing facilities for which this indicator would be relevant.
+2020 Arista Corporate Responsibility Report | 29 GRI Specific Standard Disclosures - Environment CONT.
+EMISSIONS
+WASTE
+GRI-306-2 Communication and training about anti- corruption policies and procedures
+ENVIRONMENTAL COMPLIANCE
+GRI DISCLOSURE
+NUMBER
+GRI DISCLOSURE
+TITLE
+LOCATION, NOTES, &
+ADDITIONAL REFERENCE GRI-103-1 to 103-3 Explanation of the material topic and its Boundary
+GREENHOUSE GAS EMISSIONS AND ENERGY
+GRI-305-1 Direct (Scope 1) GHG emissions
+GREENHOUSE GAS EMISSIONS AND ENERGY
+GRI-305-2 Energy indirect (Scope 2) GHG emissions
+GREENHOUSE GAS EMISSIONS AND ENERGY
+GRI-305-3 Other indirect (Scope 3) GHG emissions
+GREENHOUSE GAS EMISSIONS AND ENERGY Our 2020 scope 3 breakdown is as follows (in mTCO2e): Total: 1,567,544 • Purchased Goods and Services: 117,271 • Capital Goods: 7,856 • Upstream Transportation and Distribution: 55,720 • Waste Generated in Operations: 34.13 • Business Travel: 80.96 • Employee Commute: 665 • Upstream Leased Assets: 4,900 • Downstream Transportation and Distribution: 2,278 • Use of Sold Products: 1,362,127 • End of Life Treatment of Sold Products: 16,611
+GRI-305-4 GHG emissions intensity
+GREENHOUSE GAS EMISSIONS AND ENERGY
+GRI-305-5 Reduction of GHG emissions
+GREENHOUSE GAS EMISSIONS AND ENERGY GRI-103-1 to 103-3 Explanation of the material topic and its Boundary
+WASTE MANAGEMENT
+WASTE MANAGEMENT GRI-103-1 to 103-3 Explanation of the material topic and its Boundary
+ENVIRONMENTAL PERFORMANCE Our environmental management system ensures we are in compliance with relevant environmental regulations in all of the regions where we operate.
+GRI-307-1 Non-compliance with environmental laws and regulations No fines or sanctions have been levied against Arista for non-compliance re: environmental laws and/or regulations. Non-compliance issues have not been identified.
+Arista considers the DJSI threshold of $10K threshold for environmental fines/penalties. Arista have not levied any fines or sanctions falling above this threshold.
+Arista also uses C2P (a Compliance Management tool) to check if we will be affected by new or updates to existing laws and regulations.
+We have an annual subscription for this tool and check for updates on a daily basis.
+2020 Arista Corporate Responsibility Report | 30
+GRI DISCLOSURE
+NUMBER
+GRI DISCLOSURE
+TITLE
+LOCATION, NOTES, &
+ADDITIONAL REFERENCE GRI Specific Standard Disclosures - Social
+EMPLOYMENT GRI-103-1 to 103-3 Explanation of the material topic and its Boundary
+SOCIAL RESPONSIBILITY
+GRI-401-1 New employee hires and employee turnover
+DIVERSITY AND INCLUSION
+OCCUPATIONAL HEALTH AND SAFETY
+GRI-403-2 Types of injury and rates of injury, occupational diseases, lost days, and absenteeism, and number of work-related fatalities
+DIVERSITY AND EQUAL OPPORTUNITY GRI-103-1 to 103-3 Explanation of the material topic and its Boundary
+DIVERSITY AND INCLUSION
+GRI-405-1 Operations and suppliers at significant risk for incidents of child labor
+FORCED OR COMPULSORY LABOR GRI-103-1 to 103-3 Explanation of the material topic and its Boundary
+RESPONSIBLE SUPPLY CHAINS
+GRI-409-1 Operations and suppliers at significant risk for incidents of forced or compulsory labor
+LOCAL COMMUNITIES GRI-103-1 to 103-3 Explanation of the material topic and its Boundary
+COMMUNITY ENGAGEMENT
+CORPORATE RESPONSIBILITY GOALS
+GRI-413-1 Operations with local community engagement, impact assessments, and development programs
+CUSTOMER PRIVACY GRI-103-1 to 103-3 Explanation of the material topic and its Boundary
+EMPLOYEE WELLNESS AND CULTURE Arista does not own or manage any manufacturing facilities for which this indicator would be material. For our standard operations, we provide basic training, a dedicated Health & Safety program for the lab, and an evacuation program system for all employees.
+CORPORATE GOVERNANCE
+DIVERSITY AND INCLUSION
+COMMUNITY ENGAGEMENT GRI-103-1 to 103-3 Explanation of the material topic and its Boundary Our IT department has implemented the necessary controls to ensure that the GDPR privacy requirements were met by Arista as part of normal business. This work was also used to concurrently improve some of our Security processes.
+GRI-418-1 Substantiated complaints concerning breaches of customer privacy and losses of customer data No substantiated complaints were received during the reporting year.
+Not applicable. Arista does not own or manage any manufacturing facilities for which this indicator would be relevant and/or material.
+RESPONSIBLE SUPPLY CHAINS While we do not have specific data to report for this disclosure, we mitigate this risk by requiring suppliers to follow the RBA Code of Conduct and its "Freely Chosen Labor" policy as well as perform annual Supplier Risk Assessments via the RBA's self-assessment questionnaires.
+2020 Arista Corporate Responsibility Report | 31 SASB Index
+S A SB
+INDE X
+S A S B IN D E X This table contains and refers to information related to the Sustainability Accounting Standards Board (SASB) for the Hardware sector.
+The SASB Standard is an industry-specific sustainability accounting standard established by the US Sustainability Accounting Standards Boards in 2011.
+This is the first year we are reporting our SASB metrics. We will continue to maintain our progress and report on the specific topic areas in our future reports.
+SASB CODE
+TOPIC
+ACCOUNTING/
+ACTIVITY METRIC
+LOCATION, NOTES, &
+ADDITIONAL REFERENCE Percentage of gender and racial/ethnic group representation for (1) management, (2) technical staff, and (3) all other employees TC-HW-330a.1 Employee Diversity & Inclusion Weight of end-of-life products and e-waste recovered, percentage recycled TC-HE-410a.4 Product Lifecycle Management TC-HW-430a.1 Supply Chain Management Percentage of Tier 1 supplier facilities audited in the RBA Validated Audit Process (VAP) or equivalent, by (a) all facilities and (b) high-risk facilities TC-HW-430a.2 Supply Chain Management Tier 1 suppliers' (1) non-conformance ratewith the RBA Validated Audit Process (VAP) or equivalent, and (2) associated corrective action rate for (a) priority non-conformances and (b) other non- conformances TC-HW-440a.1 Materials Sourcing Description of the management of risks associated with the use of critical materials
+TC-HW-000.B
+N/A Area of manufacturing facilities Not relevant-our manufacturing is outsourced.
+TC-HW-000.C
+N/A Percentage of production from owned facilities Not relevant-our manufacturing is outsourced.
+We don't own a manufacturing facility.
+SASB Hardware Standard & Disclosures Please refer to page 21 of this report.
+Please refer to page 14 of this report.
+a. We are working on setting up all our Tier 1 suppliers on RBA-online portals and review their audit status.
+b. We will have this data once we complete on- boarding all our Tier 1 suppliers.
+a. We are working on setting up all our Tier 1 suppliers on RBA-online portals and review their audit status.
+b. We will have this data once we complete on- boarding all our Tier 1 suppliers.
+Product Stewardship-Please refer to page 16 of this report. Conflict minerals-Please refer to page 23 of this report.
+2020 Arista Corporate Responsibility Report | 32
