@@ -124,7 +124,7 @@ If you use this code, please cite the paper:
 ```bibtex
 @article{ESGPred2026,
   title     = {A Modular Framework for ESG Prediction through Domain-Specific Language Modeling and Graph Learning},
-  author    = {Sofia Baiocco, Gianluca Bonifazi, Christopher Buratti, Michele Marchetti, Federica Parlapiano, Giulia Quaglieri, Davide Traini, Domenico Ursino, Luca Virgili},
+  author    = {Sofia Baiocco, Gianluca Bonifazi, Christopher Buratti, Camilla Mazzoli, Michele Marchetti, Federica Parlapiano, Giulia Quaglieri, Davide Traini, Domenico Ursino, Luca Virgili},
   journal = {Under Review},
   year      = {2026}
 }
