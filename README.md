@@ -10,7 +10,7 @@
 
 
 ## Description
-**ESGPred** is a framework for predicting corporate ESG performance from sustainability reports. It combines domain-specific language modeling with graph-based learning: sustainability reports are embedded using a fine-tuned language model and represented as nodes in a graph, letting the framework capture relationships between companies rather than treating each report as an isolated document.
+**ESGPred** is a framework for predicting corporate ESG performance from sustainability reports. It combines domain-specific language modeling with graph-based learning.
 
 ## Main Features
 * **Domain-Adapted Embeddings:** fine-tunes a language model on ESG-labeled reports with Focal Loss, producing document embeddings specialized for sustainability text rather than generic financial language.
@@ -124,7 +124,7 @@ If you use this code, please cite the paper:
 ```bibtex
 @article{ESGPred2026,
   title     = {A Modular Framework for ESG Prediction through Domain-Specific Language Modeling and Graph Learning},
-  author    = {Sofia Baiocco, Gianluca Bonifazi, Christopher Buratti, Camilla Mazzoli, Michele Marchetti, Federica Parlapiano, Giulia Quaglieri, Davide Traini, Domenico Ursino, Luca Virgili},
+  author    = {Sofia Baiocco, Gianluca Bonifazi, Christopher Buratti, Michele Marchetti, Camilla Mazzoli, Federica Parlapiano, Giulia Quaglieri, Davide Traini, Domenico Ursino, Luca Virgili},
   journal = {Under Review},
   year      = {2026}
 }
