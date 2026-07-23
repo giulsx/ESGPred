@@ -22,7 +22,6 @@
 ## Project Structure
 ```
 ESGPred/
-├── .gitignore                 # Git ignore rules
 ├── README.md                  # Project documentation
 ├── config.py                  # Default configuration and settings
 ├── main.py                    # Main pipeline entry point
