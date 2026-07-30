@@ -6,7 +6,6 @@
 - [Project Structure](#-pipeline)
 - [Setup](#-setup)
 - [Usage](#-usage)
-- [Citation](#-citation)
 
 
 ## Description
@@ -116,15 +115,3 @@ Available options:
 
 Embeddings and NER entities are cached in `./cache` on first computation to
 avoid recomputing them when only the graph type or GNN architecture changes.
-
-## Citation
-If you use this code, please cite the paper:
-
-```bibtex
-@article{ESGPred2026,
-  title     = {A Modular Framework for ESG Prediction through Domain-Specific Language Modeling and Graph Learning},
-  author    = {Sofia Baiocco, Gianluca Bonifazi, Christopher Buratti, Michele Marchetti, Camilla Mazzoli, Federica Parlapiano, Giulia Quaglieri, Davide Traini, Domenico Ursino, Luca Virgili},
-  journal = {Under Review},
-  year      = {2026}
-}
-```
