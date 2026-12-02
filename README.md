@@ -1,6 +1,4 @@
-# ESGPred
-
-Code of **"A Modular Framework for ESG Prediction through Domain-Specific Language Modeling and Graph Learning"**.
+# A Modular Framework for ESG Prediction through Domain-Specific Language Modeling and Graph Learning
 
 ESGPred predicts the ESG class (A–D) of a company from its sustainability report in four steps:
 
