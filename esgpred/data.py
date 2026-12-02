@@ -10,7 +10,6 @@ import config as C
 
 
 def to_class(grades):
-    """LSEG grade -> class letter (A+, A, A- -> A); anything else -> NaN."""
     s = grades.astype(str).str.strip().str.upper().str[0]
     return s.where(s.isin(C.CLASSES))
 
@@ -22,7 +21,6 @@ def read_text(path, max_chars=None):
 
 
 def build_index():
-    """One row per report with an LSEG ESG grade and a non-empty extracted text."""
     parts = []
     for year in C.YEARS:
         d = pd.read_csv(C.GRADES_CSV.format(year=year))
@@ -44,7 +42,6 @@ def build_index():
 
 
 def build_metadata(index):
-    """Sector and description of the company of each report (same order as the index)."""
     cmap = pd.read_csv(C.COMPANY_MAP_CSV).drop_duplicates(C.COL_MAP_RIC)[[C.COL_MAP_RIC, C.COL_MAP_NAME]]
     comp = pd.read_csv(C.COMPANIES_CSV).replace("--None--", np.nan)
     comp["key"] = comp[C.COL_COMPANY].astype(str).str.upper().str.strip()
@@ -59,7 +56,6 @@ def build_metadata(index):
 
 
 def build_splits(index):
-    """Stratified 5-fold cross-validation at the report level.
 
     Test = one fold (20%); the rest is split again, stratifying by class, into
     training (70%) and validation (10%); the training set is further split into
@@ -83,9 +79,7 @@ def build_splits(index):
     return {"seed": C.SEED, "n_folds": C.N_FOLDS, "n_inner": C.N_INNER, "folds": folds}
 
 
-# ----------------------------------------------------------------------------
 # Loading helpers used by the other scripts
-# ----------------------------------------------------------------------------
 def work(*p):
     return os.path.join(C.WORK_DIR, *p)
 
@@ -104,7 +98,6 @@ def load_folds():
 
 
 def labels(index, target):
-    """Integer labels (A=0, ..., D=3) for the overall ESG rating or one pillar."""
     cls = index[f"class_{target}"]
     assert cls.notna().all(), f"{cls.isna().sum()} reports have no {target} grade"
     return cls.map({c: i for i, c in enumerate(C.CLASSES)}).astype(int).values
