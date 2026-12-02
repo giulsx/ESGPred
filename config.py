@@ -5,9 +5,7 @@ the ones used in the paper.
 """
 import os
 
-# ----------------------------------------------------------------------------
 # Paths
-# ----------------------------------------------------------------------------
 DATA_DIR = os.environ.get("ESGPRED_DATA", "data")      # input data (see data/README.md)
 WORK_DIR = os.environ.get("ESGPRED_WORK", "runs")      # outputs: splits, embeddings, results
 
@@ -30,9 +28,7 @@ GRADE_COLS = {
     "G": "Governance Pillar Score Grade",
 }
 
-# ----------------------------------------------------------------------------
 # Data and evaluation protocol
-# ----------------------------------------------------------------------------
 CLASSES = ["A", "B", "C", "D"]          # letter of the LSEG grade (A+, A, A- -> A, ...)
 MAX_CHARS = 50_000                      # each report is truncated to its first 50,000 characters
 MIN_CHARS = 50                          # reports with shorter extracted text are discarded
@@ -41,9 +37,7 @@ N_FOLDS = 5                             # outer stratified folds (test = 1/5 of 
 VAL_FRACTION = 0.10                     # validation = 1/8 of the remaining reports (10% of the data)
 N_INNER = 5                             # parts of the training set for out-of-fold embeddings
 
-# ----------------------------------------------------------------------------
 # Step 1-2: FinBERT fine-tuning and document embeddings
-# ----------------------------------------------------------------------------
 FINBERT_NAME = "yiyanghkust/finbert-tone"
 FINETUNE = dict(
     lr=1.5e-5, batch=16, epochs=6, patience=2, warmup=0.1, weight_decay=0.01,
@@ -52,9 +46,7 @@ FINETUNE = dict(
 )
 SEGMENTATION = "dynamic"                # "dynamic" or "fixedN" (e.g. "fixed10")
 
-# ----------------------------------------------------------------------------
 # Step 3: sustainability graphs
-# ----------------------------------------------------------------------------
 THRESHOLDS = {"semantic": 0.875, "description": 0.15}    # selected on the validation sets
 THRESHOLD_GRID = {
     "semantic": [0.80, 0.85, 0.875, 0.90],
@@ -62,9 +54,7 @@ THRESHOLD_GRID = {
 }
 SPACY_MODEL = "en_core_web_sm"
 
-# ----------------------------------------------------------------------------
 # Step 4: graph-based predictive models
-# ----------------------------------------------------------------------------
 GNN = dict(
     hidden=96, epochs=600, eval_every=10, patience=50, weight_decay=1e-3, gamma=2.0,
     lr={"gcn": 0.002, "graphsage": 0.002, "gatv2": 0.003, "graph_transformer": 0.002},
