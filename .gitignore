@@ -1,21 +1,4 @@
-# dati e cache 
-cache/
-*.pt
-errori_*.csv
-
-# modelli fine-tunati e checkpoint
-models/
-finbert_finetuned_best/
-finbert_focal/
-jina-local-patched/
-jina_sliding_best*
-
-# ambiente Python
-venv/
+data/estratti_puliti*/
+runs/
 __pycache__/
 *.pyc
-.ipynb_checkpoints/
-
-# editor/OS
-.vscode/
-.DS_Store
