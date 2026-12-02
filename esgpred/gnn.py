@@ -76,7 +76,6 @@ MODELS = {"graph_transformer": GraphTransformerModel, "gatv2": GATv2Model,
 
 
 def to_torch(X, u, v, w):
-    """Node features and undirected edges (both directions) as tensors."""
     x = torch.tensor(X, dtype=torch.float, device=DEVICE)
     ei = torch.tensor(np.vstack([np.concatenate([u, v]), np.concatenate([v, u])]), dtype=torch.long, device=DEVICE)
     ea = torch.tensor(np.concatenate([w, w]), dtype=torch.float, device=DEVICE).unsqueeze(1)
@@ -84,7 +83,6 @@ def to_torch(X, u, v, w):
 
 
 def class_weights(y_train):
-    """Weights proportional to the inverse square root of the class frequencies."""
     cnt = np.bincount(y_train, minlength=N_CLASSES).astype(np.float64)
     cnt[cnt == 0] = 1
     w = (1.0 / cnt) ** 0.5
@@ -92,9 +90,6 @@ def class_weights(y_train):
 
 
 def train_and_predict(name, x, ei, ea, y, masks):
-    """Transductive training: the graph contains all reports, but the loss is computed only on
-    the training labels. Early stopping on the validation macro-F1 (evaluated every 10 epochs).
-    Returns the class probabilities of all nodes and the best validation macro-F1."""
     hp = C.GNN
     set_seed()
     model = MODELS[name](x.shape[1], h=hp["hidden"]).to(DEVICE)
