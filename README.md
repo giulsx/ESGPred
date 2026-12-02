@@ -91,7 +91,7 @@ esgpred/
 
 | Component | Setting |
 |---|---|
-| FinBERT fine-tuning | lr 1.5e-5, batch 16, AdamW, weight decay 0.01, linear warm-up 10%, max 6 epochs, early stopping (patience 2) on validation macro-F1; focal loss (γ = 2) with inverse-frequency class weights; 512-token windows, stride 256, max 10 per report; first 50,000 characters |
+| FinBERT fine-tuning | lr 1.5e-5, batch 16, AdamW, weight decay 0.01, linear warm-up 10%, max 6 epochs, early stopping (patience 2) on validation macro-F1; focal loss (γ = 2) with inverse-frequency class weights; 512-token windows, stride 256, max 10 per reports |
 | Embeddings | mean of the `[CLS]` vectors of consecutive 510-token chunks (dynamic segmentation) |
 | Graphs | semantic: cosine > 0.875; description-based: Jaccard > 0.15; sector-based: same sector |
 | GNNs | 3 layers, hidden size 96; AdamW (lr 0.002, 0.003 for GATv2; weight decay 1e-3), cosine annealing; focal loss (γ = 2) with inverse-square-root class weights; max 600 epochs, validation every 10 epochs, patience 50 evaluations; node features scaled with a RobustScaler fitted on the training reports |
