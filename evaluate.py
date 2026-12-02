@@ -1,8 +1,3 @@
-"""Results tables: mean ± SD over the five folds, class-wise metrics and confusion matrices.
-
-Usage:  python evaluate.py --target ESG
-Output: WORK_DIR/results_<target>/table_folds.csv, table_classwise.csv, table_confusion.csv
-"""
 import argparse
 
 import pandas as pd
