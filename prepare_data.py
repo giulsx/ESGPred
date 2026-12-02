@@ -1,7 +1,3 @@
-"""Builds the dataset index, the company metadata, the cross-validation folds and the FinBERT tokens.
-
-Outputs (in WORK_DIR): dataset_index.csv, metadata.csv, splits.json, tokens.pt, description_entities.pt
-"""
 import json
 import os
 
