@@ -1,0 +1,9 @@
+torch>=2.1
+torch-geometric>=2.4
+transformers>=4.40
+scikit-learn>=1.3
+numpy
+pandas
+scipy
+spacy>=3.7          # then: python -m spacy download en_core_web_sm
+tqdm
