@@ -29,7 +29,7 @@ class Experiment:
         self.out_dir = work(f"results_{target}{suffix}")
         os.makedirs(f"{self.out_dir}/preds", exist_ok=True)
 
-    # --- inputs --------------------------------------------------------------------------
+    # --- inputs ---
     def embeddings(self, k):
         z = np.load(f"{self.emb_dir}/fold{k}.npz", allow_pickle=True)
         assert list(z["doc_ids"]) == self.doc_ids, "embeddings not aligned with dataset_index.csv"
@@ -52,7 +52,7 @@ class Experiment:
     def run_name(model, graph, threshold):
         return f"{model}__{graph}" + ("" if threshold is None else f"_{threshold:g}")
 
-    # --- training --------------------------------------------------------------------------
+    # --- training ---
     def run(self, specs, models):
         """specs: list of (graph name, threshold). Resumable: finished (run, fold) pairs are skipped."""
         from esgpred.gnn import to_torch, train_and_predict
@@ -91,7 +91,7 @@ class Experiment:
                 del x, ei, ea
                 torch.cuda.empty_cache()
 
-    # --- outputs ---------------------------------------------------------------------------
+    # --- outputs ---
     def results(self):
         return pd.read_csv(f"{self.out_dir}/results.csv").drop_duplicates(["run", "fold"], keep="last")
 
