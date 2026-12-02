@@ -14,7 +14,6 @@ The same pipeline predicts the overall ESG rating (`ESG`) and the Environmental 
 - **Stratified 5-fold cross-validation** at the report level: in each fold, 20% of the reports are used for testing, and the remaining ones are split into training (70%) and validation (10%). Each report is tested exactly once.
 - **Validation set for every choice**: early stopping of FinBERT and of the GNNs, graph thresholds; the test set of each fold is used only once.
 - **Out-of-fold embeddings**: in each fold, the training set is split into 5 parts and 5 FinBERT models are fine-tuned, each on 4 parts; every training report receives its embedding from the model that did not see it, while validation and test embeddings are averaged over the 5 models. No FinBERT model of a fold sees its test reports.
-- **Transductive GNNs**: the graph contains all the reports, but the loss uses only the training labels.
 - **Metrics**: Accuracy, macro-averaged Precision, Recall and F1-Score, Quadratic Weighted Kappa (QWK) and MAE, reported as mean ± standard deviation over the five folds; class-wise metrics and confusion matrices on the pooled out-of-fold predictions.
 
 ## Installation
