@@ -10,7 +10,6 @@ import config as C
 
 
 def semantic_graph(X, threshold):
-    """Edge between two reports if the cosine similarity of their embeddings exceeds the threshold."""
     Xn = X / np.linalg.norm(X, axis=1, keepdims=True)
     S = (Xn @ Xn.T).astype(np.float32)
     np.fill_diagonal(S, 0)
@@ -19,7 +18,6 @@ def semantic_graph(X, threshold):
 
 
 def description_entities(descriptions):
-    """Lemmatized nouns/proper nouns and named entities of each company description (SpaCy)."""
     import spacy
     nlp = spacy.load(C.SPACY_MODEL, disable=["parser"])
     unique = sorted(set(descriptions))
@@ -44,8 +42,6 @@ def jaccard_matrix(entity_docs):
 
 
 def description_graph(J, threshold, companies):
-    """Edge if the Jaccard similarity of the company descriptions exceeds the threshold.
-    Reports of the same company are not connected (their description is identical)."""
     u, v = np.nonzero(np.triu(J > threshold, 1))
     keep = companies[u] != companies[v]
     u, v = u[keep], v[keep]
@@ -53,7 +49,6 @@ def description_graph(J, threshold, companies):
 
 
 def sector_graph(sectors):
-    """All reports of the same industrial sector are connected (cliques)."""
     us, vs = [], []
     for s in np.unique(sectors):
         if s in ("Unknown", "nan", ""):
@@ -66,8 +61,6 @@ def sector_graph(sectors):
 
 
 def graph_statistics(u, v, y, n_nodes):
-    """Number of edges, density, average degree, edge homophily and class-insensitive
-    (adjusted) homophily of Lim et al. (2021)."""
     n_classes = len(C.CLASSES)
     e = len(u)
     stats = {"edges": e, "density": 2 * e / (n_nodes * (n_nodes - 1)), "avg_degree": 2 * e / n_nodes}
