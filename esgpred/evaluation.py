@@ -17,7 +17,6 @@ def metrics(y_true, y_pred):
 
 
 def per_fold_table(preds):
-    """Mean and sample standard deviation (ddof=1) over the folds, one row per run."""
     rows = []
     for run, d in preds.groupby("run"):
         folds = pd.DataFrame([metrics(g.y_true, g.y_pred) for _, g in d.groupby("fold")])
@@ -29,7 +28,6 @@ def per_fold_table(preds):
 
 
 def classwise_table(preds):
-    """Class-wise precision, recall and F1 on the pooled out-of-fold predictions."""
     rows = []
     for run, d in preds.groupby("run"):
         p, r, f1, n = precision_recall_fscore_support(d.y_true, d.y_pred, labels=range(len(C.CLASSES)),
@@ -43,7 +41,6 @@ def classwise_table(preds):
 
 
 def confusion_table(preds):
-    """Confusion matrices on the pooled out-of-fold predictions (row %, counts in parentheses)."""
     rows = []
     for run, d in preds.groupby("run"):
         cm = confusion_matrix(d.y_true, d.y_pred, labels=range(len(C.CLASSES)))
