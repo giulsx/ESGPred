@@ -30,8 +30,17 @@ A GPU is strongly recommended (experiments were run on an NVIDIA A100 40 GB).
 
 ## Usage
 
-The CSV files with the ESG classes and the company metadata are provided in `data/`; the text of the
-reports must be added as described in [`data/README.md`](data/README.md). Then:
+### Data
+
+The folder `data/` contains the CSV files used in our experiments:
+
+- `esg_<year>_with_filenames.csv` (2020–2023): one row per report, with the company identifier (`Identifier (RIC)`), the name of the text file (`Extracted TXT File`) and the ESG classes of the overall rating and of the three pillars. Classes are given as letters A–D, corresponding to fixed intervals of the 0–100 LSEG score scale (A 75–100, B 50–75, C 25–50, D 0–25);
+- `aziende_ric_matched_with_report_name.csv`: mapping between company identifiers and company names;
+- `companies.csv`: company metadata from ResponsibilityReports (sector and description).
+
+The sustainability reports are not included: they can be downloaded as PDF files from [ResponsibilityReports.com](https://www.responsibilityreports.com/) and converted to plain text. The text files must be placed in `data/estratti_puliti<year>/` (one folder per year), with the names given in the `Extracted TXT File` column.
+
+### Running the pipeline
 
 ```bash
 # 1. dataset index, company metadata, folds, tokens and description entities
