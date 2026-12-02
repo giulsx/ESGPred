@@ -36,8 +36,6 @@ def tokenize(texts, tokenizer, batch=64):
 
 
 class Chunker:
-    """Splits token sequences into the chunks used for fine-tuning and for embeddings."""
-
     def __init__(self, tokenizer):
         self.cls, self.sep, self.pad = tokenizer.cls_token_id, tokenizer.sep_token_id, tokenizer.pad_token_id
 
@@ -55,8 +53,6 @@ class Chunker:
 
     @staticmethod
     def embedding_chunks(ids, segmentation="dynamic", body=510):
-        """Dynamic: consecutive non-overlapping 510-token chunks covering the whole report.
-        FixedN: N chunks of 510 tokens starting at N equally spaced positions of the report."""
         if not ids:
             return [[]]
         if segmentation == "dynamic":
@@ -98,7 +94,6 @@ class FinBERTTrainer:
         return f1_score(torch.cat(true), torch.cat(pred), average="macro")
 
     def finetune(self, train_docs, val_docs, tag=""):
-        """Fine-tunes FinBERT on train_docs with early stopping on the macro-F1 of the validation chunks."""
         hp = C.FINETUNE
         set_seed()
         tr = self._dataset(train_docs)
@@ -142,7 +137,6 @@ class FinBERTTrainer:
 
     @torch.no_grad()
     def embed(self, model, docs, segmentation="dynamic", max_batch=64):
-        """Document embedding = mean of the [CLS] vectors of its chunks; class probabilities = mean over chunks."""
         model.eval()
         E = np.zeros((len(docs), model.config.hidden_size), np.float32)
         P = np.zeros((len(docs), N_CLASSES), np.float32)
